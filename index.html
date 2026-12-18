@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Dziennik XAU/USD</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Dziennik XAU"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#09090a">
+<style>
+:root{--ga:.134;--bl:22px;--g:#5bbf8f;--r:#d96b66;--au:#bfa670;--au2:#d8c28f;--tx:#e9e4d8;--m:rgba(233,228,216,.55);--px-x:0px;--px-y:0px;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.5 -apple-system,"SF Pro Text","Segoe UI",system-ui,sans-serif;color:var(--tx);background:radial-gradient(900px 500px at calc(12% + var(--px-x)) calc(-10% + var(--px-y)),rgba(191,166,112,.13),transparent 62%),radial-gradient(700px 500px at calc(100% - var(--px-x)) calc(105% - var(--px-y)),rgba(191,166,112,.08),transparent 62%),#09090a;background-attachment:fixed;padding:calc(96px + env(safe-area-inset-top)) 12px 96px;min-height:100vh;font-variant-numeric:tabular-nums}
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(9,9,10,.78);backdrop-filter:blur(var(--bl));-webkit-backdrop-filter:blur(var(--bl));border-bottom:1px solid rgba(191,166,112,.16)}
+h1{font:500 17px Georgia,serif;letter-spacing:.04em;color:var(--au2)}main{max-width:900px;margin:0 auto}
+.c,.k,.bx{position:relative;overflow:hidden;background:rgba(255,255,255,var(--ga));border:1px solid rgba(191,166,112,.16);border-radius:16px;backdrop-filter:blur(var(--bl));-webkit-backdrop-filter:blur(var(--bl));box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 8px 24px rgba(0,0,0,.35)}
+.c{padding:16px;margin-bottom:12px}.mu{color:var(--m)}.s{font-size:13px}
+.t{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--au);margin-bottom:10px}
+.ks{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-bottom:12px}.k{padding:12px 13px;border-radius:14px}.k b{display:block;font:500 21px Georgia,serif;color:var(--tx)}.k span{font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--m)}
+.pos{color:var(--g)}.neg{color:var(--r)}.k b.pos{color:var(--g)}.k b.neg{color:var(--r)}
+.b{position:relative;overflow:hidden;border:0;background:linear-gradient(135deg,#d8c28f,#bfa670);color:#14110a;border-radius:10px;padding:8px 14px;font:600 13.5px inherit;font-family:inherit;cursor:pointer}.b.g{background:transparent;color:var(--au2);box-shadow:inset 0 0 0 1px rgba(191,166,112,.4);padding:5px 10px;font-weight:500}
+*{touch-action:manipulation}input,select{background:rgba(255,255,255,.05);border:1px solid rgba(191,166,112,.25);color:var(--tx);border-radius:10px;padding:9px 10px;font:inherit;font-size:16px;width:100%}input::placeholder{color:rgba(233,228,216,.38)}
+label{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--m);margin:12px 0 4px}
+.seg{display:flex;gap:4px}.seg button{position:relative;overflow:hidden;flex:1;padding:9px 4px;border-radius:10px;border:1px solid rgba(191,166,112,.22);background:rgba(255,255,255,.03);color:var(--tx);font:inherit;cursor:pointer}.seg button.on{background:rgba(191,166,112,.22);color:var(--au2);border-color:rgba(191,166,112,.7);font-weight:600}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tr{display:grid;grid-template-columns:62px 1fr auto;gap:10px;align-items:center;cursor:pointer}.num{font:500 19px Georgia,serif}
+.dh{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 8px}
+.bd{display:inline-block;padding:0 9px;border-radius:10px;border:1px solid rgba(191,166,112,.35);font-size:11.5px;margin:2px 3px 0 0;color:var(--au2)}.bd.TP{border-color:var(--g);color:var(--g)}.bd.SL{border-color:var(--r);color:var(--r)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:8px 5px;text-align:right;border-bottom:1px solid rgba(191,166,112,.12)}th:first-child,td:first-child{text-align:left}th{color:var(--m);font-weight:500;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase}
+nav{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:6;display:flex;gap:2px;padding:4px;border-radius:14px;max-width:560px;margin:0 auto;background:rgba(14,14,15,.86);border:1px solid rgba(191,166,112,.2);backdrop-filter:blur(var(--bl));-webkit-backdrop-filter:blur(var(--bl))}
+nav button{position:relative;z-index:1;overflow:hidden;flex:1;border:0;background:none;color:var(--m);padding:10px 2px;border-radius:10px;font:12px inherit;font-family:inherit;letter-spacing:.02em;cursor:pointer}nav button.on{background:rgba(191,166,112,.16);color:var(--au2)}
+.md{position:fixed;inset:0;display:none;overflow:auto;z-index:20;padding:14px;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.md.on{display:block}
+.bx{max-width:640px;margin:0 auto;padding:18px;background:rgba(17,17,18,.96)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.cal div{position:relative;overflow:hidden;min-height:54px;border-radius:10px;padding:4px 5px;font-size:11px;background:rgba(255,255,255,.04);cursor:pointer}.cal .h{min-height:0;background:none;text-align:center;cursor:default;color:var(--m)}.cal .p{background:rgba(91,191,143,.22)}.cal .l{background:rgba(217,107,102,.24)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.pies{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}.pie{text-align:center;font-size:12px;width:104px}.pie small{display:block;color:var(--m)}.lg{font-size:12px;color:var(--m);margin-top:6px}.lg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 4px 0 8px}
+.an .rv{animation:rv 1s ease-out both}.an circle.pc{animation:pg .9s ease-out both}@keyframes rv{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes pg{from{stroke-dasharray:0 100}}@media(prefers-reduced-motion:reduce){.an .rv,.an circle.pc{animation:none}}.pr{display:flex;gap:12px;align-items:center;margin:8px 0}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{position:relative;overflow:hidden;padding:7px 12px;border-radius:999px;border:1px solid rgba(191,166,112,.3);background:rgba(255,255,255,.03);color:var(--tx);font:inherit;cursor:pointer}.chips .on{background:rgba(191,166,112,.22);color:var(--au2);border-color:rgba(191,166,112,.7)}.chips .add{border-style:dashed;color:var(--m)}
+.k .mi{position:absolute;right:10px;top:13px;width:46%;height:26px;opacity:.85}
+.scr{position:relative;touch-action:pan-y;cursor:crosshair}.sl{position:absolute;top:0;bottom:0;width:1px;background:var(--au2);display:none;pointer-events:none}.stt{position:absolute;top:-6px;display:none;pointer-events:none;background:rgba(14,14,15,.96);border:1px solid rgba(191,166,112,.4);border-radius:10px;padding:5px 9px;font-size:12px;white-space:nowrap;transform:translateY(-100%);z-index:3}
+.hc{height:40px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;line-height:1.15}.hc small{font-size:9px;opacity:.65}.hc.mu{height:22px;font-size:10px}
+.sb{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--m);padding:0 4px 10px;letter-spacing:.02em}.sb b{color:var(--tx);font-weight:600}.sb b.pos{color:var(--g)}.sb b.neg{color:var(--r)}
+nav button.on{background:none;box-shadow:none;color:var(--au2)}.ind{position:absolute;top:4px;bottom:4px;left:4px;width:0;border-radius:10px;background:rgba(191,166,112,.16);box-shadow:inset 0 0 0 1px rgba(191,166,112,.3);transition:left .35s cubic-bezier(.4,0,.2,1),width .35s cubic-bezier(.4,0,.2,1)}
+.an>*{animation:up .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*60ms)}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.b:not(.g)::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-130%);pointer-events:none}.b:not(.g):active::after{transform:translateX(130%);transition:transform .55s}
+@media(prefers-reduced-motion:reduce){.an>*{animation:none}.ind{transition:none}}
+:root{--bgc:#0b0b0c}svg{color:var(--tx)}
+header{align-items:flex-end;padding:calc(14px + env(safe-area-inset-top)) 16px 12px;transition:padding .25s,background .25s}header.sm{padding:calc(8px + env(safe-area-inset-top)) 16px 8px;background:rgba(9,9,10,.92)}
+h1{display:flex;flex-direction:column;line-height:1.1;font:inherit;letter-spacing:0}h1 small{font:500 10px -apple-system,"Segoe UI",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--m)}
+h1 span{font:500 28px Georgia,serif;letter-spacing:.02em;transition:font-size .25s;background:linear-gradient(100deg,var(--au) 35%,#fff3cf 50%,var(--au) 65%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 2.4s ease-out .2s 1 both}
+header.sm h1{flex-direction:row;align-items:baseline;gap:8px}header.sm h1 span{font-size:17px}header.sm h1 small{letter-spacing:.14em}
+@keyframes sheen{from{background-position:120% 0}to{background-position:0% 0}}
+body::before{content:'';position:fixed;inset:-24px;pointer-events:none;z-index:50;opacity:.05;transform:translate3d(calc(var(--px-x) * -.35),calc(var(--px-y) * -.35),0);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.scr svg{display:block}.dot{position:absolute;right:-4px;width:8px;height:8px;margin-top:-4px;border-radius:50%;pointer-events:none;animation:pu 2.4s ease-out 3}.dot.g{background:var(--g);--pc:rgba(91,191,143,.55)}.dot.r{background:var(--r);--pc:rgba(217,107,102,.55)}
+@keyframes pu{0%{box-shadow:0 0 0 0 var(--pc)}100%{box-shadow:0 0 0 11px transparent}}
+.dl2{position:absolute;right:12px;transform:translateY(-130%);font-size:11px;color:var(--tx);pointer-events:none}
+.dl{display:block;font-style:normal;font-size:10.5px;margin-top:3px;letter-spacing:.02em}
+circle.pc{cursor:pointer;transition:opacity .2s,stroke-width .2s}
+::view-transition-old(root){animation:vo .18s ease both}::view-transition-new(root){animation:vn .3s ease both}@keyframes vo{to{opacity:0}}@keyframes vn{from{opacity:0;transform:translateY(8px)}}
+html[data-th=light]{--tx:#1d1a14;--m:rgba(29,26,20,.58);--au:#8a6d2b;--au2:#7b5f1f;--g:#2c9466;--r:#c4524d;--bgc:#f6f2e8;color-scheme:light}
+html[data-th=light] body{background:radial-gradient(900px 500px at calc(12% + var(--px-x)) calc(-10% + var(--px-y)),rgba(191,166,112,.32),transparent 62%),radial-gradient(700px 500px at calc(100% - var(--px-x)) calc(105% - var(--px-y)),rgba(191,166,112,.22),transparent 62%),#f6f2e8}
+html[data-th=light] body::before{opacity:.04;mix-blend-mode:multiply}
+html[data-th=light] header{background:rgba(246,242,232,.86);border-bottom-color:rgba(138,109,43,.25)}html[data-th=light] header.sm{background:rgba(246,242,232,.95)}
+html[data-th=light] .c,html[data-th=light] .k{background:rgba(255,255,255,calc(1 - var(--ga)*3.2));border-color:rgba(138,109,43,.22);box-shadow:0 6px 20px rgba(80,60,20,.08)}
+html[data-th=light] .bx{background:#fbf8f0;border-color:rgba(138,109,43,.3)}html[data-th=light] .md{background:rgba(246,242,232,.72)}
+html[data-th=light] input,html[data-th=light] select{background:rgba(0,0,0,.04);color:var(--tx);border-color:rgba(138,109,43,.3)}
+html[data-th=light] nav{background:rgba(251,248,240,.94);border-color:rgba(138,109,43,.28)}html[data-th=light] .ind{background:rgba(138,109,43,.14)}
+html[data-th=light] .seg button{background:rgba(0,0,0,.03);color:var(--tx);border-color:rgba(138,109,43,.28)}html[data-th=light] .seg button.on{background:rgba(191,166,112,.3);color:var(--au2);border-color:rgba(138,109,43,.7)}
+html[data-th=light] .cal div{background:rgba(0,0,0,.04)}html[data-th=light] th,html[data-th=light] td{border-bottom-color:rgba(138,109,43,.16)}
+html[data-th=light] .k b{color:var(--tx)}html[data-th=light] .b.g{box-shadow:inset 0 0 0 1px rgba(138,109,43,.45)}
+@media(prefers-reduced-motion:reduce){h1 span{animation:none}.dot{animation:none}}
+.seg.w{flex-wrap:wrap}.seg.w button{flex:none;padding:8px 12px}.ms{width:64px;height:24px;display:block;margin-left:auto}
+.fl{position:fixed;inset:0;z-index:50;pointer-events:none;animation:fl .85s ease-out forwards}@keyframes fl{0%{opacity:0}18%{opacity:1}100%{opacity:0}}
+.toast{position:fixed;left:50%;bottom:calc(82px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:51;background:rgba(14,14,15,.95);border:1px solid rgba(191,166,112,.35);border-radius:999px;padding:8px 16px;font-size:13px;animation:tst 2.3s ease both;pointer-events:none;white-space:nowrap;color:#e9e4d8}@keyframes tst{0%{opacity:0;transform:translate(-50%,10px)}12%,80%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,6px)}}
+.tr.hl{animation:hlr 1.6s ease-out}@keyframes hlr{0%,100%{box-shadow:0 0 0 0 rgba(191,166,112,0)}25%{box-shadow:0 0 0 2px rgba(191,166,112,.8)}}
+html[data-th=light] .toast{background:rgba(255,255,255,.97);color:#25211a}@media(prefers-reduced-motion:reduce){.fl,.toast,.tr.hl{animation:none}.toast{opacity:1}}
+
+/* nowe elementy: złoty błysk rekordu, fale pod palcem, pasek serii, pierścień celu, radar */
+.k.rec{border-color:rgba(216,194,143,.85);box-shadow:0 0 24px rgba(216,194,143,.28),0 0 0 1px rgba(216,194,143,.45) inset}
+.k.rec::after{content:'';position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 35%,rgba(255,243,207,.55) 50%,transparent 65%);animation:goldFlash 1.5s cubic-bezier(.2,.8,.2,1) 1 both;pointer-events:none}
+@keyframes goldFlash{0%{transform:translateX(-75%) rotate(8deg);opacity:0}20%{opacity:1}100%{transform:translateX(75%) rotate(8deg);opacity:0}}
+.rec-badge{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;font-size:9px;letter-spacing:.08em;text-transform:uppercase;background:rgba(216,194,143,.2);color:var(--au2);border:1px solid rgba(216,194,143,.45);vertical-align:middle}
+.rpl{position:absolute;border-radius:50%;transform:translate(-50%,-50%) scale(0);background:radial-gradient(circle,rgba(216,194,143,.36) 0%,rgba(216,194,143,.14) 55%,transparent 75%);pointer-events:none;animation:rplAnim .62s cubic-bezier(.2,.7,.2,1) forwards;z-index:2}
+@keyframes rplAnim{to{transform:translate(-50%,-50%) scale(3.4);opacity:0}}
+.streak-strip{display:flex;align-items:center;gap:4px;margin-top:8px;flex-wrap:wrap}
+.sk-pill{width:14px;height:14px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-size:8.5px;font-weight:700;line-height:1}
+.sk-pill.w{background:rgba(91,191,143,.26);color:var(--g);border:1px solid rgba(91,191,143,.5)}
+.sk-pill.l{background:rgba(217,107,102,.26);color:var(--r);border:1px solid rgba(217,107,102,.5)}
+.sk-pill.b{background:rgba(191,166,112,.22);color:var(--au2);border:1px solid rgba(191,166,112,.45)}
+.goal-wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.goal-ring{width:116px;height:116px;flex:0 0 auto}
+.goal-meta{flex:1;min-width:210px}
+.radar-box{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px}
+.radar-svg{width:100%;max-width:340px;height:auto;display:block}
+@media(prefers-reduced-motion:reduce){.k.rec::after,.rpl{animation:none}}
+
+/* 16 nowych propozycji wizualnych */
+.bd.htf-ok{border-color:rgba(91,191,143,.65);background:rgba(91,191,143,.14);color:var(--g)}
+.bd.htf-no{border-color:rgba(217,107,102,.55);background:rgba(217,107,102,.12);color:var(--r)}
+.bd.htf-nt{border-color:rgba(191,166,112,.45);background:rgba(191,166,112,.1);color:var(--au2)}
+.dh-box{padding:9px 12px;border-radius:12px;margin:16px 0 8px;border:1px solid rgba(191,166,112,.16);background:rgba(255,255,255,.025)}
+.dh-box.day-p{background:linear-gradient(90deg,rgba(91,191,143,.13),rgba(91,191,143,.03));border-color:rgba(91,191,143,.32)}
+.dh-box.day-l{background:linear-gradient(90deg,rgba(217,107,102,.14),rgba(217,107,102,.03));border-color:rgba(217,107,102,.32)}
+.dh-box.day-b{background:linear-gradient(90deg,rgba(191,166,112,.11),rgba(191,166,112,.02));border-color:rgba(191,166,112,.28)}
+html[data-th=light] .dh-box.day-p{background:linear-gradient(90deg,rgba(44,148,102,.14),rgba(44,148,102,.03))}
+html[data-th=light] .dh-box.day-l{background:linear-gradient(90deg,rgba(196,82,77,.14),rgba(196,82,77,.03))}
+.ob-bar{position:relative;height:28px;border-radius:9px;background:linear-gradient(90deg,rgba(191,166,112,.16),rgba(191,166,112,.06));border:1px solid rgba(191,166,112,.3);margin:8px 0}
+.ob-tick{position:absolute;top:0;bottom:0;border-left:1px dashed rgba(233,228,216,.18);pointer-events:none}
+.ob-dot{position:absolute;top:50%;width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);border:1.5px solid #0b0b0c;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.ob-dot.tp{background:var(--g)}.ob-dot.sl{background:var(--r)}.ob-dot.nf{background:var(--au2);opacity:.75}
+.hist-row{display:grid;grid-template-columns:72px 1fr 78px;gap:8px;align-items:center;margin-bottom:6px;font-size:12.5px}
+.hist-track{height:14px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden;position:relative}
+.hist-fill{height:100%;border-radius:7px;background:linear-gradient(90deg,#bfa670,#d8c28f)}
+.q4-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.q4-cell{padding:8px 6px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(191,166,112,.16);text-align:center;font-size:12px}
+.dow-bars{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;align-items:end;height:86px;padding-top:14px;margin-top:8px}
+.dow-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px;font-size:10.5px}
+.dow-bar{width:100%;max-width:26px;border-radius:5px;min-height:4px}
+.gauge-bar{height:12px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden;margin:6px 0;position:relative}
+.gauge-fill{height:100%;border-radius:999px}
+
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7bd6ab"/><stop offset="1" stop-color="#3f9d74"/></linearGradient><linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e88f8a"/><stop offset="1" stop-color="#b4514d"/></linearGradient><linearGradient id="gY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0cc99"/><stop offset="1" stop-color="#a88c52"/></linearGradient><linearGradient id="gGa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5bbf8f" stop-opacity=".4"/><stop offset="1" stop-color="#5bbf8f" stop-opacity="0"/></linearGradient><linearGradient id="gRa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d96b66" stop-opacity="0"/><stop offset="1" stop-color="#d96b66" stop-opacity=".4"/></linearGradient></defs></svg>
+<header id="hd"><h1><small>XAU/USD</small><span id="ht">Dziennik</span></h1><div style="display:flex;gap:6px"><button class="b g" onclick="exp()">Kopia</button><button class="b" onclick="openT()">+ Trade</button></div></header>
+<main id="m"></main><nav id="nav"></nav><div class="md" id="md"><div class="bx" id="bx"></div></div>
+<script>
+const $=s=>document.querySelector(s),K='xau-lite-v1',OLD='xau-journal-v1';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const p2=n=>String(n).padStart(2,'0'),uid=()=>Math.random().toString(36).slice(2,9),avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`};
+const DN=['Nd','Pn','Wt','Śr','Cz','Pt','So'],dow=s=>DN[new Date(s+'T12:00').getDay()];
+const f2=v=>(v>0.004?'+':'')+(+v.toFixed(2)),cls=v=>v>0.004?'pos':v<-0.004?'neg':'';
+
+function mig(d){const dd={};Object.entries(d.days||{}).forEach(([k,v])=>{const p=v.p||{};dd[k]={sent:p.dsent||'',trend:p.dtr||'',vol:p.dvol||'',macro:p.dmac?1:0}});
+ const T=(d.trades||[]).map(t=>{const p=t.p||{},e=+t.entry,s=+t.sl,tp=+t.tp,rk=Math.abs(e-s),rw=Math.abs(tp-e);let res=t.res,mfe=t.mfe;
+  if(t.manual&&t.exit!==''&&t.exit!=null&&rk){const x=(t.dir==='Short'?e-t.exit:t.exit-e)/rk;res=x>.05?'TP':x<-.05?'SL':'BE'}
+  if(mfe==null||mfe===''){mfe=t.res==='TP'&&!t.manual?+(rw+(+t.beyond||0)).toFixed(2):(t.nearTP!==''&&t.nearTP!=null&&!isNaN(+t.nearTP)?+Math.max(0,rw-(+t.nearTP)).toFixed(2):'')}
+  if(res==='NF')mfe='';
+  return{id:t.id||uid(),date:t.date,time:t.time||'',dir:t.dir,entry:e,sl:s,tp,res,mfe,sent:t.sent||p.sent||'',stress:t.stress?Math.min(4,+t.stress):'',macro:t.macro?'tak':'',ob:t.ob||p.ob||'',bsl:t.res==='SL'&&t.beyond!==''&&t.beyond!=null?+t.beyond:'',ep:t.obPct!==''&&t.obPct!=null?+t.obPct:'',so:(()=>{const W=+t.obW||((t.slOff!==''&&t.slOff!=null&&+t.obPct>0)?(rk-t.slOff)/(t.obPct/100):0);if(!(W>0))return '';const off=t.slOff!==''&&t.slOff!=null?+t.slOff:(t.obPct!==''&&t.obPct!=null?rk-t.obPct/100*W:null);return off!=null&&off>=0?+(off/W).toFixed(2):''})(),mae:'',rules:[],gap:t.res==='NF'&&t.nearEntry!==''&&t.nearEntry!=null?+t.nearEntry:'',nfTP:'',dur:(t.dur!==''&&t.dur!=null&&!isNaN(+t.dur)&&t.res!=='NF')?+t.dur:''}});
+ return{trades:T,days:dd,meta:{lastBackup:(d.meta||{}).lastBackup}}}
+function norm(d){d.days=d.days||{};d.meta=d.meta||{};const m=d.meta;m.sim=m.sim||{be:['1','1.5','2'],cut:[{p:'50',a:'1'},{p:'50',a:'2'},{p:'50',a:'3'}],cutBE:0};m.ghost=m.ghost||{rr:['2','3'],be:['1','1.5'],cut:[{p:'50',a:'1.5'},{p:'50',a:'2'}]};m.ghost.rr=m.ghost.rr||['2','3'];m.ghost.be=m.ghost.be||['1','1.5'];m.ghost.cut=m.ghost.cut||[{p:'50',a:'1.5'},{p:'50',a:'2'}];m.ga=m.ga??45;m.mc=m.mc||{n:100,risk:1};m.lv=m.lv||['1','1.5','2','2.5','3','3.5','4'];m.mae=m.mae||['0.25','0.5','0.75'];m.strats=m.strats||['Breakout'];m.fw=m.fw||{rule:'',from:''};m.rules=m.rules||[{id:'r1',name:'Z sentymentem'},{id:'r2',name:'Pod prąd'}];m.goal=m.goal||{period:'week',wTrades:8,mTrades:32};m.best=m.best||{sum:null,wr:null,pf:null};m.timeWin=m.timeWin||{from:'08:00',to:'12:00'};m.permB=m.permB||1000;m.range=m.range||{from:'',to:''};d.trades.forEach(t=>{if(t.sw!==undefined&&t.so===undefined){t.so=t.sw!==''&&t.ep!==''&&t.ep!=null&&t.sw-t.ep/100>=0?+(t.sw-t.ep/100).toFixed(2):'';delete t.sw}});return d}
+function load(){try{const d=JSON.parse(localStorage.getItem(K));if(d&&d.trades)return norm(d)}catch(e){}
+ try{const o=JSON.parse(localStorage.getItem(OLD));if(o&&o.trades){const d=mig(o);try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}return norm(d)}}catch(e){}
+ return norm({trades:[],days:{},meta:{}})}
+let S=load();const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){alert('Brak miejsca w pamięci. Zrób kopię zapasową.')}};
+const applyGa=()=>{const r=document.documentElement.style;r.setProperty('--ga',(.22-S.meta.ga/100*.19).toFixed(3))};
+
+const risk=t=>Math.abs(t.entry-t.sl),rr=t=>risk(t)?Math.abs(t.tp-t.entry)/risk(t):0;
+const TFS=['1m','3m','5m','15m','30m','1h','4h'],SES4=['Azja','Londyn','Londyn+NY','Nowy Jork'];
+const R0=t=>t.res==='TP'?+rr(t).toFixed(2):t.res==='SL'?-1:0;
+const mg=t=>{if(t.res!=='TP'&&t.res!=='SL')return null;const be=t.bm==='tak'&&+t.ba>0,cu=t.cm==='tak'&&+t.cp>0&&+t.ca>0;return be||cu?{be,cu}:null};
+const R=t=>{const g=mg(t);if(!g)return R0(t);const rw=rr(t),base=t.res==='TP'?rw:(g.be?0:-1);if(g.cu){const f=Math.min(1,+t.cp/100),L=t.res==='TP'?Math.min(+t.ca,rw):+t.ca;return +(f*L+(1-f)*base).toFixed(2)}return +base.toFixed(2)};
+const oc=t=>{const r=R(t);return r>.05?'TP':r<-.05?'SL':'BE'};
+const stratOf=t=>t.strat==='Inny'?(t.sname||'Inny'):'OB';
+const closed=T=>T.filter(t=>t.res!=='NF'),dayOf=t=>S.days[t.date]||{};
+const sorted=()=>closed(T0()).sort((a,b)=>(a.date+a.time+a.id).localeCompare(b.date+b.time+b.id));
+const ses=t=>{if(t.sesM)return t.sesM;if(!t.time)return 'brak';const h=+t.time.slice(0,2);return h<9?'Azja':h<15?'Londyn':'Nowy Jork'};
+const al=t=>!t.sent?'brak sentymentu':t.sent==='Neutralny'?'neutralny':(t.dir==='Long'&&t.sent==='Bullish')||(t.dir==='Short'&&t.sent==='Bearish')?'zgodny z sentymentem':'pod prąd';
+function st(rs){const w=rs.filter(r=>r>.05),l=rs.filter(r=>r<-.05),sum=rs.reduce((a,b)=>a+b,0),gp=w.reduce((a,b)=>a+b,0),gl=-l.reduce((a,b)=>a+b,0);let c=0,pk=0,dd=0;rs.forEach(r=>{c+=r;pk=Math.max(pk,c);dd=Math.max(dd,pk-c)});
+ const aw=w.length?gp/w.length:0,alo=l.length?gl/l.length:0;return{n:rs.length,w:w.length,l:l.length,sum,avg:rs.length?sum/rs.length:0,wr:w.length+l.length?Math.round(w.length/(w.length+l.length)*100):0,pf:gl?gp/gl:gp?Infinity:0,dd,rr:alo?aw/alo:null,aw,al:alo}}
+const htfState=t=>!t.htf1h?'brak':t.htf1h==='Neutralny'?'neutralny':((t.dir==='Long'&&t.htf1h==='Bullish')||(t.dir==='Short'&&t.htf1h==='Bearish'))?'zgodny z HTF 1h':'przeciw HTF 1h';
+const htfBadge=t=>{const s=htfState(t);if(s==='brak')return '';if(s==='zgodny z HTF 1h')return '<span class="bd htf-ok">HTF 1h ✓</span>';if(s==='przeciw HTF 1h')return '<span class="bd htf-no">HTF 1h ✗</span>';return '<span class="bd htf-nt">HTF 1h ~</span>'};
+const DIM={htf:['Zgodność z HTF 1h',htfState],zg:['Zgodność z sentymentem',al],sent:['Sentyment',t=>t.sent||'brak'],ses:['Sesja',ses],h:['Godzina wejścia',t=>t.time?t.time.slice(0,2)+':00':'brak'],dow:['Dzień tygodnia',t=>dow(t.date)],dir:['Kierunek',t=>t.dir],ob:['Typ OB',t=>t.ob||'brak'],stress:['Stres',t=>t.stress||'brak'],rr:['RR',t=>'1:'+Math.round(rr(t)*2)/2],dsent:['Sentyment dnia',t=>dayOf(t).sent||'brak'],dtr:['Trend dnia',t=>dayOf(t).trend||'brak'],dvol:['Zmienność dnia',t=>dayOf(t).vol||'brak'],dur:['Czas trwania',t=>t.dur===''||t.dur==null||isNaN(+t.dur)?'brak':dB(t.dur)],mac:['Wydarzenie makro',t=>t.macro==='tak'||dayOf(t).macro?'tak':'nie'],tf:['Interwał',t=>t.tf||'brak'],strat:['Strategia',stratOf],mgd:['Zarządzanie',t=>{const g=mg(t);return g?[g.be?'BE':'',g.cu?'cięcie':''].filter(Boolean).join('+'):'brak'}]};
+
+/* ---- cel okresu na podstawie wartości oczekiwanej (EV) ---- */
+function goalInfo(C){
+ const g=S.meta.goal||(S.meta.goal={period:'week',wTrades:8,mTrades:32}),now=new Date(),y=now.getFullYear(),m=now.getMonth(),d=now.getDate();
+ const fmt=dt=>`${dt.getFullYear()}-${p2(dt.getMonth()+1)}-${p2(dt.getDate())}`;
+ let startDt,endDt,totalDays,elapsedDays,nTrades,label;
+ if(g.period==='month'){
+  startDt=new Date(y,m,1);endDt=new Date(y,m+1,0);
+  totalDays=endDt.getDate();elapsedDays=Math.max(1,Math.min(totalDays,d));
+  nTrades=Math.max(1,+g.mTrades||32);
+  label=`Miesiąc (${fmt(startDt)} – ${fmt(endDt)})`;
+ }else{
+  const dowIdx=(now.getDay()+6)%7;
+  startDt=new Date(y,m,d-dowIdx);endDt=new Date(y,m,d-dowIdx+6);
+  totalDays=7;elapsedDays=Math.max(1,Math.min(7,dowIdx+1));
+  nTrades=Math.max(1,+g.wTrades||8);
+  label=`Tydzień (${fmt(startDt)} – ${fmt(endDt)})`;
+ }
+ const sStr=fmt(startDt),eStr=fmt(endDt);
+ const rs=C.map(R);
+ const ev=rs.length?avg(rs):0;
+ const fullTarget=+(nTrades*ev).toFixed(2);
+ const dailyTarget=+(fullTarget*(elapsedDays/totalDays)).toFixed(2);
+ const periodTrades=C.filter(t=>t.date>=sStr&&t.date<=eStr);
+ const actual=+periodTrades.reduce((a,t)=>a+R(t),0).toFixed(2);
+ const diff=+(actual-dailyTarget).toFixed(2);
+ const pct=Math.abs(dailyTarget)>0.004?Math.max(0,Math.min(100,Math.round((dailyTarget>0?actual/dailyTarget:actual>=dailyTarget?100:0)*100))):(actual>=0?100:0);
+ return{period:g.period,nTrades,ev:+ev.toFixed(3),hasData:rs.length>0,fullTarget,dailyTarget,actual,diff,pct,elapsedDays,totalDays,label,sStr,eStr,periodCount:periodTrades.length};
+}
+function goalRingCard(C){
+ const gi=goalInfo(C),r=38,circ=2*Math.PI*r,dash=(gi.pct/100)*circ;
+ const met=gi.actual>=gi.dailyTarget-0.004;
+ const col=met?GR:(gi.actual>=0?GD:RD);
+ const statusTxt=!gi.hasData?'Brak zamkniętych tradów do wyliczenia EV.':met?`<b class="pos">✓ Sprawdza się</b> — wynik (${f2(gi.actual)}R) jest na poziomie lub powyżej oczekiwanego na ten moment (${f2(gi.dailyTarget)}R, różnica <b class="pos">${f2(gi.diff)}R</b>).`:`<b class="neg">✗ Poniżej oczekiwanej</b> — wynik (${f2(gi.actual)}R) odbiega od oczekiwanego na ten moment (${f2(gi.dailyTarget)}R, różnica <b class="neg">${f2(gi.diff)}R</b>).`;
+ return `<div class="c"><div class="row"><span class="t" style="margin:0">Cel okresu · na podstawie wartości oczekiwanej (EV)</span><div class="seg" style="width:auto"><button class="${gi.period==='week'?'on':''}" style="padding:5px 10px" onclick="S.meta.goal.period='week';save();render()">Tydzień</button><button class="${gi.period==='month'?'on':''}" style="padding:5px 10px" onclick="S.meta.goal.period='month';save();render()">Miesiąc</button></div></div>
+ <div class="goal-wrap" style="margin-top:10px">
+  <svg class="goal-ring rv" viewBox="0 0 100 100">
+   <circle cx="50" cy="50" r="${r}" fill="none" stroke="currentColor" stroke-opacity=".13" stroke-width="9"/>
+   <circle class="pc" cx="50" cy="50" r="${r}" fill="none" stroke="${gr(col)}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${dash.toFixed(1)} ${circ.toFixed(1)}" transform="rotate(-90 50 50)"/>
+   <text x="50" y="48" text-anchor="middle" font-size="17" fill="currentColor" font-family="Georgia">${gi.pct}%</text>
+   <text x="50" y="62" text-anchor="middle" font-size="8" fill="currentColor" fill-opacity=".65">na dziś</text>
+  </svg>
+  <div class="goal-meta">
+   <div class="s mu">${esc(gi.label)} · dzień ${gi.elapsedDays}/${gi.totalDays} (${gi.periodCount} tr. w okresie)</div>
+   <div style="margin-top:4px">Wynik okresu: <b class="${cls(gi.actual)}">${f2(gi.actual)}R</b> · Oczekiwany na dziś: <b class="${cls(gi.dailyTarget)}">${f2(gi.dailyTarget)}R</b> · Oczekiwany po całym okresie: <b class="${cls(gi.fullTarget)}">${f2(gi.fullTarget)}R</b></div>
+   <p class="s" style="margin-top:4px">${statusTxt}</p>
+   <p class="s mu" style="margin-top:4px">Wartość oczekiwana (EV): <b class="${cls(gi.ev)}">${f2(gi.ev)}R/trade</b> × ${gi.nTrades} tradów/okres (może być dodatnia, zerowa lub ujemna).</p>
+   <div class="g2" style="margin-top:8px">
+    <div><label style="margin-top:0">Tradów / tydzień</label><input type="number" min="1" max="100" value="${S.meta.goal.wTrades}" onchange="S.meta.goal.wTrades=Math.max(1,+this.value||8);save();render()"></div>
+    <div><label style="margin-top:0">Tradów / miesiąc</label><input type="number" min="1" max="400" value="${S.meta.goal.mTrades}" onchange="S.meta.goal.mTrades=Math.max(1,+this.value||32);save();render()"></div>
+   </div>
+  </div>
+ </div></div>`;
+}
+
+/* ---- pasek serii ---- */
+function streakStrip(ch,curStreak,curType){
+ const last=ch.slice(-14);
+ if(!last.length)return '';
+ const pills=last.map(t=>{const o=oc(t);const k=o==='TP'?'w':o==='SL'?'l':'b';const sym=o==='TP'?'W':o==='SL'?'L':'B';return `<span class="sk-pill ${k}" title="${t.date} ${o} ${f2(R(t))}R">${sym}</span>`}).join('');
+ return `<div class="c" style="padding:12px 14px"><div class="row"><span class="t" style="margin:0">Pasek serii (ostatnie ${last.length})</span><b class="${curType==='w'?'pos':curType==='l'?'neg':''}">${curStreak?curStreak+'× '+(curType==='w'?'zysk pod rząd':'strata pod rząd'):'brak aktywnej serii'}</b></div><div class="streak-strip">${pills}</div></div>`;
+}
+
+/* ---- radar do porównania reguł ---- */
+function radarCard(){
+ const RL=S.meta.rules;
+ if(RL.length<2)return '';
+ const ex=closed(S.trades);
+ const srt=ex.slice().sort((a,b)=>(a.date+a.time+a.id).localeCompare(b.date+b.time+b.id));
+ const half=new Set(srt.slice(0,Math.floor(srt.length/2)).map(t=>t.id));
+ const metrics=RL.map(r=>{
+  const g=ex.filter(t=>(t.rules||[]).includes(r.id)),s=st(g.map(R));
+  const h1=g.filter(t=>half.has(t.id)).reduce((a,t)=>a+R(t),0),h2=g.filter(t=>!half.has(t.id)).reduce((a,t)=>a+R(t),0);
+  const stab=(h1>0&&h2>0)?1:(h1>0||h2>0)?.5:.15;
+  return{r,n:g.length,wr:s.wr/100,sum:s.sum,avg:s.avg,stab};
+ });
+ const maxN=Math.max(1,...metrics.map(x=>x.n));
+ const maxSum=Math.max(1,...metrics.map(x=>Math.abs(x.sum)));
+ const maxAvg=Math.max(.5,...metrics.map(x=>Math.abs(x.avg)));
+ const axes=['Winrate','Σ R','Śr. R','Próba (n)','Stabilność'];
+ const cx=170,cy=148,rad=96,cols=['#d8c28f','#5bbf8f','#6ba4d9','#d96b66','#b48ce0'];
+ const pt=(ang,val)=>{const v=Math.max(.08,Math.min(1,val));return[cx+rad*v*Math.cos(ang),cy+rad*v*Math.sin(ang)]};
+ const rings=[.25,.5,.75,1].map(k=>{
+  const pts=axes.map((_,i)=>{const a=-Math.PI/2+i*(2*Math.PI/axes.length);return pt(a,k).map(n=>n.toFixed(1)).join(',')}).join(' ');
+  return `<polygon points="${pts}" fill="none" stroke="currentColor" stroke-opacity=".14"/>`;
+ }).join('');
+ const spokes=axes.map((lbl,i)=>{
+  const a=-Math.PI/2+i*(2*Math.PI/axes.length),[x2,y2]=pt(a,1),[lx,ly]=pt(a,1.18);
+  return `<line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="currentColor" stroke-opacity=".18"/><text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="9.5" fill="currentColor" fill-opacity=".75">${lbl}</text>`;
+ }).join('');
+ const polys=metrics.slice(0,5).map((m,idx)=>{
+  const vals=[
+   m.wr,
+   Math.max(.05,(m.sum+maxSum)/(2*maxSum)),
+   Math.max(.05,(m.avg+maxAvg)/(2*maxAvg)),
+   m.n/maxN,
+   m.stab
+  ];
+  const pts=vals.map((v,i)=>{const a=-Math.PI/2+i*(2*Math.PI/axes.length);return pt(a,v).map(n=>n.toFixed(1)).join(',')}).join(' ');
+  const col=cols[idx%cols.length];
+  return `<polygon points="${pts}" fill="${col}" fill-opacity=".16" stroke="${col}" stroke-width="2"/>`;
+ }).join('');
+ return `<div class="c"><div class="t">Radar porównania reguł</div><div class="radar-box"><svg class="radar-svg rv" viewBox="0 0 340 296">${rings}${spokes}${polys}</svg><div style="flex:1;min-width:190px">${metrics.slice(0,5).map((m,idx)=>`<div class="s" style="margin-bottom:6px"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${cols[idx%cols.length]};margin-right:6px"></span><b>${esc(m.r.name)}</b> <span class="mu">(n=${m.n})</span><br><span class="mu">WR ${Math.round(m.wr*100)}% · Σ ${f2(m.sum)}R · śr. ${f2(m.avg)}R</span></div>`).join('')}</div></div><p class="s mu" style="margin-top:6px">Porównuje reguły na 5 osiach (skuteczność, suma R, średnie R, liczebność próby i stabilność między połowami danych).</p></div>`;
+}
+
+/* ---- złoty błysk przy nowym rekordzie ---- */
+function checkRecords(C){
+ const b=S.meta.best||(S.meta.best={sum:null,wr:null,pf:null});
+ const s=st(C.map(R)),pfVal=s.pf===Infinity?null:+s.pf.toFixed(2);
+ const rec={sum:false,wr:false,pf:false};
+ if(C.length>=2){
+  if(b.sum==null||s.sum>b.sum+.004){b.sum=+s.sum.toFixed(2);rec.sum=true}
+  if((s.w+s.l)>=3&&(b.wr==null||s.wr>b.wr)){b.wr=s.wr;rec.wr=true}
+  if(pfVal!=null&&(b.pf==null||pfVal>b.pf+.004)){b.pf=pfVal;rec.pf=true}
+ }
+ save();
+ return rec;
+}
+
+/* ---- widok ---- */
+let tab='j',cal=new Date(),dk='zg',jf='';const miss=()=>S.trades.filter(t=>t.res==='SL'&&t.mfe==='');function qm(el,id,v){const t=S.trades.find(x=>x.id===id);if(!t)return;if(v===''){t.mfe='';}else{const p=+v,e=+t.entry;t.mfe=e?(t.dir==='Short'?+(e-p).toFixed(2):+(p-e).toFixed(2)):+v;}save();el.closest('.tr').style.opacity=.5;const e=$('#mc');if(e)e.textContent=miss().length}
+cal.setDate(1);
+const TABS=[['j','Dziennik'],['s','Statystyki'],['m','Symulacje'],['c','PnL'],['d','Dane']];
+let animNext=true;
+function countUp(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;document.querySelectorAll('.k b').forEach(el=>{const t=el.textContent,m=t.match(/^([^\d+\-−]*(?:\d+:)?[+\-−]?)(\d+(?:\.\d+)?)([\s\S]*)$/);if(!m)return;const to=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length,t0=performance.now(),D=700,step=n=>{const k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);if(k<1){el.textContent=m[1]+(to*e).toFixed(dec)+m[3];requestAnimationFrame(step)}else el.textContent=t};requestAnimationFrame(step)})}
+function render(){const an=animNext;if(sf&&sf!=='OB'&&!S.meta.strats.includes(sf))sf='';animNext=false;SCR=[];$('#m').classList.toggle('an',an);navUpd();({j:rJ,s:rS,m:rM,c:rC,d:rD})[tab]();const rbar=ruleBar();if(rbar)$('#m').insertAdjacentHTML('afterbegin',rbar);const b=bk();if(b)$('#m').insertAdjacentHTML('afterbegin',b);if(tab==='j'||tab==='s'){const cb=chkBanner();if(cb)$('#m').insertAdjacentHTML('afterbegin',cb)}if(tab==='j')$('#m').insertAdjacentHTML('afterbegin',kp(closed(T0()),checkRecords(closed(T0()))));$('#m').insertAdjacentHTML('afterbegin',sbar());[...$('#m').children].forEach((e,i)=>e.style.setProperty('--i',Math.min(i,9)));initScrub();if(an)countUp()}
+function bk(){const n=new Date(),sat=new Date(n.getFullYear(),n.getMonth(),n.getDate()-((n.getDay()+1)%7)).getTime(),t=S.meta.lastBackup;if(!S.trades.length||(t&&t>=sat))return '';return `<div class="c row"><span>${n.getDay()===6?'Dziś sobota, czas na kopię zapasową.':'Brak kopii z ostatniej soboty.'}</span><button class="b" onclick="exp()">Zapisz kopię</button></div>`}
+const tags=d=>[d.sent,d.trend,d.vol&&'zm. '+d.vol,d.macro&&'makro'].filter(Boolean).map(x=>`<span class="bd">${esc(x)}</span>`).join('');
+function rJ(){if(jf==='mfe'&&!miss().length)jf='';let T=[...T0()].sort((a,b)=>(b.date+b.time+b.id).localeCompare(a.date+a.time+a.id));if(jf==='mfe')T=T.filter(t=>t.res==='SL'&&t.mfe==='');const mn=miss().length;const sbInfo=streakInfo(closed(S.trades));let h=(mn||jf?`<div class="c row"><span><b id="mc">${mn}</b> stopów bez MFE. Uzupełnij je, żeby BE i ucięcie miały dane.</span><button class="b g" onclick="jf=jf==='mfe'?'':'mfe';render()">${jf==='mfe'?'Pokaż wszystkie':'Pokaż tylko te'}</button></div>`:'')+streakStrip(sbInfo.ch,sbInfo.k,sbInfo.ty),last='';
+ if(!T.length)h+='<div class="c mu">Brak tradów. Dotknij „+ Trade”.</div>';
+ T.forEach(t=>{if(t.date!==last){last=t.date;const dayClosed=closed(T0().filter(x=>x.date===t.date)),s=dayClosed.reduce((a,x)=>a+R(x),0),dCls=dayClosed.length?(s>0.004?'day-p':s<-0.004?'day-l':'day-b'):'';h+=`<div class="dh dh-box ${dCls}"><div><b>${dow(t.date)}, ${t.date}</b> <span class="${cls(s)}">${f2(s)}R</span><br>${tags(S.days[t.date]||{})}</div><button class="b g" onclick="openD('${t.date}')">✎ Dzień</button></div>`}
+  h+=`<div class="c tr" data-id="${t.id}" onclick="openT('${t.id}')"><div><b>${t.dir}</b><br><span class="bd ${t.res}">${t.res}</span></div><div class="mu s">${t.time||''} · ${t.entry} · SL ${t.sl} · TP ${t.tp} · 1:${rr(t).toFixed(2)}<br>${t.dur!==''&&t.dur!=null?`${fd(t.dur)} · `:''}${t.mfe!==''?`MFE ${t.mfe}$${t.mfeBe!==''&&t.mfeBe!=null?` (przed BE ${t.mfeBe}$)`:''} · `:''}${t.mae!==''&&t.mae!=null?`MAE ${t.mae}$ · `:''}${t.sent||'bez sentymentu'} · ${al(t)}${htfBadge(t)?' '+htfBadge(t):''}${t.stress?` · stres ${t.stress}/4`:''}${t.macro==='tak'?' · makro':''}${t.tf?' · '+t.tf:''}${t.sesM?' · '+t.sesM:''}${t.strat==='Inny'?` · <span class="bd">${esc(t.sname||'Inny')}</span>`:''}${mg(t)?` · ${mg(t).be?'BE@'+t.ba+'R ':''}${mg(t).cu?'✂'+t.cp+'%@'+t.ca+'R':''}`:''}${t.ep!==''&&t.ep!=null?` · entry ${t.ep}%`:''}${t.so!==''&&t.so!=null?` · SL ${t.so}×OB`:''}${t.res==='SL'&&t.slTP==='tak'?' · po SL → TP':''}${t.res==='NF'&&t.gap!==''&&t.gap!=null?` · brakło ${t.gap}$${t.nfTP==='tak'?' → poszło do TP':''}`:''}${t.ob?` · ${esc(t.ob)}`:''}${rb(t)?'<br>'+rb(t):''}</div><div class="num ${cls(R(t))}">${f2(R(t))}R</div>${jf==='mfe'?`<input type="number" step="any" placeholder="MFE (cena): najdalszy poziom w Twoją stronę" style="grid-column:1/-1" onclick="event.stopPropagation()" onchange="qm(this,'${t.id}',this.value)">`:''}</div>`});
+ $('#m').innerHTML=h}
+const GR='#5bbf8f',RD='#d96b66',GD='#bfa670';const gr=c=>c===GR?'url(#gG)':c===RD?'url(#gR)':c===GD?'url(#gY)':c;
+function pie(parts,size,center){const tot=parts.reduce((a,p)=>a+p.v,0);if(!tot)return '<p class="mu s">brak danych</p>';let off=25;return `<svg viewBox="0 0 42 42" width="${size}" height="${size}" data-c="${center}">${parts.filter(p=>p.v>0).map((p,i)=>{const pc=p.v/tot*100,s=`<circle class="pc" data-l="${p.l||''}" data-d="${p.d!=null?p.d:p.v}" data-p="${Math.round(pc)}" onclick="pieSel(this)" style="animation-delay:${i*.12}s" r="15.9155" cx="21" cy="21" fill="none" stroke="${gr(p.c)}" stroke-width="7" stroke-dasharray="${pc} ${100-pc}" stroke-dashoffset="${off}"/>`;off-=pc;return s}).join('')}<text class="ct" x="21" y="22.5" text-anchor="middle" font-size="8" fill="currentColor" font-family="Georgia">${center}</text><text class="cs" x="21" y="28" text-anchor="middle" font-size="3.4" fill="currentColor" fill-opacity=".65"></text></svg>`}
+function bars(rs){if(!rs.length)return '';const W=300,H=90,mx=Math.max(1,...rs.map(Math.abs)),bw=W/rs.length,mid=H/2;return `<svg class="rv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:90px"><line x1="0" x2="${W}" y1="${mid}" y2="${mid}" stroke="currentColor" stroke-opacity=".3"/>${rs.map((r,i)=>{const h=Math.abs(r)/mx*(mid-2);return `<rect x="${(i*bw+bw*.15).toFixed(2)}" width="${(bw*.7).toFixed(2)}" y="${r>=0?mid-h:mid}" height="${Math.max(h,1)}" fill="${gr(r>.004?GR:r<-.004?RD:GD)}" rx="1"/>`}).join('')}</svg>`}
+function spark(v,col,band){if(v.length<2)return '<p class="mu s">Za mało danych</p>';const mn=Math.min(0,...v),mx=Math.max(0,...v),W=300,H=90,y=a=>H-(a-mn)/((mx-mn)||1)*H,pts=v.map((a,i)=>(i/(v.length-1)*W)+','+y(a)).join(' '),X=i=>(i/(v.length-1)*W).toFixed(1);
+ const cone=band?`<polygon points="${band.map((b,i)=>X(i)+','+y(b).toFixed(1)).join(' ')} ${band.map((b,i)=>[X(i),y(-b).toFixed(1)]).reverse().map(a=>a.join(',')).join(' ')}" fill="rgba(191,166,112,.10)" stroke="rgba(191,166,112,.4)" stroke-width="1" vector-effect="non-scaling-stroke"/>`:'';
+ return `<svg class="rv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:90px">${cone}<polygon points="${pts} ${W},${y(0)} 0,${y(0)}" fill="url(#${col===GR?'gGa':'gRa'})"/><line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="3"/><polyline fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" points="${pts}"/></svg>`}
+const resPie=(a,sz)=>pie([{v:a.filter(t=>oc(t)==='TP').length,c:GR,l:'TP'},{v:a.filter(t=>oc(t)==='SL').length,c:RD,l:'SL'},{v:a.filter(t=>oc(t)==='BE').length,c:GD,l:'BE'}],sz,a.length);
+function items(t){const o={};Object.entries(DIM).forEach(([k,[n,f]])=>{const v=String(f(t));if(v==='brak'||v==='nie')return;o[k+'='+v]=n+': '+v});return o}
+function cmb(a,k,cb,s=0,c=[]){if(c.length===k){cb(c.slice());return}for(let i=s;i<a.length;i++){c.push(a[i]);cmb(a,k,cb,i+1,c);c.pop()}}
+function common(){const C=sorted(),W=C.filter(t=>oc(t)==='TP'),L=C.filter(t=>oc(t)==='SL');if(W.length<2||L.length<2)return '<p class="mu s">Za mało tradów (potrzeba min. 2 zyskownych i 2 stratnych).</p>';
+ const cnt=G=>{const m={},tx={};G.forEach(t=>Object.entries(items(t)).forEach(([k,v])=>{m[k]=(m[k]||0)+1;tx[k]=v}));return[m,tx]},[mw,tw]=cnt(W),[ml,tl]=cnt(L),[ma]=cnt(C),tx={...tl,...tw},N=C.length;
+ const rows=Object.keys({...mw,...ml}).filter(k=>ma[k]<N).map(k=>({t:tx[k],w:mw[k]||0,l:ml[k]||0,d:(mw[k]||0)/W.length-(ml[k]||0)/L.length}));
+ const cw=rows.filter(r=>r.w/W.length>=.7&&r.w>=2&&r.d>=.15).sort((a,b)=>b.w-a.w),cl=rows.filter(r=>r.l/L.length>=.7&&r.l>=2&&-r.d>=.15).sort((a,b)=>b.l-a.l);
+ const bdg=(a,n)=>a.length?a.map(r=>`<span class="bd">${esc(r.t)} (${r.w!==undefined&&n==='w'?r.w:r.l} z ${n==='w'?W.length:L.length})</span>`).join(''):'<span class="mu s">brak wyraźnych cech wspólnych</span>';
+ const tb=a=>a.length?`<table><tr><th>Cecha</th><th>Zyski</th><th>Straty</th></tr>${a.map(r=>`<tr><td>${esc(r.t)}</td><td>${r.w} z ${W.length}</td><td>${r.l} z ${L.length}</td></tr>`).join('')}</table>`:'<p class="mu s">brak</p>';
+ const best=rows.filter(r=>r.d>0&&r.w>=2).sort((a,b)=>b.d-a.d).slice(0,5),worst=rows.filter(r=>r.d<0&&r.l>=2).sort((a,b)=>a.d-b.d).slice(0,5);
+ const cn={};C.forEach(t=>Object.keys(items(t)).forEach(k=>cn[k]=(cn[k]||0)+1));const mp={};
+ C.forEach(t=>{const it=items(t),ids=Object.keys(it).filter(k=>cn[k]<N).sort();[2,3].forEach(z=>cmb(ids,z,c=>{const k=c.join('|');(mp[k]=mp[k]||{txt:c.map(i=>it[i]),ts:[]}).ts.push(t)}))});
+ const seen=new Set(),top=[];Object.values(mp).filter(o=>o.ts.length>=4).map(o=>({...o,s:st(o.ts.map(R))})).filter(o=>o.s.sum>0).sort((a,b)=>b.s.sum-a.s.sum||b.ts.length-a.ts.length).forEach(o=>{const k=o.ts.map(t=>t.id).sort().join();if(seen.has(k)||top.length>=3)return;seen.add(k);top.push(o)});
+ const ix={};C.forEach((t,i)=>ix[t.id]=i);const stab=o=>{const qs=[0,1,2,3].map(q=>{const sub=o.ts.filter(t=>Math.min(3,Math.floor(ix[t.id]/N*4))===q);return{n:sub.length,s:sub.reduce((x,t)=>x+R(t),0)}});const posQ=qs.filter(q=>q.n>0&&q.s>0).length,actQ=qs.filter(q=>q.n>0).length;return `<div class="q4-grid">${qs.map((q,idx)=>`<div class="q4-cell"><span class="mu">Q${idx+1}</span><br><b class="${q.n?cls(q.s):'mu'}">${q.n?f2(q.s)+'R':'–'}</b><br><small class="mu">${q.n} tr.</small></div>`).join('')}</div><div class="s" style="margin-top:4px">${posQ>=3?'<b class="pos">✓ Stabilne w czasie ('+posQ+'/'+actQ+' kwartyli na plusie)</b>':posQ>=2?'<b>~ Częściowo stabilne ('+posQ+'/'+actQ+' kwartyli na plusie)</b>':'<b class="neg">✗ Niestabilne między kwartylami ('+posQ+'/'+actQ+' na plusie)</b>'}</div>`};
+ const pt=permTest(C,mp,top.length?top[0].s.sum:null),permP=pt?`<div style="margin-top:10px;padding:10px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid rgba(191,166,112,.18)"><div class="row"><b class="s">Test permutacyjny kombinacji cech (odsiewanie szumu)</b><select style="width:auto;padding:4px 8px;font-size:12px" onchange="S.meta.permB=+this.value;save();rS()">${[400,1000,2500].map(v=>`<option value="${v}" ${(S.meta.permB||1000)===v?'selected':''}>${v} losowań</option>`).join('')}</select></div><p class="s" style="margin-top:6px">Po przetasowaniu Twoich wyników <b>${pt.B}</b> razy, w <b>${Math.round(pt.p*100)}%</b> losowań (<b>p = ${pt.p.toFixed(3)}</b>) najlepsza przypadkowa kombinacja spośród <b>${pt.n}</b> możliwych osiągała min. <b>${f2(top[0].s.sum)}R</b> (mediana losowego maksimum: ${f2(pt.medRnd)}R, próg 95%: ${f2(pt.p95Rnd)}R). ${pt.p<.05?'<b class="pos">✓ Przewaga kombinacji istotna statystycznie (mało prawdopodobny przypadek).</b>':pt.p<.2?'<b>~ Wynik obiecujący, ale nadal w strefie niepewności małej próby.</b>':'<b class="neg">✕ Bardzo możliwe, że to efekt data-miningu / przypadku z małej próby.</b>'}</p></div>`:'';
+ return `<p class="s mu" style="margin:6px 0 4px">Wspólne dla ≥70% zyskownych tradów (${W.length}) i wyraźnie rzadsze w stratach:</p>${bdg(cw,'w')}<p class="s mu" style="margin:10px 0 4px">Wspólne dla ≥70% stratnych (${L.length}) i wyraźnie rzadsze w zyskach:</p>${bdg(cl,'l')}
+ <p class="s mu" style="margin:12px 0 4px">Cechy, które częściej występują w zyskach:</p>${tb(best)}<p class="s mu" style="margin:12px 0 4px">Cechy, które częściej występują w stratach:</p>${tb(worst)}
+ <p class="s mu" style="margin:12px 0 4px">Najlepsze kombinacje (2–3 cechy, min. 4 tradów):</p>${top.length?top.map((o,i)=>`<div style="margin-bottom:8px"><b style="color:var(--au2)">#${i+1}</b> ${o.txt.map(x=>`<span class="bd">${esc(x)}</span>`).join('')}<br><span class="s mu">${o.ts.length} tradów · winrate ${o.s.wr}% (z ${o.s.w+o.s.l}) · </span><b class="${cls(o.s.sum)}">${f2(o.s.sum)}R</b>${stab(o)}</div>`).join(''):'<span class="mu s">brak kombinacji spełniających kryteria</span>'}${permP}<p class="s mu" style="margin-top:8px">Przy małej próbie to hipotezy, nie pewniki.</p>`}
+
+/* ---- 1. Wykres MFE vs MAE (scatter / rozrzut) ---- */
+function mfeMaeScatter(C){
+ const pts=C.filter(t=>t.res==='TP'&&mR(t)!=null&&t.mae!==''&&t.mae!=null&&!isNaN(+t.mae)&&risk(t)>0).map(t=>({mfe:mR(t),mae:+t.mae/risk(t),res:oc(t),r:R(t),d:t.date}));
+ if(pts.length<2)return `<div class="c"><div class="t">Wykres MFE vs MAE (rozrzut)</div><p class="s mu">Wpisuj jednocześnie MFE i MAE w tradach (min. 2 trady z oboma polami), aby zobaczyć, jak głęboko cena cofała się przeciw Tobie przed osiągnięciem zysku. Masz: ${pts.length}.</p></div>`;
+ const maxX=Math.max(1.1,...pts.map(p=>p.mae*1.1)),maxY=Math.max(2,...pts.map(p=>p.mfe*1.1));
+ const W=320,H=190,padL=32,padB=24,padT=12,padR=14,pw=W-padL-padR,ph=H-padT-padB;
+ const X=v=>padL+(v/maxX)*pw,Y=v=>padT+ph-(v/maxY)*ph;
+ const dots=pts.map(p=>{const col=p.res==='TP'?GR:p.res==='SL'?RD:GD;return `<circle cx="${X(p.mae).toFixed(1)}" cy="${Y(p.mfe).toFixed(1)}" r="4.5" fill="${col}" fill-opacity=".85" stroke="#0b0b0c" stroke-width="1"><title>${p.d} · MAE ${p.mae.toFixed(2)}R · MFE ${p.mfe.toFixed(2)}R (${f2(p.r)}R)</title></circle>`}).join('');
+ const avgWinMae=avg(pts.filter(p=>p.res==='TP').map(p=>p.mae));
+ return `<div class="c"><div class="t">Wykres MFE vs MAE (rozrzut)</div>
+ <svg class="rv" viewBox="0 0 ${W} ${H}" style="width:100%;max-width:520px;display:block;margin:0 auto">
+  <line x1="${padL}" y1="${padT+ph}" x2="${W-padR}" y2="${padT+ph}" stroke="currentColor" stroke-opacity=".28"/>
+  <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${padT+ph}" stroke="currentColor" stroke-opacity=".28"/>
+  <line x1="${X(Math.min(1,maxX)).toFixed(1)}" y1="${padT}" x2="${X(Math.min(1,maxX)).toFixed(1)}" y2="${padT+ph}" stroke="${RD}" stroke-opacity=".4" stroke-dasharray="3"/>
+  <line x1="${padL}" y1="${Y(1).toFixed(1)}" x2="${W-padR}" y2="${Y(1).toFixed(1)}" stroke="${GD}" stroke-opacity=".35" stroke-dasharray="3"/>
+  <text x="${W-padR}" y="${H-5}" text-anchor="end" font-size="9" fill="currentColor" fill-opacity=".65">MAE (cofnięcie w R) →</text>
+  <text x="${padL+4}" y="${padT+8}" font-size="9" fill="currentColor" fill-opacity=".65">↑ MFE (ruch w Twoją stronę, R)</text>
+  <text x="${padL-4}" y="${Y(1).toFixed(1)}" text-anchor="end" dominant-baseline="middle" font-size="8.5" fill="currentColor" fill-opacity=".6">1R</text>
+  <text x="${X(Math.min(1,maxX)).toFixed(1)}" y="${padT+ph+11}" text-anchor="middle" font-size="8.5" fill="${RD}">1R SL</text>
+  ${dots}
+ </svg>
+ <div class="lg"><i style="background:${GR}"></i>TP<i style="background:${RD}"></i>SL<i style="background:${GD}"></i>BE · Śr. MAE przy wygranych: <b>${pts.some(p=>p.res==='TP')?avgWinMae.toFixed(2)+'R':'–'}</b> (n=${pts.length})</div></div>`;
+}
+
+/* ---- 2. Wykres „zostawionego zysku” (left on the table) ---- */
+function leftOnTableCard(C){
+ const items=C.filter(t=>mR(t)!=null).map(t=>{const real=R(t),mfe=mR(t),left=Math.max(0,+(mfe-real).toFixed(2));return{t,real,mfe,left}}).filter(x=>x.left>0.02);
+ if(!items.length)return `<div class="c"><div class="t">Zostawiony zysk na stole (MFE − wynik)</div><p class="s mu">Brak tradów z MFE wyższym niż zrealizowany wynik (wpisuj MFE przy SL i ruch za TP przy wygranych).</p></div>`;
+ const totLeft=items.reduce((a,x)=>a+x.left,0),avgLeft=avg(items.map(x=>x.left));
+ const top=items.slice().sort((a,b)=>b.left-a.left).slice(0,12);
+ const mx=Math.max(1,...top.map(x=>x.mfe));
+ const barsHtml=top.map(x=>{
+  const wReal=Math.max(0,Math.min(100,(Math.max(0,x.real)/mx)*100));
+  const wLeft=Math.max(2,Math.min(100-wReal,(x.left/mx)*100));
+  return `<div style="margin-bottom:7px"><div class="row s"><span>${x.t.date} · ${x.t.dir} <span class="bd ${x.t.res}">${x.t.res}</span></span><span>wynik <b class="${cls(x.real)}">${f2(x.real)}R</b> · MFE <b>${x.mfe.toFixed(2)}R</b> · zostawiono <b style="color:var(--au2)">+${x.left.toFixed(2)}R</b></span></div><div style="height:10px;border-radius:6px;background:rgba(255,255,255,.06);overflow:hidden;display:flex;margin-top:3px"><div style="width:${wReal.toFixed(1)}%;background:${GR}"></div><div style="width:${wLeft.toFixed(1)}%;background:rgba(216,194,143,.75)"></div></div></div>`;
+ }).join('');
+ return `<div class="c"><div class="t">Zostawiony zysk na stole (Left on the Table)</div>
+ <div class="ks" style="margin:0 0 10px"><div class="k"><b style="color:var(--au2)">+${totLeft.toFixed(2)}R</b><span>Łącznie zostawione (${items.length} tr.)</span></div><div class="k"><b>+${avgLeft.toFixed(2)}R</b><span>Średnio na trade</span></div></div>
+ ${barsHtml}<p class="s mu" style="margin-top:6px">Zielony pasek to zrealizowany zysk, złoty to różnica między maksymalnym MFE a zamknięciem pozycji (TP/BE/SL).</p></div>`;
+}
+
+/* ---- 3. Skala głębokości OB (0–100%) ---- */
+function obDepthScaleCard(T){
+ const valid=T.filter(t=>t.strat!=='Inny'&&t.ep!==''&&t.ep!=null&&!isNaN(+t.ep)&&+t.ep>=0&&+t.ep<=100);
+ if(!valid.length)return '';
+ const dots=valid.map(t=>{const c=t.res==='TP'?'tp':t.res==='SL'?'sl':'nf';return `<span class="ob-dot ${c}" style="left:${+t.ep}%" title="${t.date} ${t.dir} · ${t.ep}% OB (${t.res})"></span>`}).join('');
+ const bins=[0,20,40,60,80].map((b,i)=>{const sub=valid.filter(t=>+t.ep>=b&&+t.ep<(i===4?101:b+20));const tp=sub.filter(t=>t.res==='TP').length,sl=sub.filter(t=>t.res==='SL').length,nf=sub.filter(t=>t.res==='NF').length;return{lbl:`${b}–${b+20}%`,n:sub.length,tp,sl,nf,rej:sub.length?Math.round((tp+sl)/sub.length*100):0}});
+ const bestRej=bins.filter(b=>b.n>0).sort((a,b)=>b.tp-a.tp||b.rej-a.rej)[0];
+ return `<div class="c"><div class="t">Skala głębokości Order Blocka (0–100%)</div>
+ <div class="row s mu"><span>0% (zewn. krawędź / ekstremum)</span><span>50% (EQ)</span><span>100% (wewn. krawędź)</span></div>
+ <div class="ob-bar">${[20,40,50,60,80].map(p=>`<span class="ob-tick" style="left:${p}%"></span>`).join('')}${dots}</div>
+ <div class="lg"><i style="background:${GR}"></i>TP<i style="background:${RD}"></i>SL<i style="background:${GD}"></i>NF (nie weszło)${bestRej?` · Najczęstsze odrzucenie (TP): <b>${bestRej.lbl}</b> (${bestRej.tp} TP / ${bestRej.n} zleceń)`:''}</div></div>`;
+}
+
+/* ---- 4. Karta „rozkład RR” (histogram) ---- */
+function rrHistCard(C){
+ if(!C.length)return '';
+ const buckets=[
+  {lbl:'< 1:1',fn:r=>r<1-1e-9},
+  {lbl:'1:1 – 1:1.49',fn:r=>r>=1-1e-9&&r<1.5-1e-9},
+  {lbl:'1:1.5 – 1:1.99',fn:r=>r>=1.5-1e-9&&r<2-1e-9},
+  {lbl:'1:2 – 1:2.99',fn:r=>r>=2-1e-9&&r<3-1e-9},
+  {lbl:'≥ 1:3',fn:r=>r>=3-1e-9}
+ ];
+ const rows=buckets.map(b=>{const g=C.filter(t=>b.fn(rr(t)));return{lbl:b.lbl,n:g.length,sum:g.reduce((a,t)=>a+R(t),0),wr:st(g.map(R)).wr}});
+ const maxN=Math.max(1,...rows.map(r=>r.n));
+ return `<div class="c"><div class="t">Rozkład planowanego RR (histogram)</div>
+ ${rows.map(r=>`<div class="hist-row"><span><b>${r.lbl}</b></span><div class="hist-track"><div class="hist-fill" style="width:${(r.n/maxN*100).toFixed(1)}%"></div></div><span style="text-align:right"><b>${r.n}</b> <small class="mu">(${Math.round(r.n/C.length*100)}%)</small></span></div>`).join('')}
+ </div>`;
+}
+
+/* ---- 6. Karta czasu trwania vs MFE ---- */
+function durVsMfeCard(C){
+ const T=C.filter(t=>t.dur!==''&&t.dur!=null&&!isNaN(+t.dur)&&mR(t)!=null);
+ if(T.length<3)return `<div class="c"><div class="t">Czas trwania vs MFE</div><p class="s mu">Wpisuj czas trwania (min) oraz MFE (min. 3 trady), aby sprawdzić, czy dłużej trzymane pozycje dają większe MFE, czy tylko rosnące ryzyko cofnięcia. Masz: ${T.length}.</p></div>`;
+ const order=['<5 min','5–15 min','15–30 min','30–60 min','1–2 h','>2 h'],g={};
+ T.forEach(t=>(g[dB(t.dur)]=g[dB(t.dur)]||[]).push(t));
+ const rows=order.filter(k=>g[k]).map(k=>{
+  const a=g[k],avgM=avg(a.map(mR)),avgRes=avg(a.map(R)),giveback=Math.max(0,avgM-avgRes);
+  return `<tr><td>${k}</td><td>${a.length}</td><td><b>${avgM.toFixed(2)}R</b></td><td class="${cls(avgRes)}">${f2(avgRes)}R</td><td class="neg">-${giveback.toFixed(2)}R</td></tr>`;
+ }).join('');
+ return `<div class="c"><div class="t">Czas trwania vs MFE</div>
+ <div style="overflow-x:auto"><table><tr><th>Czas trwania</th><th>n</th><th>Śr. MFE</th><th>Śr. wynik</th><th>Cofnięcie od MFE</th></tr>${rows}</table></div>
+ <p class="s mu" style="margin-top:8px">Porównuje maksymalny zasięg ruchu (MFE) z faktycznie dowiezionym wynikiem w zależności od długości trzymania pozycji.</p></div>`;
+}
+
+/* ---- 7. Karta „efektywność ucięcia częściowego” ---- */
+function partialCutEffCard(C){
+ const cutTrades=C.filter(t=>t.cm==='tak'&&+t.cp>0&&+t.ca>0);
+ if(!cutTrades.length)return `<div class="c"><div class="t">Efektywność ucięcia częściowego</div><p class="s mu">Brak tradów z zaznaczonym ucięciem części pozycji. Gdy zaznaczysz „Ucięcie części pozycji → Tak” w tradzie, zobaczysz tu bilans R zrealizowanego na części pozycji vs R utraconego na reszcie.</p></div>`;
+ let realizedPart=0,lostOnRest=0,savedOnSL=0;
+ cutTrades.forEach(t=>{
+  const f=Math.min(1,+t.cp/100),L=+t.ca,rw=rr(t);
+  realizedPart+=f*L;
+  if(t.res==='TP'){lostOnRest+=(1-f)*Math.max(0,rw-L)}
+  else if(t.res==='SL'){savedOnSL+=f*(L+1)}
+ });
+ const netBenefit=+(savedOnSL-lostOnRest).toFixed(2);
+ return `<div class="c"><div class="t">Efektywność ucięcia częściowego (${cutTrades.length} tr.)</div>
+ <div class="ks" style="margin:0 0 8px">
+  <div class="k"><b class="pos">+${realizedPart.toFixed(2)}R</b><span>Zrealizowane na części</span></div>
+  <div class="k"><b class="neg">-${lostOnRest.toFixed(2)}R</b><span>Oddane przy TP (reszta)</span></div>
+  <div class="k"><b class="pos">+${savedOnSL.toFixed(2)}R</b><span>Ocalone przy SL</span></div>
+  <div class="k"><b class="${cls(netBenefit)}">${f2(netBenefit)}R</b><span>Bilans netto ucięcia</span></div>
+ </div>
+ <p class="s mu">Porównuje R zabezpieczone przed stopem z zyskiem oddanym na uciętej części pozycji, gdy cena dotarła do pełnego TP.</p></div>`;
+}
+
+/* ---- 9. Karta „najlepszy i najgorszy dzień tygodnia” z mini-wykresem ---- */
+function bestWorstDowCard(C){
+ const days=['Pn','Wt','Śr','Cz','Pt','So','Nd'];
+ const stats=days.map(d=>{const g=C.filter(t=>dow(t.date)===d);return{d,n:g.length,sum:g.reduce((a,t)=>a+R(t),0),wr:st(g.map(R)).wr}}).filter(x=>x.n>0);
+ if(!stats.length)return '';
+ const best=stats.slice().sort((a,b)=>b.sum-a.sum)[0];
+ const worst=stats.slice().sort((a,b)=>a.sum-b.sum)[0];
+ const maxAbs=Math.max(0.5,...stats.map(x=>Math.abs(x.sum)));
+ const cols=days.map(d=>{
+  const x=stats.find(s=>s.d===d);
+  if(!x)return `<div class="dow-col"><span class="mu">–</span><div class="dow-bar" style="height:4px;background:rgba(255,255,255,.08)"></div><span class="mu">${d}</span></div>`;
+  const h=Math.max(6,Math.round((Math.abs(x.sum)/maxAbs)*52));
+  const col=x.sum>0.004?GR:x.sum<-0.004?RD:GD;
+  return `<div class="dow-col"><b class="${cls(x.sum)}" style="font-size:10px">${f2(x.sum)}</b><div class="dow-bar" style="height:${h}px;background:${col}"></div><span class="mu">${d}</span></div>`;
+ }).join('');
+ return `<div class="c"><div class="t">Najlepszy i najgorszy dzień tygodnia</div>
+ <div class="ks" style="margin:0 0 6px">
+  <div class="k"><b class="pos">${best.d} (${f2(best.sum)}R)</b><span>Najlepszy dzień · WR ${best.wr}% (${best.n} tr.)</span></div>
+  <div class="k"><b class="neg">${worst.d} (${f2(worst.sum)}R)</b><span>Najsłabszy dzień · WR ${worst.wr}% (${worst.n} tr.)</span></div>
+ </div>
+ <div class="dow-bars">${cols}</div></div>`;
+}
+
+/* ---- 10. Wskaźnik „bliskości do SL” przy wygranych tradach ---- */
+function slProximityCard(C){
+ const wins=C.filter(t=>t.res==='TP'&&t.mae!==''&&t.mae!=null&&!isNaN(+t.mae)&&risk(t)>0);
+ if(!wins.length)return `<div class="c"><div class="t">Bliskość do SL przy wygranych tradach</div><p class="s mu">Wpisuj MAE ($) przy wygranych tradach, aby zmierzyć, ile zapasu zostało do Stop Lossa.</p></div>`;
+ const used=wins.map(t=>Math.min(100,Math.max(0,(+t.mae/risk(t))*100)));
+ const avgUsed=avg(used),avgBuffer=100-avgUsed,closeCalls=used.filter(p=>p>=80).length;
+ return `<div class="c"><div class="t">Bliskość do SL przy wygranych tradach (${wins.length} tr.)</div>
+ <div class="row s"><span>Średnie wykorzystanie dystansu SL: <b>${avgUsed.toFixed(0)}%</b></span><span>Średni zapas do SL: <b class="pos">${avgBuffer.toFixed(0)}%</b></span></div>
+ <div class="gauge-bar"><div class="gauge-fill" style="width:${avgUsed.toFixed(1)}%;background:${avgUsed>75?RD:avgUsed>50?GD:GR}"></div></div>
+ <p class="s mu">W <b>${closeCalls} z ${wins.length}</b> wygranych tradów cena zbliżyła się na ≥80% odległości do SL („o włos od wybicia”).</p></div>`;
+}
+
+/* ---- 11. Wskaźnik „bliskości do TP” przy tradach zakończonych SL lub NF ---- */
+function tpProximityCard(T){
+ const slWithMfe=T.filter(t=>t.res==='SL'&&mR(t)!=null&&rr(t)>0).map(t=>Math.min(100,Math.max(0,(mR(t)/rr(t))*100)));
+ const nfWithGap=T.filter(t=>t.res==='NF'&&t.gap!==''&&t.gap!=null&&!isNaN(+t.gap)&&risk(t)>0);
+ const nfReachedTp=nfWithGap.filter(t=>t.nfTP==='tak').length;
+ if(!slWithMfe.length&&!nfWithGap.length)return `<div class="c"><div class="t">Bliskość do TP przy SL i NF</div><p class="s mu">Uzupełniaj MFE przy stopach oraz „Brakowało do entry ($)” przy NF, aby zobaczyć, jak blisko celu była cena.</p></div>`;
+ const avgPct=slWithMfe.length?avg(slWithMfe):0,near80=slWithMfe.filter(p=>p>=80).length;
+ return `<div class="c"><div class="t">Bliskość do TP przy tradach SL oraz NF</div>
+ ${slWithMfe.length?`<div class="row s"><span>Średnie dojście do TP przed SL: <b>${avgPct.toFixed(0)}%</b> drogi</span><span>≥80% drogi do TP: <b style="color:var(--au2)">${near80} z ${slWithMfe.length}</b> stopów</span></div><div class="gauge-bar"><div class="gauge-fill" style="width:${avgPct.toFixed(1)}%;background:linear-gradient(90deg,#bfa670,#5bbf8f)"></div></div>`:''}
+ ${nfWithGap.length?`<p class="s mu" style="margin-top:6px">Trady NF (nie weszło): średnio brakowało <b>${avg(nfWithGap.map(t=>+t.gap)).toFixed(2)} $</b> do entry · <b>${nfReachedTp} z ${nfWithGap.length}</b> poszło potem prosto do TP.</p>`:''}</div>`;
+}
+
+/* ---- 14. Wskaźnik „zgodności z HTF 1h” ---- */
+function htf1hCard(C){
+ const tagged=C.filter(t=>t.htf1h);
+ if(!tagged.length)return `<div class="c"><div class="t">Zgodność z HTF 1h</div><p class="s mu">Wybieraj „Trend / kierunek HTF 1h” w formularzu tradu, aby porównać setupy zgodne z wyższym interwałem przeciw setupom pod trend 1h.</p></div>`;
+ const groups=['zgodny z HTF 1h','przeciw HTF 1h','neutralny'].map(lbl=>{const g=tagged.filter(t=>htfState(t)===lbl);return{lbl,g,s:st(g.map(R))}}).filter(x=>x.g.length);
+ return `<div class="c"><div class="t">Zgodność z HTF 1h (${tagged.length} tradów)</div>
+ <div style="overflow-x:auto"><table><tr><th>Kierunek względem 1h</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>Śr. R</th></tr>
+ ${groups.map(x=>`<tr><td>${x.lbl==='zgodny z HTF 1h'?'<span class="bd htf-ok">Zgodny z HTF 1h</span>':x.lbl==='przeciw HTF 1h'?'<span class="bd htf-no">Przeciw HTF 1h</span>':'<span class="bd htf-nt">Neutralny 1h</span>'}</td><td>${x.s.n}</td><td>${x.s.w}/${x.s.l}</td><td>${x.s.wr}%</td><td class="${cls(x.s.sum)}">${f2(x.s.sum)}</td><td>${f2(x.s.avg)}</td></tr>`).join('')}
+ </table></div></div>`;
+}
+
+/* ---- 15. Karta „seria bez straty / bez wygranej” z wizualnym licznikiem rekordów ---- */
+function streakRecordsCard(C){
+ if(!C.length)return '';
+ let curNoLoss=0,maxNoLoss=0,curNoWin=0,maxNoWin=0;
+ C.forEach(t=>{
+  const r=R(t);
+  if(r>=-0.05){curNoLoss++;maxNoLoss=Math.max(maxNoLoss,curNoLoss)}else curNoLoss=0;
+  if(r<=0.05){curNoWin++;maxNoWin=Math.max(maxNoWin,curNoWin)}else curNoWin=0;
+ });
+ const pctNL=maxNoLoss?Math.min(100,Math.round(curNoLoss/maxNoLoss*100)):0;
+ const pctNW=maxNoWin?Math.min(100,Math.round(curNoWin/maxNoWin*100)):0;
+ return `<div class="c"><div class="t">Seria bez straty / bez wygranej · licznik rekordów</div>
+ <div class="g2">
+  <div><div class="row s"><span>Bez straty (TP/BE)</span><span><b>${curNoLoss}</b> / rekord <b class="pos">${maxNoLoss}</b></span></div><div class="gauge-bar"><div class="gauge-fill" style="width:${pctNL}%;background:${GR}"></div></div></div>
+  <div><div class="row s"><span>Bez wygranej (SL/BE)</span><span><b>${curNoWin}</b> / rekord <b class="neg">${maxNoWin}</b></span></div><div class="gauge-bar"><div class="gauge-fill" style="width:${pctNW}%;background:${RD}"></div></div></div>
+ </div></div>`;
+}
+
+/* ---- 16. Wykres „odległości SL w szerokościach OB” a odsetek wybić przed ruchem kierunkowym ---- */
+function slWidthSweepCard(C){
+ const T=C.filter(t=>t.strat!=='Inny'&&t.so!==''&&t.so!=null&&!isNaN(+t.so));
+ if(T.length<2)return '';
+ const bins=[
+  {lbl:'< 0,15 × OB',fn:v=>v<0.15},
+  {lbl:'0,15 – 0,30 × OB',fn:v=>v>=0.15&&v<=0.30},
+  {lbl:'0,30 – 0,50 × OB',fn:v=>v>0.30&&v<=0.50},
+  {lbl:'> 0,50 × OB',fn:v=>v>0.50}
+ ];
+ const rows=bins.map(b=>{
+  const g=T.filter(t=>b.fn(+t.so));
+  if(!g.length)return null;
+  const sls=g.filter(t=>t.res==='SL');
+  const swept=sls.filter(t=>t.slTP==='tak');
+  const sweepRate=sls.length?Math.round(swept.length/sls.length*100):0;
+  const allSlRate=Math.round(sls.length/g.length*100);
+  return{lbl:b.lbl,n:g.length,slN:sls.length,sweptN:swept.length,sweepRate,allSlRate};
+ }).filter(Boolean);
+ if(!rows.length)return '';
+ return `<div class="c"><div class="t">Odległość SL w szerokościach OB a odsetek wybić przed ruchem</div>
+ ${rows.map(r=>`<div style="margin-bottom:8px"><div class="row s"><span><b>${r.lbl}</b> <span class="mu">(n=${r.n}, SL: ${r.slN})</span></span><span>Wybić przed TP: <b class="${r.sweepRate>50?'neg':''}">${r.sweptN}/${r.slN} (${r.sweepRate}%)</b> · udział SL: ${r.allSlRate}%</span></div><div class="hist-track"><div class="hist-fill" style="width:${r.sweepRate}%;background:${r.sweepRate>50?RD:GD}"></div></div></div>`).join('')}
+ <p class="s mu" style="margin-top:6px">Pokazuje, jak często ciasny SL względem szerokości OB kończy się wybiciem („po SL cena doszła do TP = Tak”).</p></div>`;
+}
+
+
+/* ---- NOWE ANALIZY 1–10 ---- */
+function edgeStatStr(rs){
+ const n=rs.length;if(n<5)return 'za mała próba (n='+n+')';
+ const m=avg(rs),sd=Math.sqrt(rs.reduce((a,r)=>a+(r-m)**2,0)/(n-1)),se=sd/Math.sqrt(n),lo=m-1.96*se,hi=m+1.96*se;
+ if(lo>0)return `<b class="pos">✓ Przewaga istotna</b> (95% CI: ${f2(lo)}…${f2(hi)}R)`;
+ if(hi<0)return `<b class="neg">✕ Istotnie ujemne</b> (95% CI: ${f2(lo)}…${f2(hi)}R)`;
+ return `<span class="mu">Nieistotne (95% CI: ${f2(lo)}…${f2(hi)}R)</span>`;
+}
+
+/* 1. Test przewagi wyłącznie w oknie czasowym (domyślnie 08:00–12:00) vs poza oknem */
+function timeWindowCard(C){
+ const tw=S.meta.timeWin||(S.meta.timeWin={from:'08:00',to:'12:00'});
+ const T=C.filter(t=>t.time&&t.time.length>=5);
+ const toMin=s=>{const[h,m]=s.split(':').map(Number);return h*60+m};
+ const fM=toMin(tw.from||'08:00'),tM=toMin(tw.to||'12:00');
+ const inWin=t=>{const x=toMin(t.time);return fM<=tM?(x>=fM&&x<=tM):(x>=fM||x<=tM)};
+ const gIn=T.filter(inWin),gOut=T.filter(t=>!inWin(t));
+ const sIn=st(gIn.map(R)),sOut=st(gOut.map(R));
+ return `<div class="c"><div class="t">Test przewagi w oknie godzinowym vs poza oknem</div>
+ <div class="g2" style="margin-bottom:8px">
+  <div><label style="margin-top:0">Początek okna</label><input type="time" value="${esc(tw.from)}" onchange="S.meta.timeWin.from=this.value||'08:00';save();rS()"></div>
+  <div><label style="margin-top:0">Koniec okna</label><input type="time" value="${esc(tw.to)}" onchange="S.meta.timeWin.to=this.value||'12:00';save();rS()"></div>
+ </div>
+ <div class="row" style="gap:6px;justify-content:flex-start;margin-bottom:10px">
+  <button class="b g" onclick="S.meta.timeWin={from:'08:00',to:'12:00'};save();rS()">08:00–12:00</button>
+  <button class="b g" onclick="S.meta.timeWin={from:'09:00',to:'11:30'};save();rS()">09:00–11:30</button>
+  <button class="b g" onclick="S.meta.timeWin={from:'14:00',to:'17:30'};save();rS()">14:00–17:30</button>
+ </div>
+ ${T.length?`<div style="overflow-x:auto"><table><tr><th>Przedział</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>EV (Śr. R)</th><th>Istotność przewagi</th></tr>
+  <tr><td><b>W oknie (${esc(tw.from)}–${esc(tw.to)})</b></td><td>${sIn.n}</td><td>${sIn.w}/${sIn.l}</td><td>${sIn.wr}%</td><td class="${cls(sIn.sum)}"><b>${f2(sIn.sum)}</b></td><td class="${cls(sIn.avg)}"><b>${f2(sIn.avg)}</b></td><td>${edgeStatStr(gIn.map(R))}</td></tr>
+  <tr><td>Poza oknem</td><td>${sOut.n}</td><td>${sOut.w}/${sOut.l}</td><td>${sOut.wr}%</td><td class="${cls(sOut.sum)}">${f2(sOut.sum)}</td><td class="${cls(sOut.avg)}">${f2(sOut.avg)}</td><td>${edgeStatStr(gOut.map(R))}</td></tr>
+ </table></div>`:'<p class="s mu">Brak tradów z wpisaną godziną wejścia.</p>'}
+ <p class="s mu" style="margin-top:8px">Porównuje wyłącznie trady otwarte w wybranym oknie czasowym z resztą sesji (trady bez godziny są pominięte: ${C.length-T.length}).</p></div>`;
+}
+
+/* 2. Badanie głębokości wejścia w OB (0–30%, 30–60%, 60–100%) pod kątem EV na zlecenie (wliczając NF) */
+function obDepthEvCard(T){
+ const has=v=>v!==''&&v!=null&&!isNaN(+v);
+ const obTrades=T.filter(t=>t.strat!=='Inny'&&has(t.ep)&&+t.ep>=0&&+t.ep<=100);
+ if(!obTrades.length)return '';
+ const zones=[
+  {lbl:'0–30% (płytko)',fn:v=>v>=0&&v<30},
+  {lbl:'30–60% (środek / EQ)',fn:v=>v>=30&&v<60},
+  {lbl:'60–100% (głęboko)',fn:v=>v>=60&&v<=100}
+ ];
+ const rows=zones.map(z=>{
+  const all=obTrades.filter(t=>z.fn(+t.ep));
+  const filled=all.filter(t=>t.res!=='NF');
+  const nf=all.filter(t=>t.res==='NF');
+  const s=st(filled.map(R));
+  const fillRate=all.length?Math.round(filled.length/all.length*100):0;
+  const evOrder=all.length?s.sum/all.length:0;
+  const nfToTp=nf.filter(t=>t.nfTP==='tak');
+  const lostR=nfToTp.reduce((a,t)=>a+rr(t),0);
+  return{lbl:z.lbl,allN:all.length,fillN:filled.length,nfN:nf.length,fillRate,wr:s.wr,sum:s.sum,evFilled:s.avg,evOrder,nfToTpN:nfToTp.length,lostR};
+ }).filter(r=>r.allN>0);
+ const bestZone=rows.slice().sort((a,b)=>b.evOrder-a.evOrder)[0];
+ return `<div class="c"><div class="t">Głębokość wejścia w OB a EV na zlecenie (wliczając NF)</div>
+ <div style="overflow-x:auto"><table><tr><th>Strefa OB</th><th>Zlecenia (Weszło/NF)</th><th>Fill rate</th><th>Winrate</th><th>EV / wypełniony</th><th>EV / zlecenie (z NF)</th><th>NF → TP (utracone)</th></tr>
+ ${rows.map(r=>`<tr><td><b>${r.lbl}</b></td><td>${r.allN} (${r.fillN}/${r.nfN})</td><td>${r.fillRate}%</td><td>${r.wr}%</td><td class="${cls(r.evFilled)}">${r.fillN?f2(r.evFilled)+'R':'–'}</td><td class="${cls(r.evOrder)}"><b>${f2(r.evOrder)}R</b></td><td>${r.nfN?`${r.nfToTpN}/${r.nfN} (${f2(r.lostR)}R)`:'–'}</td></tr>`).join('')}
+ </table></div>
+ ${bestZone?`<p class="s" style="margin-top:8px">Najwyższe EV na złożone zlecenie daje strefa <b>${bestZone.lbl}</b> (<b class="${cls(bestZone.evOrder)}">${f2(bestZone.evOrder)}R</b> na każde zlecenie, uwzględniając puste przeloty NF jako 0R).</p>`:''}</div>`;
+}
+
+/* 3. Test szerokości SL względem OB (0.1–0.2× OB vs 0.3–0.5× OB) — złoty środek */
+function slObSweetSpotCard(C){
+ const has=v=>v!==''&&v!=null&&!isNaN(+v);
+ const T=C.filter(t=>t.strat!=='Inny'&&has(t.so));
+ if(T.length<2)return '';
+ const bins=[
+  {lbl:'< 0.1× OB (ultra ciasny)',fn:v=>v<0.1},
+  {lbl:'0.1–0.2× OB (ciasny)',fn:v=>v>=0.1&&v<=0.2+1e-9},
+  {lbl:'0.2–0.3× OB (pośredni)',fn:v=>v>0.2+1e-9&&v<0.3-1e-9},
+  {lbl:'0.3–0.5× OB (szeroki)',fn:v=>v>=0.3-1e-9&&v<=0.5+1e-9},
+  {lbl:'> 0.5× OB (bardzo szeroki)',fn:v=>v>0.5+1e-9}
+ ];
+ const rows=bins.map(b=>{
+  const g=T.filter(t=>b.fn(+t.so));
+  if(!g.length)return null;
+  const s=st(g.map(R));
+  const sls=g.filter(t=>t.res==='SL');
+  const swept=sls.filter(t=>t.slTP==='tak');
+  const sweepPct=sls.length?Math.round(swept.length/sls.length*100):0;
+  return{lbl:b.lbl,n:g.length,w:s.w,l:s.l,wr:s.wr,avgRR:avg(g.map(rr)),sum:s.sum,ev:s.avg,slsN:sls.length,sweptN:swept.length,sweepPct};
+ }).filter(Boolean);
+ const sweet=rows.slice().sort((a,b)=>b.ev-a.ev)[0];
+ return `<div class="c"><div class="t">Szerokość SL względem OB — złoty środek (wybicia vs wielkość SL)</div>
+ <div style="overflow-x:auto"><table><tr><th>Szerokość SL</th><th>n</th><th>Winrate</th><th>Śr. RR</th><th>Wybicia (SL→TP)</th><th>Σ R</th><th>EV (Śr. R)</th></tr>
+ ${rows.map(r=>`<tr><td><b>${r.lbl}</b></td><td>${r.n}</td><td>${r.wr}%</td><td>1:${r.avgRR.toFixed(2)}</td><td>${r.slsN?`${r.sweptN}/${r.slsN} (${r.sweepPct}%)`:'–'}</td><td class="${cls(r.sum)}">${f2(r.sum)}</td><td class="${cls(r.ev)}"><b>${f2(r.ev)}R</b></td></tr>`).join('')}
+ </table></div>
+ ${sweet?`<p class="s" style="margin-top:8px">Najlepszy kompromis między ochroną przed wybiciem a wielkością SL (najwyższe EV): <b>${sweet.lbl}</b> (<b class="${cls(sweet.ev)}">${f2(sweet.ev)}R</b>/trade, śr. RR 1:${sweet.avgRR.toFixed(2)}).</p>`:''}</div>`;
+}
+
+/* 4. Analiza BE przy różnych progach R (1R, 1.5R, 2R) osobno dla sesji o różnej zmienności */
+function beByVolCard(C){
+ const vols=['Niska','Średnia','Wysoka'];
+ const tagged=C.filter(t=>vols.includes(dayOf(t).vol));
+ if(tagged.length<3)return `<div class="c"><div class="t">Analiza BE (1R, 1.5R, 2R) wg zmienności sesji</div><p class="s mu">Oznaczaj „Zmienność dnia” (Niska / Średnia / Wysoka) w edycji dnia (✎ Dzień) oraz uzupełniaj MFE przy stopach, aby porównać progi BE dla każdego reżimu zmienności. Oznaczonych tradów: ${tagged.length}.</p></div>`;
+ const lvls=['1','1.5','2'];
+ const blocks=vols.map(v=>{
+  const g=tagged.filter(t=>dayOf(t).vol===v);
+  if(!g.length)return '';
+  const base=st(g.map(R));
+  const sls=g.filter(t=>t.res==='SL'),withMfe=sls.filter(t=>mR(t)!=null).length;
+  const rows=lvls.map(x=>{
+   const s=st(g.map(t=>simBE(t,+x)));
+   const diff=s.sum-base.sum;
+   return `<tr><td>BE przy ${x}R</td><td class="${cls(s.sum)}">${f2(s.sum)}R</td><td class="${cls(diff)}"><b>${f2(diff)}R</b></td><td>${s.wr}%</td><td>-${s.dd.toFixed(2)}R</td></tr>`;
+  }).join('');
+  return `<div style="margin-top:10px"><div class="row s"><b>Zmienność: ${v}</b><span class="mu">n=${g.length} (SL z MFE: ${withMfe}/${sls.length}) · bez zmian: <b class="${cls(base.sum)}">${f2(base.sum)}R</b> (DD -${base.dd.toFixed(2)}R)</span></div>
+  <div style="overflow-x:auto;margin-top:4px"><table><tr><th>Próg BE</th><th>Σ R</th><th>Δ R vs brak</th><th>Winrate</th><th>Max DD</th></tr>${rows}</table></div></div>`;
+ }).filter(Boolean).join('');
+ return `<div class="c"><div class="t">Analiza BE przy progach 1R / 1.5R / 2R wg zmienności sesji</div>${blocks}<p class="s mu" style="margin-top:8px">Pokazuje, czy przesuwanie SL na BE przy 1R, 1.5R lub 2R chroni kapitał w dniach niskiej/wysokiej zmienności (liczone z MFE stopów).</p></div>`;
+}
+
+/* 5. Analiza częściowego zamykania pozycji (np. 30% lub 50% na 1.5R–2R) względem MFE stopów */
+function partialVsMfeCard(C){
+ const sl=C.filter(t=>t.res==='SL'),sk=sl.filter(t=>mR(t)!=null);
+ if(C.length<2)return '';
+ const combos=[
+  {p:30,a:1.5,be:0},{p:30,a:1.5,be:1},
+  {p:30,a:2.0,be:0},{p:30,a:2.0,be:1},
+  {p:50,a:1.5,be:0},{p:50,a:1.5,be:1},
+  {p:50,a:2.0,be:0},{p:50,a:2.0,be:1}
+ ];
+ const base=st(C.map(R));
+ const r15=sk.length?Math.round(sk.filter(t=>mR(t)>=1.5).length/sk.length*100):null;
+ const r20=sk.length?Math.round(sk.filter(t=>mR(t)>=2.0).length/sk.length*100):null;
+ const rows=combos.map(c=>{
+  const rs=C.map(t=>simCut(t,c.p/100,c.a,c.be));
+  const s=st(rs);
+  const diff=s.sum-base.sum;
+  const savedOnSl=sk.filter(t=>mR(t)>=c.a).length;
+  return `<tr><td><b>${c.p}% na ${c.a}R</b>${c.be?' + BE':''}</td><td>${sk.length?savedOnSl+'/'+sk.length:'–'}</td><td class="${cls(s.sum)}">${f2(s.sum)}R</td><td class="${cls(diff)}"><b>${f2(diff)}R</b></td><td>-${s.dd.toFixed(2)}R</td></tr>`;
+ }).join('');
+ return `<div class="c"><div class="t">Częściowe zamykanie (30% / 50% na 1.5R–2R) względem MFE stopów</div>
+ <p class="s mu" style="margin-bottom:8px">Stopy z MFE: <b>${sk.length}/${sl.length}</b>${sk.length?` · do 1.5R doszło <b>${r15}%</b> stopów, do 2.0R doszło <b>${r20}%</b> stopów`:''}.</p>
+ <div style="overflow-x:auto"><table><tr><th>Wariant</th><th>Uratowane SL</th><th>Σ R</th><th>Δ R vs obecne</th><th>Max DD</th></tr>${rows}</table></div>
+ <p class="s mu" style="margin-top:8px">Zestawia standardowe warianty 30% i 50% na 1.5R oraz 2.0R (z pozostawieniem SL lub przeniesieniem na BE) bezpośrednio z rozkładem MFE Twoich stopów.</p></div>`;
+}
+
+/* 6. Porównanie wyników w dniach z wydarzeniami makro vs bez makro */
+function macroCompareCard(C){
+ if(!C.length)return '';
+ const isMac=t=>t.macro==='tak'||!!dayOf(t).macro;
+ const gM=C.filter(isMac),gN=C.filter(t=>!isMac(t));
+ const sM=st(gM.map(R)),sN=st(gN.map(R));
+ const mfeM=avg(gM.filter(t=>mR(t)!=null).map(mR)),mfeN=avg(gN.filter(t=>mR(t)!=null).map(mR));
+ return `<div class="c"><div class="t">Dni / wejścia z wydarzeniami makro vs bez makro</div>
+ <div style="overflow-x:auto"><table><tr><th>Warunki</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Śr. MFE</th><th>Max DD</th><th>Σ R</th><th>EV (Śr. R)</th></tr>
+  <tr><td><b>Z wydarzeniem makro</b></td><td>${sM.n}</td><td>${sM.w}/${sM.l}</td><td>${sM.wr}%</td><td>${gM.some(t=>mR(t)!=null)?mfeM.toFixed(2)+'R':'–'}</td><td>-${sM.dd.toFixed(2)}R</td><td class="${cls(sM.sum)}">${f2(sM.sum)}</td><td class="${cls(sM.avg)}"><b>${f2(sM.avg)}R</b></td></tr>
+  <tr><td>Bez makro</td><td>${sN.n}</td><td>${sN.w}/${sN.l}</td><td>${sN.wr}%</td><td>${gN.some(t=>mR(t)!=null)?mfeN.toFixed(2)+'R':'–'}</td><td>-${sN.dd.toFixed(2)}R</td><td class="${cls(sN.sum)}">${f2(sN.sum)}</td><td class="${cls(sN.avg)}"><b>${f2(sN.avg)}R</b></td></tr>
+ </table></div>
+ <p class="s mu" style="margin-top:8px">Uwzględnia zarówno oznaczenie makro na poziomie pojedynczego tradu, jak i całego dnia w kalendarzu (✎ Dzień).</p></div>`;
+}
+
+/* 9. Analiza zleceń NF, które poszły do TP — czy entry było zbyt głęboko, czy zabrakło precyzji strefy */
+function nfToTpDiagCard(T){
+ const nfs=T.filter(t=>t.res==='NF');
+ if(!nfs.length)return '';
+ const toTp=nfs.filter(t=>t.nfTP==='tak');
+ const has=v=>v!==''&&v!=null&&!isNaN(+v);
+ const withEp=toTp.filter(t=>has(t.ep));
+ const deepCount=withEp.filter(t=>+t.ep>=50).length;
+ const shallowCount=withEp.filter(t=>+t.ep<50).length;
+ const gaps=toTp.filter(t=>has(t.gap)&&risk(t)>0);
+ const avgGapR=gaps.length?avg(gaps.map(t=>+t.gap/risk(t))):null;
+ const microMiss=gaps.filter(t=>+t.gap/risk(t)<=0.25).length;
+ const deepMiss=gaps.filter(t=>+t.gap/risk(t)>0.25).length;
+ let diag='Uzupełniaj w zleceniach NF pola „Entry: % od zewnętrznej krawędzi OB” oraz „Brakowało do entry ($)”, aby rozstrzygnąć przyczynę.';
+ if(withEp.length||gaps.length){
+  if(deepCount>shallowCount||(avgGapR!=null&&avgGapR>0.25)){
+   diag=`<b style="color:var(--au2)">Dominuje zbyt głębokie ustawienie entry w OB:</b> ${deepCount} z ${withEp.length} pominiętych TP miało entry ≥50% głębokości OB${avgGapR!=null?`, a cena zawracała średnio <b>${avgGapR.toFixed(2)}R</b> przed zleceniem`:''}. Rozważ płytsze wejście (np. 20–35% OB).`;
+  }else{
+   diag=`<b class="pos">Dominuje minimalny brak precyzji strefy / spread:</b> cena mijała zlecenie średnio o zaledwie <b>${avgGapR!=null?avgGapR.toFixed(2)+'R':'niewielki dystans'}</b> (${microMiss} z ${gaps.length} w odległości ≤0.25R od entry), mimo płytkiego ustawienia (${shallowCount}/${withEp.length} przy <50% OB).`;
+  }
+ }
+ return `<div class="c"><div class="t">Diagnostyka NF → poszło do TP (${toTp.length} z ${nfs.length} NF)</div>
+ <div class="ks" style="margin:0 0 8px">
+  <div class="k"><b>${toTp.length} / ${nfs.length}</b><span>NF poszło do TP (${Math.round(toTp.length/nfs.length*100)}%)</span></div>
+  <div class="k"><b style="color:var(--au2)">+${toTp.reduce((a,t)=>a+rr(t),0).toFixed(2)}R</b><span>Utracone R na NF→TP</span></div>
+  <div class="k"><b>${gaps.length?avg(gaps.map(t=>+t.gap)).toFixed(2)+' $ ('+avgGapR.toFixed(2)+'R)':'–'}</b><span>Śr. brakujący dystans</span></div>
+  <div class="k"><b>${withEp.length?avg(withEp.map(t=>+t.ep)).toFixed(0)+'%':'–'}</b><span>Śr. głębokość OB (NF→TP)</span></div>
+ </div>
+ <p class="s">${diag}</p>
+ ${gaps.length?`<p class="s mu" style="margin-top:6px">Podział dystansu do aktywacji (NF→TP): minimalny brak ≤0.25R (precyzja/spread): <b>${microMiss}</b> · większy niedolot >0.25R (zbyt głębokie entry): <b>${deepMiss}</b>.</p>`:''}</div>`;
+}
+
+/* 10. Porównanie rzeczywistego wyniku R z wynikiem „na papierze” (bez ingerencji w trade) */
+function realVsPaperCard(C){
+ if(!C.length)return '';
+ const realRs=C.map(R),paperRs=C.map(R0);
+ const sReal=st(realRs),sPaper=st(paperRs);
+ const delta=+(sReal.sum-sPaper.sum).toFixed(2);
+ const managed=C.filter(t=>mg(t)||Math.abs(R(t)-R0(t))>1e-6);
+ const improved=managed.filter(t=>R(t)>R0(t)+1e-6).length;
+ const worsened=managed.filter(t=>R(t)<R0(t)-1e-6).length;
+ return `<div class="c"><div class="t">Wynik rzeczywisty R vs wynik „na papierze” (bez ingerencji)</div>
+ <div style="overflow-x:auto"><table><tr><th>Wariant</th><th>Σ R</th><th>EV (Śr. R)</th><th>Winrate</th><th>Profit Factor</th><th>Max DD</th></tr>
+  <tr><td><b>Rzeczywisty (z zarządzaniem)</b></td><td class="${cls(sReal.sum)}"><b>${f2(sReal.sum)}R</b></td><td class="${cls(sReal.avg)}">${f2(sReal.avg)}R</td><td>${sReal.wr}%</td><td>${sReal.pf===Infinity?'∞':sReal.pf.toFixed(2)}</td><td>-${sReal.dd.toFixed(2)}R</td></tr>
+  <tr><td>Na papierze (sztywne TP/SL)</td><td class="${cls(sPaper.sum)}">${f2(sPaper.sum)}R</td><td class="${cls(sPaper.avg)}">${f2(sPaper.avg)}R</td><td>${sPaper.wr}%</td><td>${sPaper.pf===Infinity?'∞':sPaper.pf.toFixed(2)}</td><td>-${sPaper.dd.toFixed(2)}R</td></tr>
+ </table></div>
+ <p class="s" style="margin-top:8px">Realny wpływ zarządzania pozycją: <b class="${cls(delta)}">${f2(delta)}R</b> (${managed.length} tradów z ingerencją: <span class="pos">${improved} poprawionych</span>, <span class="neg">${worsened} pogorszonych</span> względem sztywnego TP/SL).</p></div>`;
+}
+
+
+/* ---- Optymalne wejście % w OB oraz najlepsza szerokość SL od zewn. krawędzi ---- */
+function obOptimalCard(T){
+ const has=v=>v!==''&&v!=null&&!isNaN(+v);
+ const obT=T.filter(t=>t.strat!=='Inny');
+ const epAll=obT.filter(t=>has(t.ep)&&+t.ep>=0&&+t.ep<=100);
+ const soAll=closed(obT).filter(t=>has(t.so)&&+t.so>=0);
+ if(epAll.length<2&&soAll.length<2)return '';
+
+ let bestEp=null;
+ if(epAll.length>=2){
+  const bins=[0,20,40,60,80].map((b,i)=>({lbl:`${b}–${b+20}%`,fn:v=>v>=b&&v<(i===4?101:b+20)}));
+  const stats=bins.map(b=>{
+   const all=epAll.filter(t=>b.fn(+t.ep));
+   const fil=all.filter(t=>t.res!=='NF');
+   const s=st(fil.map(R));
+   return{lbl:b.lbl,allN:all.length,filN:fil.length,nfN:all.length-fil.length,wr:s.wr,sum:s.sum,evOrder:all.length?s.sum/all.length:0};
+  }).filter(x=>x.allN>0);
+  if(stats.length)bestEp=stats.slice().sort((a,b)=>b.evOrder-a.evOrder||b.sum-a.sum)[0];
+ }
+
+ let bestSo=null;
+ if(soAll.length>=2){
+  const bins=[
+   {lbl:'< 0.1× OB',fn:v=>v<0.1},
+   {lbl:'0.1–0.2× OB',fn:v=>v>=0.1&&v<=0.2+1e-9},
+   {lbl:'0.2–0.3× OB',fn:v=>v>0.2+1e-9&&v<=0.3+1e-9},
+   {lbl:'0.3–0.5× OB',fn:v=>v>0.3+1e-9&&v<=0.5+1e-9},
+   {lbl:'> 0.5× OB',fn:v=>v>0.5+1e-9}
+  ];
+  const stats=bins.map(b=>{
+   const g=soAll.filter(t=>b.fn(+t.so));
+   const s=st(g.map(R));
+   return{lbl:b.lbl,n:g.length,wr:s.wr,sum:s.sum,ev:s.avg};
+  }).filter(x=>x.n>0);
+  if(stats.length)bestSo=stats.slice().sort((a,b)=>b.ev-a.ev||b.sum-a.sum)[0];
+ }
+
+ return `<div class="c"><div class="t">Optymalne parametry OB · wejście % i szerokość SL</div>
+ <div class="ks" style="margin:0 0 8px">
+  <div class="k"><b class="${bestEp?cls(bestEp.evOrder):'mu'}">${bestEp?bestEp.lbl:'–'}</b><span>Najlepsze wejście % w OB${bestEp?' (EV '+f2(bestEp.evOrder)+'R/zl.)':''}</span></div>
+  <div class="k"><b class="${bestSo?cls(bestSo.ev):'mu'}">${bestSo?bestSo.lbl:'–'}</b><span>Najlepsza szerokość SL od zewn. krawędzi${bestSo?' (EV '+f2(bestSo.ev)+'R/tr.)':''}</span></div>
+ </div>
+ <p class="s mu">Wejście % wybiera strefę o najwyższym EV na <b>każde złożone zlecenie</b> (wliczając NF jako 0R). Szerokość SL wybiera przedział o najwyższym EV na zamknięty trade (n: ep=${epAll.length}, so=${soAll.length}).</p></div>`;
+}
+
+/* ---- Statystyka szerokości OB (większe vs mniejsze OB) ---- */
+function obSizeCard(T){
+ const has=v=>v!==''&&v!=null&&!isNaN(+v);
+ const withW=T.filter(t=>t.strat!=='Inny'&&risk(t)>0&&has(t.ep)&&has(t.so)&&+t.ep>=0&&+t.ep<=100&&+t.so>=0&&(+t.ep/100+ +t.so)>0)
+  .map(t=>({t,w:risk(t)/(+t.ep/100+ +t.so)}));
+ if(withW.length<2)return '';
+ const sortedW=withW.map(x=>x.w).sort((a,b)=>a-b);
+ const med=sortedW[Math.floor(sortedW.length/2)];
+ const small=withW.filter(x=>x.w<med);
+ const large=withW.filter(x=>x.w>=med);
+ const grpStat=(arr,lbl)=>{
+  const allN=arr.length;
+  const fil=arr.filter(x=>x.t.res!=='NF').map(x=>x.t);
+  const s=st(fil.map(R));
+  const fillRate=allN?Math.round(fil.length/allN*100):0;
+  const avgW=allN?avg(arr.map(x=>x.w)):0;
+  return{lbl,allN,filN:fil.length,nfN:allN-fil.length,fillRate,wr:s.wr,sum:s.sum,ev:s.avg,avgW};
+ };
+ const sS=grpStat(small,`Mniejsze OB (< ${med.toFixed(2)}$)`);
+ const sL=grpStat(large,`Większe OB (≥ ${med.toFixed(2)}$)`);
+ const betterFill=sL.fillRate>sS.fillRate?'Większe OB częściej łapią zlecenie':sS.fillRate>sL.fillRate?'Mniejsze OB częściej łapią zlecenie':'Oba rozmiary łapią zlecenie równie często';
+ const betterWR=sL.wr>sS.wr?'Większe OB mają wyższy winrate':sS.wr>sL.wr?'Mniejsze OB mają wyższy winrate':'Taki sam winrate w obu grupach';
+ return `<div class="c"><div class="t">Szerokość OB — większe vs mniejsze (mediana ${med.toFixed(2)}$)</div>
+ <div style="overflow-x:auto"><table><tr><th>Rozmiar OB</th><th>Śr. szer.</th><th>Zlecenia (Weszło/NF)</th><th>Wypełnienie</th><th>Winrate</th><th>Σ R</th><th>EV / tr.</th></tr>
+  <tr><td><b>${sS.lbl}</b></td><td>${sS.avgW.toFixed(2)}$</td><td>${sS.allN} (${sS.filN}/${sS.nfN})</td><td><b>${sS.fillRate}%</b></td><td>${sS.wr}%</td><td class="${cls(sS.sum)}">${f2(sS.sum)}</td><td class="${cls(sS.ev)}"><b>${f2(sS.ev)}R</b></td></tr>
+  <tr><td><b>${sL.lbl}</b></td><td>${sL.avgW.toFixed(2)}$</td><td>${sL.allN} (${sL.filN}/${sL.nfN})</td><td><b>${sL.fillRate}%</b></td><td>${sL.wr}%</td><td class="${cls(sL.sum)}">${f2(sL.sum)}</td><td class="${cls(sL.ev)}"><b>${f2(sL.ev)}R</b></td></tr>
+ </table></div>
+ <p class="s mu" style="margin-top:8px">${betterFill} (${sS.fillRate}% vs ${sL.fillRate}%). ${betterWR} (${sS.wr}% vs ${sL.wr}%). Szerokość OB wyliczana jest automatycznie z Entry, SL, % wejścia i szerokości SL.</p></div>`;
+}
+
+function rS(){const C=sorted(),rs=C.map(R);let c=0,pk=0,w=0,l=0,mw=0,ml=0;const eq=[],dd=[];rs.forEach(r=>{c+=r;pk=Math.max(pk,c);eq.push(+c.toFixed(2));dd.push(+(c-pk).toFixed(2));if(r>.05){w++;l=0}else if(r<-.05){l++;w=0}mw=Math.max(mw,w);ml=Math.max(ml,l)});
+ const g={},[nm,f]=DIM[dk];C.forEach(t=>(g[f(t)]=g[f(t)]||[]).push(t));let ks=Object.keys(g);ks=dk==='dow'?['Pn','Wt','Śr','Cz','Pt','So','Nd'].filter(k=>g[k]):dk==='tf'?TFS.concat(['brak']).filter(k=>g[k]):dk==='dur'?['<5 min','5–15 min','15–30 min','30–60 min','1–2 h','>2 h','brak'].filter(k=>g[k]):ks.sort((a,b)=>String(a).localeCompare(b,'pl',{numeric:true}));
+ const rows=ks.map(k=>{const s=st(g[k].map(R));return `<tr><td>${esc(k)}</td><td>${s.n}</td><td>${s.w}/${s.l}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td class="${cls(s.sum)}">${f2(s.sum)}</td><td>${f2(s.avg)}</td><td>${msp(g[k])}</td></tr>`}).join('');
+ const m=mR,sl=C.filter(t=>t.res==='SL'),tp=C.filter(t=>t.res==='TP'),sk=sl.filter(t=>m(t)!=null),pc=x=>sk.length?Math.round(sk.filter(t=>m(t)>=x).length/sk.length*100)+'% (z '+sk.length+')':'brak danych',bs=sl.filter(t=>t.bsl!==''),sa=sl.filter(t=>t.slTP==='tak'||t.slTP==='nie'),sy=sl.filter(t=>t.slTP==='tak'),tm=tp;
+ const gp=rs.filter(r=>r>0).reduce((a,b)=>a+b,0),gl=-rs.filter(r=>r<0).reduce((a,b)=>a+b,0);
+ const lgd='<div class="lg"><i style="background:'+GR+'"></i>TP / zysk<i style="background:'+RD+'"></i>SL / strata<i style="background:'+GD+'"></i>BE</div>';
+ $('#m').innerHTML=kp(C)+`<div class="ks"><div class="k"><b>${mw}</b><span>Najdłuższa seria zysków</span></div><div class="k"><b>${ml}</b><span>Najdłuższa seria strat</span></div></div>${edgeBox(C)}${gauge(C)}${radarCard()}${mcCard(C)}
+ <div class="c"><div class="t">Wyniki</div><div class="pies"><div class="pie">${resPie(C,96)}<small>TP / SL (n=${C.length})</small></div><div class="pie">${pie([{v:gp,c:GR,l:'zyski',d:f2(gp)+'R'},{v:gl,c:RD,l:'straty',d:f2(-gl)+'R'}],96,f2(gp-gl))}<small>zyski ${f2(gp)}R vs straty ${f2(-gl)}R</small></div></div>${lgd}</div>
+ <div class="c"><div class="t">R każdego tradu</div>${bars(rs)}<div class="t" style="margin-top:12px">Krzywa kapitału (R)</div>${scrub(C)}<div class="t" style="margin-top:12px">Drawdown (R)</div>${spark(dd,RD)}</div>${ghostChartCard(C,'rr')}${ghostChartCard(C,'be')}${ghostChartCard(C,'cut')}
+ <div class="c"><div class="row"><span class="t" style="margin:0">Podział</span><select style="width:auto" onchange="dk=this.value;rS()">${Object.entries(DIM).map(([k,v])=>`<option value="${k}" ${k===dk?'selected':''}>${v[0]}</option>`).join('')}</select></div>
+ <div class="pies">${ks.map(k=>`<div class="pie">${resPie(g[k],80)}<small><b style="color:#f4ecd8">${esc(k)}</b><br>n=${g[k].length}</small></div>`).join('')}</div>${lgd}
+ <div style="overflow-x:auto;margin-top:8px"><table><tr><th>${nm}</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>Śr. R</th><th>Krzywa</th></tr>${rows}</table></div></div>
+ ${realVsPaperCard(C)}${timeWindowCard(C)}${macroCompareCard(C)}${streakRecordsCard(C)}${bestWorstDowCard(C)}${htf1hCard(C)}${rrHistCard(C)}${durCard(C)}${durVsMfeCard(C)}<div class="c"><div class="t">Punkty wspólne i test permutacyjny</div>${common()}</div>
+ <div class="c"><div class="t">Ruch w Twoją stronę (MFE)</div><p class="s mu" style="margin-bottom:6px">MFE to najdalszy ruch ceny w Twoją stronę od entry, zanim trade się zakończył. 1R to odległość entry–SL. „Śr. MFE stopów 1,8R” znaczy, że stopy zdążyły średnio przejść 1,8× ryzyka w stronę TP, zanim cena wróciła do SL.</p><p class="s mu" style="margin:6px 0">Stopy z wpisanym MFE: ${sk.length} z ${sl.length}</p><div class="ks" style="margin:0"><div class="k"><b>${sk.length?avg(sk.map(m)).toFixed(2)+'R':'–'}</b><span>Śr. MFE stopów</span></div><div class="k"><b>${pc(1)}</b><span>stopów doszło do ≥1R</span></div><div class="k"><b>${pc(2)}</b><span>stopów doszło do ≥2R</span></div><div class="k"><b>${tm.length?avg(tm.map(m)).toFixed(2)+'R':'–'}</b><span>Śr. MFE przy TP</span></div></div>
+ <p class="s mu" style="margin-top:10px"><b>Poszła dalej za SL:</b> ${bs.length?`${bs.length} stopów z danymi, średnio ${avg(bs.map(t=>t.bsl/risk(t))).toFixed(2)}R za SL. Poniżej 0,5R: ${bs.filter(t=>t.bsl/risk(t)<.5).length} z ${bs.length} (tu SL mógł być za ciasny).`:'brak danych'}<br><b>Po SL cena doszła do TP:</b> ${sa.length?`${sy.length} z ${sa.length} stopów (utracone ${f2(sy.reduce((a,t)=>a+rr(t),0))}R)${sa.length<10?'. Mała próba.':''}`:'brak danych'}</p></div>${mfeMaeScatter(C)}${leftOnTableCard(C)}${slProximityCard(C)}${tpProximityCard(T0())}${nfToTpDiagCard(T0())}${beByVolCard(C)}${partialVsMfeCard(C)}${partialCutEffCard(C)}${rulesCard()}${fwCard()}${reachCard(C)}${maeCard(C)}${obOptimalCard(T0())}${obSizeCard(T0())}${obDepthScaleCard(T0())}${obDepthEvCard(T0())}${slObSweetSpotCard(C)}${slWidthSweepCard(C)}${entrySl()}`}
+let rf='',rEd=false;
+const T0=()=>S.trades.filter(t=>(!rf||(t.rules||[]).includes(rf))&&(!sf||stratOf(t)===sf)&&(!S.meta.range?.from||t.date>=S.meta.range.from)&&(!S.meta.range?.to||t.date<=S.meta.range.to));
+const rName=id=>(S.meta.rules.find(r=>r.id===id)||{}).name;
+const rb=t=>(t.rules||[]).map(i=>rName(i)?`<span class="bd">${esc(rName(i))}</span>`:'').join('');
+let sf='';const ST=()=>['OB',...S.meta.strats];
+function setRange(f,t){S.meta.range={from:f||'',to:t||''};save();render()}
+function ruleBar(){if(!['j','s','m'].includes(tab))return '';const hasI=S.trades.some(t=>t.strat==='Inny'),rg=S.meta.range||(S.meta.range={from:'',to:''});
+ const ago=n=>{const d=new Date();d.setDate(d.getDate()-n);return `${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`};
+ const ds=S.trades.map(t=>t.date).sort(),d0=ds[0]||'',d1=ds[ds.length-1]||'';
+ const rangeHTML=`<div class="t" style="margin-bottom:6px">Zakres czasu (wszystkie statystyki)</div><div class="g2" style="margin-bottom:6px"><div><label style="margin-top:0">Od daty</label><input type="date" value="${esc(rg.from||'')}" min="${d0}" max="${d1}" onchange="setRange(this.value,S.meta.range.to)"></div><div><label style="margin-top:0">Do daty</label><input type="date" value="${esc(rg.to||'')}" min="${d0}" max="${d1}" onchange="setRange(S.meta.range.from,this.value)"></div></div><div class="chips" style="margin-bottom:${S.meta.rules.length||hasI?'10px':'0'}"><button class="${!rg.from&&!rg.to?'on':''}" onclick="setRange('','')">Wszystkie</button><button onclick="setRange('${ago(7)}','')">7 dni</button><button onclick="setRange('${ago(30)}','')">30 dni</button><button onclick="setRange('${ago(90)}','')">90 dni</button><button onclick="setRange('${today().slice(0,7)}-01','')">Ten miesiąc</button></div>`;
+ const rulesHTML=S.meta.rules.length?`<div class="t" style="margin-bottom:6px">Filtr reguły</div><div class="chips"><button class="${rf?'':'on'}" onclick="rf='';render()">Wszystkie</button>${S.meta.rules.map(r=>`<button class="${rf===r.id?'on':''}" onclick="rf='${r.id}';render()">${esc(r.name)}</button>`).join('')}</div>`:'';
+ const stratHTML=hasI?`<div class="t" style="margin:${S.meta.rules.length?10:0}px 0 6px">Strategia</div><div class="chips"><button class="${sf?'':'on'}" onclick="sf='';render()">Wszystkie</button>${ST().map((n,i)=>`<button class="${sf===n?'on':''}" onclick="sf=ST()[${i}];render()">${esc(n)}</button>`).join('')}</div>`:'';
+ const info=(rf||sf||rg.from||rg.to)?`<p class="s mu" style="margin-top:6px">Pokazuję <b>${T0().length}</b> z ${S.trades.length} tradów${rg.from||rg.to?' ('+(rg.from||'początek')+' – '+(rg.to||'dziś')+')':''}${rf?' · reguła „'+esc(rName(rf)||'')+'”':''}${sf?' · strategia: '+esc(sf):''}.</p>`:'';
+ return `<div class="c" style="padding:10px 12px">${rangeHTML}${rulesHTML}${stratHTML}${info}</div>`}
+const mgHTML=t=>(t.res==='TP'||t.res==='SL')?`<label>Zarządzanie pozycją (to, co faktycznie zrobiłeś)</label><div class="s mu" style="margin:0 0 6px">Przesunięcie SL na BE</div>${seg('bm',[['tak','Tak'],['nie','Nie']],1)}${t.bm==='tak'?inp('ba','Przy ilu R przesunąłeś SL na BE'):''}<div class="s mu" style="margin:10px 0 6px">Ucięcie części pozycji</div>${seg('cm',[['tak','Tak'],['nie','Nie']],1)}${t.cm==='tak'?`<div class="g2">${inp('cp','Ile % pozycji')}${inp('ca','Przy ilu R')}</div>`:''}`:'';
+const stratHTML=t=>`<label>Strategia</label>${seg('strat',[['OB','Order Block'],['Inny','Inny trade']])}${t.strat==='Inny'?`<div class="chips" style="margin-top:6px">${S.meta.strats.map((n,i)=>`<button class="${t.sname===n?'on':''}" onclick="${rEd?`stratDel(${i})`:`fv('sname',S.meta.strats[${i}],1);reform()`}">${esc(n)}${rEd?' ×':''}</button>`).join('')}<button class="add" onclick="stratAdd()">+ Strategia</button><button class="add" onclick="rEd=!rEd;reform()">${rEd?'Gotowe':'✎ Edytuj'}</button></div><p class="s mu" style="margin-top:6px">Pola OB (entry %, SL × OB, typ OB) są ukryte i nie liczą się jako braki.</p>`:''}`;
+function stratAdd(){const n=(prompt('Nazwa strategii (np. Breakout)')||'').trim();if(!n)return;if(!S.meta.strats.includes(n))S.meta.strats.push(n);cur.sname=n;cur.strat='Inny';save();reform()}
+function stratDel(i){const n=S.meta.strats[i];if(!confirm('Usunąć strategię „'+n+'” z listy? Trady zachowają nazwę.'))return;S.meta.strats.splice(i,1);if(cur.sname===n)cur.sname='';save();reform()}
+function flash(t){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const r=R(t),col=t.res==='NF'?'191,166,112':r>.004?'91,191,143':r<-.004?'217,107,102':'191,166,112',d=document.createElement('div');d.className='fl';d.style.background=`radial-gradient(circle at 50% 42%,rgba(${col},.34),rgba(${col},.1) 40%,transparent 72%)`;document.body.appendChild(d);setTimeout(()=>d.remove(),900);
+ const x=document.createElement('div');x.className='toast';x.innerHTML=`<span style="color:rgb(${col})">●</span> Zapisano · ${t.res} <b>${t.res==='NF'?'':f2(r)+'R'}</b>`;document.body.appendChild(x);setTimeout(()=>x.remove(),2300)}
+function hlRow(id){const e=document.querySelector(`.tr[data-id="${id}"]`);if(!e)return;e.classList.add('hl');e.scrollIntoView({block:'nearest',behavior:'smooth'});setTimeout(()=>e.classList.remove('hl'),1700)}
+const msp=a=>{const v=[];let c=0;a.slice().sort((x,y)=>(x.date+x.time+x.id).localeCompare(y.date+y.time+y.id)).forEach(t=>{c+=R(t);v.push(c)});if(v.length<2)return '<span class="mu">–</span>';const mn=Math.min(0,...v),mx=Math.max(0,...v),y=q=>26-(q-mn)/((mx-mn)||1)*24;return `<svg class="ms rv" viewBox="0 0 100 28" preserveAspectRatio="none"><line x1="0" x2="100" y1="${y(0).toFixed(1)}" y2="${y(0).toFixed(1)}" stroke="currentColor" stroke-opacity=".25" stroke-dasharray="2"/><polyline fill="none" stroke="${v[v.length-1]>=0?GR:RD}" stroke-width="1.6" vector-effect="non-scaling-stroke" points="${v.map((q,i)=>(i/(v.length-1)*100).toFixed(1)+','+y(q).toFixed(1)).join(' ')}"/></svg>`};
+function rulesHTML(){return `<div class="chips">${S.meta.rules.map(r=>{const on=(cur.rules||[]).includes(r.id);return `<button class="${on?'on':''}" onclick="${rEd?`delRule('${r.id}')`:`togRule('${r.id}')`}">${esc(r.name)}${rEd?' ×':''}</button>`}).join('')}<button class="add" onclick="addRule()">+ Reguła</button><button class="add" onclick="rEd=!rEd;reform()">${rEd?'Gotowe':'✎ Edytuj'}</button></div>`}
+function togRule(id){cur.rules=cur.rules||[];const i=cur.rules.indexOf(id);i>=0?cur.rules.splice(i,1):cur.rules.push(id);reform()}
+function addRule(){const n=(prompt('Nazwa reguły, np. Z sentymentem')||'').trim();if(!n||S.meta.rules.some(r=>r.name.toLowerCase()===n.toLowerCase()))return;const id='r'+uid();S.meta.rules.push({id,name:n});cur.rules=[...(cur.rules||[]),id];save();reform()}
+function delRule(id){if(!confirm('Usunąć regułę „'+rName(id)+'” ze wszystkich tradów?'))return;S.meta.rules=S.meta.rules.filter(x=>x.id!==id);S.trades.forEach(t=>{if(t.rules)t.rules=t.rules.filter(x=>x!==id)});if(cur.rules)cur.rules=cur.rules.filter(x=>x!==id);if(rf===id)rf='';save();reform()}
+function permTest(C,mp,obs){const ix={};C.forEach((t,i)=>ix[t.id]=i);const cs=Object.values(mp).filter(o=>o.ts.length>=4).map(o=>o.ts.map(t=>ix[t.id]));if(cs.length<2||obs==null)return null;
+ const base=C.map(R),rnd=rng(99),B=Math.max(200,Math.min(5000,+S.meta.permB||1000));let ge=0,rndMaxes=[];
+ for(let b=0;b<B;b++){const a=base.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}let mx=-1e9;for(const c of cs){let s=0;for(const i of c)s+=a[i];if(s>mx)mx=s}rndMaxes.push(mx);if(mx>=obs-1e-9)ge++}
+ rndMaxes.sort((u,v)=>u-v);
+ return{p:(ge+1)/(B+1),n:cs.length,B,medRnd:rndMaxes[Math.floor(B*.5)],p95Rnd:rndMaxes[Math.floor(B*.95)]}}
+function rulesCard(){const RL=S.meta.rules;if(!RL.length)return '';const ex=closed(S.trades),srt=ex.slice().sort((a,b)=>(a.date+a.time+a.id).localeCompare(b.date+b.time+b.id)),half=new Set(srt.slice(0,Math.floor(srt.length/2)).map(t=>t.id)),
+ rows=RL.map(r=>{const g=ex.filter(t=>(t.rules||[]).includes(r.id)),a=g.filter(t=>half.has(t.id)),b=g.filter(t=>!half.has(t.id));return{r,g,s:st(g.map(R)),h1:a.reduce((x,t)=>x+R(t),0),h2:b.reduce((x,t)=>x+R(t),0),n1:a.length,n2:b.length}});
+ return `<div class="c"><div class="t">Reguły</div><div class="pies">${rows.map(x=>`<div class="pie">${resPie(x.g,80)}<small><b style="color:var(--tx)">${esc(x.r.name)}</b><br>n=${x.g.length}</small></div>`).join('')}</div><div style="overflow-x:auto;margin-top:8px"><table><tr><th>Reguła</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>Śr. R</th><th>I poł.</th><th>II poł.</th><th>Krzywa</th></tr>${rows.map(({r,g,s,h1,h2,n1,n2})=>`<tr><td>${esc(r.name)}</td><td>${s.n}</td><td>${s.w}/${s.l}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td class="${cls(s.sum)}">${f2(s.sum)}</td><td>${f2(s.avg)}</td><td class="${cls(h1)}">${n1?f2(h1)+' <small class="mu">('+n1+')</small>':'–'}</td><td class="${cls(h2)}">${n2?f2(h2)+' <small class="mu">('+n2+')</small>':'–'}</td><td>${msp(g)}</td></tr>`).join('')}</table></div><p class="s mu" style="margin-top:8px">„I poł.” i „II poł.” to suma R w pierwszej i drugiej połowie Twoich tradów (w nawiasie liczba). Prawdziwa przewaga zwykle trzyma się w obu. Trade może mieć kilka reguł naraz. Wybierz regułę w „Filtrze reguły” na górze, żeby zobaczyć pełne statystyki tylko dla niej.</p></div>`}
+function fwCard(){const fw=S.meta.fw,ex=closed(S.trades),opts=[...S.meta.rules.map(r=>['r:'+r.id,r.name]),['a:zgodny z sentymentem','Zgodny z sentymentem (auto)'],['a:pod prąd','Pod prąd (auto)'],['a:neutralny','Neutralny sentyment (auto)']];
+ const pred=t=>fw.rule.startsWith('r:')?(t.rules||[]).includes(fw.rule.slice(2)):al(t)===fw.rule.slice(2),head=`<div class="t">Test reguły od wybranej daty</div><p class="s mu" style="margin-bottom:8px">Wybierasz regułę i datę, od której ją „zamrażasz”. Wyniki po tej dacie to uczciwy test naprzód, bo regułę wymyśliłeś bez znajomości tych tradów.</p><div class="g2"><div><label>Reguła</label><select onchange="S.meta.fw.rule=this.value;save();rS()"><option value="">— wybierz —</option>${opts.map(([v,n])=>`<option value="${esc(v)}" ${v===fw.rule?'selected':''}>${esc(n)}</option>`).join('')}</select></div><div><label>Od daty</label><input type="date" value="${fw.from}" onchange="S.meta.fw.from=this.value;save();rS()"></div></div><div class="row" style="margin-top:8px"><button class="b g" onclick="S.meta.fw.from=today();save();rS()">Zamroź od dziś</button></div>`;
+ if(!fw.rule||!fw.from)return `<div class="c">${head}</div>`;
+ const a=ex.filter(t=>pred(t)&&t.date<fw.from),b=ex.filter(t=>pred(t)&&t.date>=fw.from),c=ex.filter(t=>!pred(t)&&t.date>=fw.from),row=(n,g)=>{const s=st(g.map(R));return `<tr><td>${n}</td><td>${s.n}</td><td>${s.w}/${s.l}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td class="${cls(s.sum)}">${f2(s.sum)}</td><td>${s.n?f2(s.avg):'–'}</td></tr>`},sb=st(b.map(R)),sa=st(a.map(R));
+ const v=b.length<10?`Po dacie masz ${b.length} tradów z regułą. Za mało na wniosek (potrzeba około 10 lub więcej, a do pewności 30+). Zbieraj dalej.`:sb.avg>0&&sb.avg>=sa.avg*.5?'<b class="pos">Reguła trzyma się także po dacie zamrożenia.</b>':sb.avg>0?'<b>Wynik po dacie jest dodatni, ale wyraźnie słabszy niż przed nią.</b>':'<b class="neg">Po dacie zamrożenia reguła nie działa.</b>';
+ return `<div class="c">${head}<div style="overflow-x:auto;margin-top:10px"><table><tr><th>Grupa</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>Śr. R</th></tr>${row('Z regułą, przed datą',a)}${row('Z regułą, od daty',b)}${row('Bez reguły, od daty',c)}</table></div><p class="s" style="margin-top:8px">${v}</p></div>`}
+function mcRange(C,Cr){const m=S.meta.mc,ds=C.map(t=>t.date).sort(),d0=ds[0]||'',d1=ds[ds.length-1]||'',ago=n=>{const d=new Date();d.setDate(d.getDate()-n);return `${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`};
+ return `<div class="g2" style="margin-bottom:6px"><div><label>Od daty</label><input type="date" value="${m.from||''}" min="${d0}" max="${d1}" onchange="S.meta.mc.from=this.value;save();rS()"></div><div><label>Do daty</label><input type="date" value="${m.to||''}" min="${d0}" max="${d1}" onchange="S.meta.mc.to=this.value;save();rS()"></div></div><div class="row" style="gap:6px;justify-content:flex-start;margin-bottom:8px"><button class="b g" onclick="S.meta.mc.from='';S.meta.mc.to='';save();rS()">Wszystkie</button><button class="b g" onclick="S.meta.mc.from='${ago(30)}';S.meta.mc.to='';save();rS()">30 dni</button><button class="b g" onclick="S.meta.mc.from='${ago(90)}';S.meta.mc.to='';save();rS()">90 dni</button></div><p class="s mu" style="margin-bottom:8px">Zakres: ${m.from||d0||'początek'} – ${m.to||d1||'dziś'}. Użyto <b>${Cr.length}</b> z ${C.length} tradów.</p>`}
+function maeCard(C){const W=C.filter(t=>t.res==='TP'&&t.mae!==''&&t.mae!=null&&!isNaN(+t.mae)&&risk(t)>0),L=C.filter(t=>t.res==='SL'),lv=S.meta.mae.map(Number).filter(x=>x>0&&x<1),mm=t=>+t.mae/risk(t);
+ if(!W.length)return `<div class="c"><div class="t">MAE: jak ciasny może być SL</div><p class="s mu" style="margin-bottom:8px">MAE to najgłębsze cofnięcie ceny przeciw Tobie po wejściu, zanim trade się zakończył (w $). Przy zyskownych tradach pokazuje, ile miejsca naprawdę potrzebował SL.</p><p class="s mu">Przy zyskownych tradach wpisuj MAE ($), czyli najgłębsze cofnięcie przeciw Tobie przed TP. Wtedy zobaczysz, o ile można by przybliżyć SL i ile wygranych by to kosztowało.</p></div>`;
+ const base=W.reduce((a,t)=>a+rr(t),0)-L.length,row=(m,i)=>{const kept=W.filter(t=>mm(t)<=m+1e-9),tot=kept.reduce((a,t)=>a+rr(t),0)-m*(W.length-kept.length+L.length),wr=Math.round(kept.length/(W.length+L.length)*100),arr=kept.length?avg(kept.map(t=>rr(t)/m)):0;
+  return `<tr><td><button class="b g" onclick="maeDel(${i})" style="padding:2px 8px;margin-right:6px">×</button>${Math.round(m*100)}%</td><td>${kept.length} z ${W.length}</td><td>${wr}%</td><td class="${cls(tot)}">${f2(tot)}</td><td class="${cls(tot-base)}">${f2(tot-base)}</td><td>1:${arr.toFixed(1)}</td></tr>`};
+ return `<div class="c"><div class="t">MAE: jak ciasny może być SL</div><p class="s mu" style="margin-bottom:8px">MAE to najgłębsze cofnięcie ceny przeciw Tobie po wejściu, zanim trade się zakończył (w $). Przy zyskownych tradach pokazuje, ile miejsca naprawdę potrzebował SL.</p><p class="s" style="margin-bottom:8px">Zyskowne cofały się średnio o <b>${avg(W.map(mm)).toFixed(2)}R</b> (${W.length} tradów z MAE).</p><div style="overflow-x:auto"><table><tr><th>SL jako % obecnego</th><th>Zyskowne, które przeżyją</th><th>Winrate</th><th>Σ R</th><th>Δ R</th><th>Śr. RR</th></tr><tr><td>100% (teraz)</td><td>${W.length} z ${W.length}</td><td>${Math.round(W.length/(W.length+L.length)*100)}%</td><td>${f2(base)}</td><td>–</td><td>1:${avg(W.map(rr)).toFixed(1)}</td></tr>${lv.map((m,i)=>row(m,i)).join('')}</table></div>
+ <div class="row" style="margin-top:10px"><input id="nm" type="number" step="5" placeholder="% obecnego SL, np. 60" style="width:170px"><button class="b g" onclick="maeAdd()">+ Dodaj</button></div><p class="s mu" style="margin-top:8px">Symulacja: ta sama wielkość pozycji, SL bliżej entry. Każdy stop i tak by się wybił wcześniej, wygrane z głębszym cofnięciem przechodzą w stratę. Wynik w jednostkach obecnego R, tylko dla tradów z wpisanym MAE.</p></div>`}
+const maeAdd=()=>{const v=+$('#nm').value/100;if(!(v>0&&v<1))return;if(!S.meta.mae.includes(String(v)))S.meta.mae.push(String(v));S.meta.mae.sort((a,b)=>a-b);save();rS()},maeDel=i=>{S.meta.mae.splice(i,1);save();rS()};
+
+function edgeBox(C){const n=C.length;if(n<5)return '';const rs=C.map(R),m=avg(rs),sd=Math.sqrt(rs.reduce((a,r)=>a+(r-m)**2,0)/(n-1)),se=sd/Math.sqrt(n),lo=m-1.96*se,hi=m+1.96*se,need=m>0?Math.ceil((1.96*sd/m)**2):null;
+ const v=lo>0?'<b class="pos">Przewaga statystycznie istotna.</b>':hi<0?'<b class="neg">Istotnie ujemny wynik.</b>':`<b>Jeszcze nie da się odróżnić od przypadku.</b>${need?` Przy obecnej zmienności potrzeba około <b>${need}</b> tradów (masz ${n}).`:''}`;
+ return `<div class="c"><div class="t">Czy to przewaga?</div><div class="ks" style="margin:0 0 8px"><div class="k"><b class="${cls(m)}">${f2(m)}R</b><span>Średnio na trade</span></div><div class="k"><b>${f2(lo)} … ${f2(hi)}</b><span>Przedział 95%</span></div></div><p class="s">${v}</p><p class="s mu" style="margin-top:4px">Jeśli dolna granica przedziału jest powyżej zera, wynik jest mało prawdopodobnie dziełem przypadku.</p></div>`}
+function reachCard(C){const lv=S.meta.lv.map(Number).filter(x=>x>0),k=C.filter(t=>mfeV(t)!=null),n=C.length;
+ const E=(p,L)=>p==null?null:p*L-(1-p),row=(L,i)=>{const rc=k.filter(t=>{const mr=mR(t);return mr!=null&&mr>=L-1e-9}).length,pk=k.length?rc/k.length:null,pl=n?rc/n:null,el=E(pl,L),ek=E(pk,L);
+  return `<tr><td><button class="b g" onclick="lvDel(${i})" style="padding:2px 8px;margin-right:6px">×</button>1:${L}</td><td>${rc} z ${k.length}${pk!=null?' ('+Math.round(pk*100)+'%)':''}</td><td>${pl!=null?Math.round(pl*100)+'%':'–'}</td><td class="${cls(el||0)}">${el==null?'–':f2(el)}</td><td class="${cls(ek||0)}">${ek==null?'–':f2(ek)}</td></tr>`};
+ return `<div class="c"><div class="t">Jak często cena dochodzi do RR (z MFE)</div><div style="overflow-x:auto"><table><tr><th>Poziom</th><th>Doszło (znane MFE)</th><th>Najmniej (z ${n})</th><th>R/trade przy TP tu (najmniej)</th><th>(znane MFE)</th></tr>${lv.map((L,i)=>row(L,i)).join('')}</table></div>
+ <div class="row" style="margin-top:10px"><input id="nl" type="number" step="0.1" placeholder="poziom, np. 5" style="width:140px"><button class="b g" onclick="lvAdd()">+ Dodaj poziom</button></div>
+ <p class="s mu" style="margin-top:8px">„Znane MFE” to trady z wpisanym MFE (przy TP liczy się cena TP plus ruch dalej). „Najmniej” zakłada, że trady bez MFE nie doszły do poziomu. Prawdziwy wynik leży pomiędzy. Ostatnie dwie kolumny pokazują, ile średnio zarabiasz na trade, gdybyś ustawiał TP na danym poziomie. Poziomy powyżej Twojego typowego TP są zaniżone, jeśli nie wpisujesz „ruchu dalej” po TP.</p></div>`}
+const lvAdd=()=>{const v=+$('#nl').value;if(!(v>0))return;if(!S.meta.lv.includes(String(v)))S.meta.lv.push(String(v));S.meta.lv.sort((a,b)=>a-b);save();rS()},lvDel=i=>{S.meta.lv.splice(i,1);save();rS()};
+function entrySl(){const ex=closed(T0()),nf=T0().filter(t=>t.res==='NF'),has=v=>v!==''&&v!=null&&!isNaN(+v);
+ if(!ex.some(t=>has(t.ep))&&!ex.some(t=>has(t.so)))return `<div class="c"><div class="t">Poziomy entry i SL względem OB</div><p class="s mu">Wpisuj w tradzie „Entry: % od zewnętrznej krawędzi OB” i „SL × szerokości OB od zewnętrznej krawędzi” (także przy NF), a tu pojawi się, na jakich poziomach wchodzi się najlepiej. Żeby się czegoś nauczyć, zmieniaj te wartości świadomie, a nie za każdym razem wpisuj to samo.</p></div>`;
+ const eb=v=>has(v)?Math.min(4,Math.floor(+v/20)):null,el=['0–20%','20–40%','40–60%','60–80%','80–100%'],rows=el.map((l,i)=>{const f=ex.filter(t=>eb(t.ep)===i),z=nf.filter(t=>eb(t.ep)===i);if(!f.length&&!z.length)return '';const s=st(f.map(R)),miss=z.filter(t=>t.nfTP==='tak'),mr=miss.reduce((a,t)=>a+rr(t),0);
+  return `<tr><td>${l}</td><td>${f.length}/${z.length}</td><td>${f.length+z.length?Math.round(f.length/(f.length+z.length)*100)+'%':'–'}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td class="${cls(s.sum)}">${f2(s.sum)}</td><td>${f.length+z.length?f2(s.sum/(f.length+z.length)):'–'}</td><td>${z.length?miss.length+' z '+z.length+(miss.length?` (${f2(mr)}R)`:''):'–'}</td></tr>`}).join('');
+ const sb=v=>has(v)?(+v<.1?0:+v<.2?1:+v<.3?2:+v<=.5?3:4):null,sl=['<0,1','0,1–0,2','0,2–0,3','0,3–0,5','>0,5'],r2=sl.map((l,i)=>{const f=ex.filter(t=>sb(t.so)===i);if(!f.length)return '';const s=st(f.map(R));return `<tr><td>${l} × OB</td><td>${f.length}</td><td>${s.w}/${s.l}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td class="${cls(s.sum)}">${f2(s.sum)}</td><td>${f2(s.avg)}</td></tr>`}).join('');
+ const am=(a,k)=>{const v=a.filter(t=>has(t[k])).map(t=>+t[k]);return v.length?avg(v).toFixed(k==='ep'?0:2)+(k==='ep'?'%':'× OB')+' (n='+v.length+')':'–'},W=ex.filter(t=>t.res==='TP'),L=ex.filter(t=>t.res==='SL');
+ return `<div class="c"><div class="t">Poziomy entry i SL względem OB</div><p class="s mu" style="margin-bottom:8px">Średnio. TP: entry ${am(W,'ep')}, SL ${am(W,'so')}. Stopy: entry ${am(L,'ep')}, SL ${am(L,'so')}.</p>
+ ${rows?`<b class="s">Głębokość entry (% od zewnętrznej krawędzi OB)</b><div style="overflow-x:auto"><table><tr><th>Entry</th><th>Weszło/NF</th><th>Wypełnienie</th><th>Winrate</th><th>Σ R</th><th>R na zlecenie</th><th>NF → poszło do TP</th></tr>${rows}</table></div>`:''}
+ ${r2?`<b class="s" style="display:block;margin-top:12px">SL za zewnętrzną krawędzią OB (w szerokościach OB)</b><div style="overflow-x:auto"><table><tr><th>SL</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>Śr. R</th></tr>${r2}</table></div>`:''}
+ <p class="s mu" style="margin-top:8px">„R na zlecenie” liczy też zlecenia, które nie weszły (jako 0R). Zerknij na wypełnienie: głębszy entry daje lepsze RR, ale mniej wejść, a kolumna „NF → poszło do TP” pokazuje, ile zarobku przepadło.</p></div>`}
+
+let SCR=[];
+const RCOLS=['#6ba4d9','#d8c28f','#b48ce0','#e88f8a','#6fd4c0','#f0a868','#a5c96b','#d98cb3'];
+function scrub(C){
+ if(C.length<2)return spark([],GR);
+ const rs=C.map(R),m=avg(rs),sd=rs.length>1?Math.sqrt(rs.reduce((a,r)=>a+(r-m)**2,0)/(rs.length-1)):0;
+ const rList=S.meta.rules||[];
+ const lines=rList.map((r,idx)=>({id:r.id,name:r.name,col:RCOLS[idx%RCOLS.length],vals:[]}));
+ const pts=[];let c=0;
+ const ruleCum=lines.map(()=>0);
+ C.forEach((t,i)=>{
+  c+=rs[i];
+  const rv={};
+  lines.forEach((ln,li)=>{
+   if((t.rules||[]).includes(ln.id))ruleCum[li]+=rs[i];
+   const v=+ruleCum[li].toFixed(2);
+   ln.vals.push(v);
+   rv[ln.id]=v;
+  });
+  pts.push({d:t.date,t:t.time||'',r:rs[i],c:+c.toFixed(2),rv});
+ });
+ const activeLines=lines.filter(ln=>C.some(t=>(t.rules||[]).includes(ln.id)));
+ SCR.push({pts,lines:activeLines});
+ const cv=pts.map(p=>p.c);
+ const band=pts.length>=5&&sd?pts.map((_,i)=>1.96*sd*Math.sqrt(i+1)):null;
+ const allY=[0,...cv,...activeLines.flatMap(ln=>ln.vals)];
+ const mn=Math.min(...allY),mx=Math.max(...allY),W=300,H=90;
+ const y=a=>H-(a-mn)/((mx-mn)||1)*H,X=i=>(i/(cv.length-1)*W).toFixed(1);
+ const y0=y(0),gid='eq_'+SCR.length;
+ const ptsStr=cv.map((a,i)=>X(i)+','+y(a).toFixed(1)).join(' ');
+ const cone=band?`<polygon points="${band.map((b,i)=>X(i)+','+y(b).toFixed(1)).join(' ')} ${band.map((b,i)=>[X(i),y(-b).toFixed(1)]).reverse().map(a=>a.join(',')).join(' ')}" fill="rgba(191,166,112,.10)" stroke="rgba(191,166,112,.4)" stroke-width="1" vector-effect="non-scaling-stroke"/>`:'';
+ const glows=`<defs><clipPath id="${gid}a"><rect x="0" y="0" width="${W}" height="${Math.max(0,y0).toFixed(1)}"/></clipPath><clipPath id="${gid}b"><rect x="0" y="${Math.max(0,y0).toFixed(1)}" width="${W}" height="${Math.max(0,H-y0).toFixed(1)}"/></clipPath></defs>`+
+  `<rect x="0" y="0" width="${W}" height="${Math.max(0,y0).toFixed(1)}" fill="url(#gGa)" opacity=".55"/>`+
+  `<rect x="0" y="${Math.max(0,y0).toFixed(1)}" width="${W}" height="${Math.max(0,H-y0).toFixed(1)}" fill="url(#gRa)" opacity=".55"/>`;
+ const overlays=activeLines.map(ln=>`<polyline fill="none" stroke="${ln.col}" stroke-width="1.6" stroke-dasharray="4 3" vector-effect="non-scaling-stroke" points="${ln.vals.map((a,i)=>X(i)+','+y(a).toFixed(1)).join(' ')}"/>`).join('');
+ const svg=`<svg class="rv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:90px">${glows}${cone}<polygon points="${ptsStr} ${W},${y0.toFixed(1)} 0,${y0.toFixed(1)}" fill="url(#gGa)" opacity=".45" clip-path="url(#${gid}a)"/><polygon points="${ptsStr} ${W},${y0.toFixed(1)} 0,${y0.toFixed(1)}" fill="url(#gRa)" opacity=".45" clip-path="url(#${gid}b)"/><line x1="0" x2="${W}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" stroke="currentColor" stroke-opacity=".4" stroke-dasharray="3"/>${overlays}<polyline fill="none" stroke="${GR}" stroke-width="2" vector-effect="non-scaling-stroke" points="${ptsStr}"/></svg>`;
+ const last=cv[cv.length-1],ty=(y(last)/H*100).toFixed(1);
+ const legend=`<div class="lg" style="margin-top:6px"><i style="background:${GR}"></i>Wszystkie trady (${f2(last)}R)${activeLines.map(ln=>{const lv=ln.vals[ln.vals.length-1];return `<i style="background:${ln.col}"></i>${esc(ln.name)} (${f2(lv)}R)`}).join('')}</div>`;
+ return `<div class="scr" data-i="${SCR.length-1}">${svg}<i class="dot ${last>=0?'g':'r'}" style="top:${ty}%"></i><span class="dl2" style="top:${ty}%">${f2(last)}R</span><div class="sl"></div><div class="stt"></div></div>${legend}${band?'<p class="s mu" style="margin-top:6px">Złoty pas to zakres losowości (95%) przy braku przewagi. Zielona poświata nad linią 0R, czerwona pod nią.</p>':''}`
+}
+function initScrub(){document.querySelectorAll('.scr').forEach(el=>{const S0=SCR[+el.dataset.i],ln=el.querySelector('.sl'),tt=el.querySelector('.stt');if(!S0||!S0.pts||S0.pts.length<2||!ln)return;
+ const P=S0.pts,L=S0.lines||[];
+ const mv=e=>{const r=el.getBoundingClientRect(),x=Math.max(0,Math.min(r.width,e.clientX-r.left)),i=Math.round(x/r.width*(P.length-1)),p=P[i];ln.style.display='block';ln.style.left=(i/(P.length-1)*r.width)+'px';tt.style.display='block';
+  const rInfo=L.map(l=>`<br><span style="color:${l.col}">${esc(l.name)}: <b>${f2(p.rv[l.id]||0)}R</b></span>`).join('');
+  tt.innerHTML=`<b>#${i+1}</b> ${p.d}${p.t?' '+p.t:''}<br><span class="${cls(p.r)}">${f2(p.r)}R</span> · suma <b>${f2(p.c)}R</b>${rInfo}`;
+  tt.style.left=Math.max(0,Math.min(r.width-tt.offsetWidth,i/(P.length-1)*r.width-tt.offsetWidth/2))+'px'},hide=()=>{ln.style.display='none';tt.style.display='none'};
+ el.addEventListener('pointerdown',mv);el.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||e.buttons)mv(e)});el.addEventListener('pointerleave',hide);el.addEventListener('pointercancel',hide);el.addEventListener('pointerup',()=>setTimeout(hide,1800))})}
+const mini=(v,col)=>{if(v.length<3)return '';const mn=Math.min(...v),mx=Math.max(...v),y=a=>28-(a-mn)/((mx-mn)||1)*26;return `<svg class="mi rv" viewBox="0 0 100 30" preserveAspectRatio="none"><polyline fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke" points="${v.map((a,i)=>(i/(v.length-1)*100).toFixed(1)+','+y(a).toFixed(1)).join(' ')}"/></svg>`};
+const kp=(C,rec={})=>{const ch=C.slice().sort((a,b)=>(a.date+a.time+a.id).localeCompare(b.date+b.time+b.id)),rs=ch.map(R),s=st(rs);let c=0,pk=0;const cum=[],dd=[];rs.forEach(r=>{c+=r;pk=Math.max(pk,c);cum.push(c);dd.push(c-pk)});
+ const roll=rs.map((_,i)=>{const w=rs.slice(Math.max(0,i-9),i+1),a=w.filter(r=>r>.05).length,b=w.filter(r=>r<-.05).length;return a+b?a/(a+b)*100:50});
+ const d7=(()=>{const d=new Date();d.setDate(d.getDate()-7);return `${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`})(),pv=ch.filter(t=>t.date<=d7),ps=pv.length>=3?st(pv.map(R)):null,dl=(x,u)=>Math.abs(x)>.004?`<i class="dl ${x>0?'pos':'neg'}">${x>0?'▲':'▼'} ${f2(x)}${u} · 7 dni</i>`:'';
+ const rTag='<span class="rec-badge">Rekord</span>';
+ const T=[
+  ['Tradów',s.n,'',null,false],
+  ['Winrate (z '+(s.w+s.l)+')',s.wr+'%',mini(roll,GD),ps?dl(s.wr-ps.wr,' pp'):'',!!rec.wr],
+  ['Suma R',f2(s.sum),mini(cum,s.sum>=0?GR:RD),ps?dl(s.sum-ps.sum,'R'):'',!!rec.sum],
+  ['Śr. R',f2(s.avg),'',ps?dl(s.avg-ps.avg,'R'):'',false],
+  ['Śr. RR na papierze','1:'+(C.length?avg(C.map(rr)).toFixed(2):'0'),'',null,false],
+  ['Profit factor',s.pf===Infinity?'∞':s.pf.toFixed(2),'',null,!!rec.pf],
+  ['Max DD',s.dd?'-'+s.dd.toFixed(2)+'R':'0R',mini(dd,RD),null,false]
+ ];
+ return `<div class="ks">${T.map(([n,v,m,d,isR])=>`<div class="k${isR?' rec':''}"><b>${v}${isR?rTag:''}</b><span>${n}</span>${d||''}${m||''}</div>`).join('')}</div>`};
+function gauge(C){const w=C.filter(t=>t.res==='TP').length,l=C.filter(t=>t.res==='SL').length,n=w+l;if(n<3)return '';const p=w/n,RR=avg(C.map(rr)),be=1/(1+RR),z=1.96,den=1+z*z/n,ctr=(p+z*z/(2*n))/den,hw=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/den,lo=Math.max(0,ctr-hw),hi=Math.min(1,ctr+hw);
+ const cx=100,cy=100,r=80,pt=(q,rr_=r)=>[cx+rr_*Math.cos(Math.PI*(1-q)),cy-rr_*Math.sin(Math.PI*(1-q))],arc=(a,b)=>{const[x1,y1]=pt(a),[x2,y2]=pt(b);return `M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`};
+ const[mx,my]=pt(p),[bx1,by1]=pt(be,r-14),[bx2,by2]=pt(be,r+14),ok=p>=be,col=ok?GR:RD,v=lo>be?'<b class="pos">Dolna granica przedziału jest powyżej progu: skuteczność przewyższa próg opłacalności.</b>':hi<be?'<b class="neg">Cały przedział jest poniżej progu opłacalności.</b>':`<b>Próg mieści się w przedziale, więc na razie nie wiadomo, czy skuteczność go przewyższa.</b>`;
+ return `<div class="c"><div class="t">Skuteczność a próg opłacalności</div><svg viewBox="0 0 200 118" style="width:100%;max-width:300px;display:block;margin:0 auto"><path d="${arc(0,1)}" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="12" stroke-linecap="round"/><path d="${arc(lo,hi)}" fill="none" stroke="${gr(col)}" stroke-opacity=".5" stroke-width="12"/><line x1="${bx1.toFixed(1)}" y1="${by1.toFixed(1)}" x2="${bx2.toFixed(1)}" y2="${by2.toFixed(1)}" stroke="#d8c28f" stroke-width="2.5"/><circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="6" fill="${gr(col)}" style="stroke:var(--bgc,#0b0b0c)" stroke-width="2"/><text x="100" y="92" text-anchor="middle" font-size="26" fill="currentColor" font-family="Georgia">${Math.round(p*100)}%</text><text x="100" y="109" text-anchor="middle" font-size="8.5" fill="currentColor" fill-opacity=".6">próg ${Math.round(be*100)}% · przedział ${Math.round(lo*100)}–${Math.round(hi*100)}% · z ${n}</text></svg><p class="s" style="text-align:center;margin-top:6px">${v}</p></div>`}
+function heatCard(C){const T=C.filter(t=>t.time);if(T.length<3)return '';const hs=T.map(t=>+t.time.slice(0,2)),h0=Math.min(...hs),h1=Math.max(...hs),m={};T.forEach(t=>{const k=dow(t.date)+'|'+(+t.time.slice(0,2));(m[k]=m[k]||[]).push(t)});let mx=.5;Object.values(m).forEach(a=>mx=Math.max(mx,Math.abs(a.reduce((x,t)=>x+R(t),0))));
+ const days=['Pn','Wt','Śr','Cz','Pt','So','Nd'].filter(d=>T.some(t=>dow(t.date)===d)),cols=h1-h0+1;let h=`<div style="overflow-x:auto"><div style="display:grid;grid-template-columns:30px repeat(${cols},minmax(38px,1fr));gap:3px;min-width:${30+cols*41}px"><div></div>`;
+ for(let c=h0;c<=h1;c++)h+=`<div class="hc mu">${p2(c)}</div>`;
+ days.forEach(d=>{h+=`<div class="hc mu">${d}</div>`;for(let c=h0;c<=h1;c++){const a=m[d+'|'+c];if(!a){h+='<div class="hc" style="background:rgba(255,255,255,.03)"></div>';continue}const r=a.reduce((x,t)=>x+R(t),0),op=(.14+.66*Math.min(1,Math.abs(r)/mx)).toFixed(2);h+=`<div class="hc" style="background:${r>.004?`rgba(91,191,143,${op})`:r<-.004?`rgba(217,107,102,${op})`:'rgba(233,228,216,.12)'}"><b>${f2(r)}</b><small>${a.length}</small></div>`}});
+ return `<div class="c"><div class="t">Mapa cieplna: dzień × godzina (Σ R)</div>${h}<p class="s mu" style="margin-top:8px">Pod wynikiem jest liczba tradów w komórce. Im mocniejszy kolor, tym większa suma R. Przy kilku tradach to tylko wskazówka.</p></div>`}
+function streakInfo(all){const ch=all.slice().sort((a,b)=>(a.date+a.time+a.id).localeCompare(b.date+b.time+b.id));let k=0,ty='';
+ for(let i=ch.length-1;i>=0;i--){const r=R(ch[i]);if(Math.abs(r)<=.05)continue;const q=r>0?'w':'l';if(!ty)ty=q;if(q!==ty)break;k++}
+ return{ch,k,ty}}
+function sbar(){const all=closed(S.trades),td=today(),ym=td.slice(0,7),sd=all.filter(t=>t.date===td).reduce((a,t)=>a+R(t),0),sm=all.filter(t=>t.date.slice(0,7)===ym).reduce((a,t)=>a+R(t),0),{k,ty}=streakInfo(all);
+ return `<div class="sb"><span>Dziś <b class="${cls(sd)}">${f2(sd)}R</b></span><span>Miesiąc <b class="${cls(sm)}">${f2(sm)}R</b></span><span>Seria <b class="${ty==='w'?'pos':'neg'}">${k?k+'× '+(ty==='w'?'zysk':'strata'):'–'}</b></span></div>`}
+function navUpd(){const n=$('#nav');if(!n.querySelector('.ind'))n.innerHTML='<span class="ind"></span>'+TABS.map(([k,v])=>`<button data-k="${k}" onclick="go('${k}')">${v}</button>`).join('');n.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===tab));$('#ht').textContent={j:'Dziennik',s:'Statystyki',m:'Symulacje',c:'PnL',d:'Dane'}[tab];const a=n.querySelector('button.on'),i=n.querySelector('.ind');if(a){i.style.left=a.offsetLeft+'px';i.style.width=a.offsetWidth+'px'}}
+addEventListener('resize',()=>navUpd());
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function mcCard(C){const mc=S.meta.mc,Cr=C.filter(t=>(!mc.from||t.date>=mc.from)&&(!mc.to||t.date<=mc.to)),rs=Cr.map(R);if(rs.length<8)return C.length>=8?`<div class="c"><div class="t">Symulacja serii strat (Monte Carlo)</div>${mcRange(C,Cr)}<p class="s mu">W wybranym zakresie jest za mało zamkniętych tradów (min. 8).</p></div>`:'';const N=Math.max(10,Math.min(500,Math.round(+mc.n)||100)),rk=+mc.risk>0?+mc.risk:1,P=2000,rnd=rng(12345),dds=[],ls=[],ends=[],step=Math.max(1,Math.floor(N/30)),cols=[];
+ for(let i=0;i<=N;i+=step)cols.push(i);if(cols[cols.length-1]!==N)cols.push(N);const at={};cols.forEach(i=>at[i]=[]);
+ for(let p=0;p<P;p++){let c=0,pk=0,dd=0,l=0,ml=0;at[0]&&at[0].push(0);for(let i=1;i<=N;i++){const r=rs[Math.floor(rnd()*rs.length)];c+=r;pk=Math.max(pk,c);dd=Math.max(dd,pk-c);if(r<-.05){l++;ml=Math.max(ml,l)}else if(r>.05)l=0;if(at[i])at[i].push(c)}dds.push(dd);ls.push(ml);ends.push(c)}
+ const q=(a,x)=>{const b=a.slice().sort((u,v)=>u-v);return b[Math.min(b.length-1,Math.floor(x*b.length))]};cols.forEach(i=>at[i].sort((u,v)=>u-v));const band=x=>cols.map(i=>{const b=at[i];return b[Math.min(b.length-1,Math.floor(x*b.length))]}),b5=band(.05),b25=band(.25),b50=band(.5),b75=band(.75),b95=band(.95);
+ const all=[...b5,...b95],mn=Math.min(0,...all),mx=Math.max(0,...all),W=300,H=110,X=i=>(i/N*W).toFixed(1),mcY=a=>(H-(a-mn)/((mx-mn)||1)*H).toFixed(1);
+ const poly=(lo,hi,f)=>`<polygon points="${cols.map((i,k)=>X(i)+','+mcY(hi[k])).join(' ')} ${cols.map((i,k)=>[X(i),mcY(lo[k])]).reverse().map(a=>a.join(',')).join(' ')}" fill="${f}"/>`;
+ const kk=(n,v)=>`<div class="k"><b>${v}</b><span>${n}</span></div>`,up=ends.filter(x=>x>0).length/P;
+ return `<div class="c"><div class="t">Symulacja serii strat (Monte Carlo)</div>${mcRange(C,Cr)}<p class="s mu" style="margin-bottom:8px">Losuję z Twoich ${rs.length} wyników ${P} możliwych przyszłych serii po ${N} tradów. Zakłada, że przyszłość będzie podobna do przeszłości, a wyniki są niezależne.</p>
+ <div class="ks" style="margin-bottom:8px">${kk('Typowy max drawdown',`-${q(dds,.5).toFixed(1)}R`)}${kk('Drawdown w 95% scenariuszy nie większy niż',`-${q(dds,.95).toFixed(1)}R`)}${kk('Najdłuższa seria strat (95%)',q(ls,.95)+' pod rząd')}${kk('Szansa na plus po '+N+' tradach',Math.round(up*100)+'%')}</div>
+ <svg class="rv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:110px">${poly(b5,b95,'rgba(191,166,112,.10)')}${poly(b25,b75,'rgba(191,166,112,.20)')}<line x1="0" x2="${W}" y1="${mcY(0)}" y2="${mcY(0)}" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="3"/><polyline fill="none" stroke="${GR}" stroke-width="2" vector-effect="non-scaling-stroke" points="${cols.map((i,k)=>X(i)+','+mcY(b50[k])).join(' ')}"/></svg>
+ <p class="s mu" style="margin-top:4px">Linia: scenariusz środkowy. Jasny pas: 90% scenariuszy, ciemniejszy: 50%.</p>
+ <div class="g2" style="margin-top:8px"><div><label>Liczba tradów w symulacji</label><input type="number" min="10" max="500" value="${N}" onchange="S.meta.mc.n=Math.max(10,Math.min(500,Math.round(+this.value)||100));save();rS()"></div><div><label>Ryzyko na trade (% konta)</label><input type="number" step="0.1" min="0.1" value="${rk}" onchange="S.meta.mc.risk=+this.value||1;save();rS()"></div></div>
+ <p class="s" style="margin-top:8px">Przy ryzyku ${rk}% na trade typowy drawdown to około <b>${(q(dds,.5)*rk).toFixed(1)}%</b> konta, a w 95% scenariuszy nie więcej niż <b>${(q(dds,.95)*rk).toFixed(1)}%</b> (przybliżenie bez procentu składanego).</p>${rs.length<50?`<p class="s mu" style="margin-top:6px">⚠ Przy ${rs.length} tradach symulacja traktuje Twoją średnią jako prawdziwą, więc zawyża pewność (np. „szansa na plus”). Serie strat i drawdown traktuj jako dolne oszacowanie ryzyka.</p>`:''}</div>`}
+function checks(){const o=[],T=S.trades,td=today(),add=(l,m,a)=>{if(a.length)o.push({lvl:l,msg:m,ids:a.map(t=>t.id)})},rw=t=>Math.abs(t.tp-t.entry),has=v=>v!==''&&v!=null&&!isNaN(+v);
+ add('err','TP lub SL po złej stronie entry',T.filter(t=>t.dir==='Long'?!(t.tp>t.entry&&t.sl<t.entry):!(t.tp<t.entry&&t.sl>t.entry)));
+ add('err','Entry równe SL (ryzyko 0)',T.filter(t=>risk(t)===0));
+ add('err','Data w przyszłości',T.filter(t=>t.date>td));
+ add('err','MFE ujemne',T.filter(t=>has(t.mfe)&&+t.mfe<0));
+ add('err','MFE przed BE większe niż całkowite MFE lub ujemne',T.filter(t=>has(t.mfeBe)&&(+t.mfeBe<0||(has(t.mfe)&&+t.mfeBe>+t.mfe+1e-9))));
+ add('warn','Czas trwania ujemny lub dłuższy niż 24 h',T.filter(t=>has(t.dur)&&(+t.dur<0||+t.dur>1440)));
+ add('err','MFE mniejsze niż odległość do TP przy wyniku TP',T.filter(t=>t.res==='TP'&&has(t.mfe)&&+t.mfe<rw(t)-1e-9));
+ add('err','MFE większe niż odległość do TP przy wyniku SL (cena doszłaby do TP)',T.filter(t=>t.res==='SL'&&has(t.mfe)&&+t.mfe>rw(t)+1e-9));
+ add('err','MAE większe niż ryzyko przy TP (cena wybiłaby SL)',T.filter(t=>t.res==='TP'&&has(t.mae)&&+t.mae>risk(t)+1e-9));
+ const g={};T.forEach(t=>{const k=[t.date,t.time,t.dir,t.entry].join('|');(g[k]=g[k]||[]).push(t)});add('err','Możliwe duplikaty (ta sama data, godzina, kierunek i entry)',Object.values(g).filter(a=>a.length>1).flat());
+ add('warn','Brak godziny wejścia',T.filter(t=>!t.time));add('warn','Brak sentymentu',T.filter(t=>!t.sent));
+ add('warn','Stopy bez MFE',T.filter(t=>t.res==='SL'&&!has(t.mfe)));add('warn','Zyskowne bez MAE',T.filter(t=>t.res==='TP'&&!has(t.mae)));
+ add('warn','Stopy bez odpowiedzi, czy po SL cena doszła do TP',T.filter(t=>t.res==='SL'&&!t.slTP));add('warn','NF bez odpowiedzi, czy cena poszła do TP',T.filter(t=>t.res==='NF'&&!t.nfTP));
+ add('warn','Entry % poza zakresem 0–100',T.filter(t=>t.strat!=='Inny'&&has(t.ep)&&(+t.ep<0||+t.ep>100)));
+ add('warn','BE przesunięte przy poziomie wyższym niż TP',T.filter(t=>t.res==='TP'&&t.bm==='tak'&&has(t.ba)&&+t.ba>=rr(t)));
+ add('warn','Ucięcie przy poziomie wyższym niż TP',T.filter(t=>t.res==='TP'&&t.cm==='tak'&&has(t.ca)&&+t.ca>rr(t)));
+ add('warn','Wpisane BE lub ucięcie, ale MFE jest niższe niż ten poziom',T.filter(t=>t.res==='SL'&&has(t.mfe)&&((t.bm==='tak'&&has(t.ba)&&+t.mfe<+t.ba*risk(t))||(t.cm==='tak'&&has(t.ca)&&+t.mfe<+t.ca*risk(t)))));
+ add('warn','Zarządzanie zaznaczone „Tak”, ale brak poziomu lub procentu',T.filter(t=>(t.bm==='tak'&&!has(t.ba))||(t.cm==='tak'&&(!has(t.ca)||!has(t.cp)))));return o}
+function chkCard(){const o=checks(),ne=o.filter(x=>x.lvl==='err').length;
+ return `<div class="c"><div class="t">Kontrola danych</div>${o.length?`<p class="s mu" style="margin-bottom:8px">${ne?`<b class="neg">${ne} rodzaje błędów</b> mogą zniekształcać statystyki.`:'Brak błędów, są tylko braki w danych.'} Dotknij trade, aby go poprawić.</p>`+o.map(x=>`<details style="margin-bottom:6px"><summary style="cursor:pointer"><span class="${x.lvl==='err'?'neg':''}" style="color:${x.lvl==='err'?'':'var(--au2)'}">${x.lvl==='err'?'✕':'!'}</span> ${esc(x.msg)} <b>(${x.ids.length})</b></summary><div style="margin-top:6px">${x.ids.map(id=>{const t=S.trades.find(y=>y.id===id);return `<button class="b g" style="margin:0 6px 6px 0" onclick="openT('${id}')">${t?t.date+' '+(t.time||'')+' '+t.dir:id}</button>`}).join('')}</div></details>`).join(''):'<p class="s pos">✓ Wszystko w porządku. Nie znaleziono błędów ani braków.</p>'}</div>`}
+function chkBanner(){const n=checks().filter(x=>x.lvl==='err').reduce((a,x)=>a+x.ids.length,0);return n?`<div class="c row"><span><b class="neg">${n}</b> wpisów z błędem w danych (np. TP po złej stronie). Mogą zniekształcać statystyki.</span><button class="b g" onclick="animNext=true;tab='d';render();scrollTo(0,0)">Pokaż</button></div>`:''}
+function pieSel(el){const sv=el.ownerSVGElement,was=el.classList.contains('sel');sv.querySelectorAll('circle.pc').forEach(c=>{c.classList.remove('sel');c.style.opacity=was?1:.35;c.style.strokeWidth=7});const ct=sv.querySelector('.ct'),cs=sv.querySelector('.cs');if(was){ct.textContent=sv.dataset.c;cs.textContent='';return}el.classList.add('sel');el.style.opacity=1;el.style.strokeWidth=8.6;ct.textContent=el.dataset.d;cs.textContent=el.dataset.l+' '+el.dataset.p+'%'}
+function applyTh(){const t=S.meta.theme==='light'?'light':'dark';document.documentElement.dataset.th=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light'?'#f6f2e8':'#09090a'}
+function setTh(v){S.meta.theme=v;save();applyTh();render()}
+function go(k){animNext=true;tab=k;const f=()=>{render();scrollTo(0,0)};if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(f);else f()}
+const dB=d=>{d=+d;return d<5?'<5 min':d<15?'5–15 min':d<30?'15–30 min':d<60?'30–60 min':d<120?'1–2 h':'>2 h'},fd=m=>(m=Math.round(+m),m>=60?Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''):m+' min');
+function durCard(C){const T=C.filter(t=>t.dur!==''&&t.dur!=null&&!isNaN(+t.dur)),head='<div class="t">Czas trwania pozycji — EV szybkich TP/SL vs kilkadziesiąt minut</div>';if(T.length<3)return `<div class="c">${head}<p class="s mu">Wpisuj czas trwania w tradach (w minutach). Po min. 3 tradach pokażę EV dla szybkich pozycji kontra kilkudziesięciominutowych. Masz: ${T.length}.</p></div>`;
+ const w=T.filter(t=>t.res==='TP'),l=T.filter(t=>t.res==='SL'),g={},med=a=>{const b=a.map(Number).sort((x,y)=>x-y);return b[b.length?Math.floor(b.length/2):0]};T.forEach(t=>(g[dB(t.dur)]=g[dB(t.dur)]||[]).push(t));
+ const fast=T.filter(t=>+t.dur<15),mid=T.filter(t=>+t.dur>=15&&+t.dur<=60),slow=T.filter(t=>+t.dur>60);
+ const sFast=st(fast.map(R)),sMid=st(mid.map(R)),sSlow=st(slow.map(R));
+ const rows=['<5 min','5–15 min','15–30 min','30–60 min','1–2 h','>2 h'].filter(k=>g[k]).map(k=>{const s=st(g[k].map(R));return `<tr><td>${k}</td><td>${s.n}</td><td>${s.w}/${s.l}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td class="${cls(s.sum)}">${f2(s.sum)}</td><td class="${cls(s.avg)}"><b>${f2(s.avg)}R</b></td></tr>`}).join('');
+ return `<div class="c">${head}<div class="ks" style="margin:0 0 8px"><div class="k"><b>${w.length?fd(avg(w.map(t=>+t.dur))):'–'}</b><span>Śr. czas TP (z ${w.length})</span></div><div class="k"><b>${l.length?fd(avg(l.map(t=>+t.dur))):'–'}</b><span>Śr. czas SL (z ${l.length})</span></div><div class="k"><b>${fd(med(T.map(t=>t.dur)))}</b><span>Mediana (z ${T.length})</span></div></div>
+ <div class="ks" style="margin:0 0 10px">
+  <div class="k"><b class="${cls(sFast.avg)}">${fast.length?f2(sFast.avg)+'R':'–'}</b><span>EV szybkie (&lt;15 min · n=${fast.length})</span></div>
+  <div class="k"><b class="${cls(sMid.avg)}">${mid.length?f2(sMid.avg)+'R':'–'}</b><span>EV 15–60 min (n=${mid.length})</span></div>
+  <div class="k"><b class="${cls(sSlow.avg)}">${slow.length?f2(sSlow.avg)+'R':'–'}</b><span>EV &gt;60 min (n=${slow.length})</span></div>
+ </div>
+ <div style="overflow-x:auto"><table><tr><th>Czas</th><th>n</th><th>TP/SL</th><th>Winrate</th><th>Σ R</th><th>EV (Śr. R)</th></tr>${rows}</table></div><p class="s mu" style="margin-top:8px">Porównuje wartość oczekiwaną (EV) szybkich rozstrzygnięć (&lt;15 min) z pozycjami trwającymi kilkadziesiąt minut (15–60 min) oraz powyżej godziny.</p></div>`}
+function paper(C){const w=C.filter(t=>t.res==='TP'),sl=C.filter(t=>t.res==='SL'),n=w.length+sl.length;if(n<2||!w.length||!sl.length)return '';
+ const RR=avg(C.map(rr)),p=w.length/n,s=1-p,be0=1/(1+RR),E0=p*RR-s,known=sl.filter(t=>mR(t)!=null),k=known.length,reach=x=>known.filter(t=>mR(t)>=x).length,sm=S.meta.sim,pc=v=>Math.round(v*100)+'%',ok=v=>v?'<b class="pos">✓ opłaca się</b>':'<b class="neg">✗ nie opłaca się</b>';
+ const be=sm.be.filter(x=>+x<RR).map(x=>{const X=+x,r=k?reach(X)/k:null,u=r==null?null:Math.min(1,s*r/(p*RR));return `<tr><td>BE przy ${X}R</td><td>${k?reach(X)+' z '+k+' ('+pc(r)+')':'brak MFE'}</td><td>${u==null?'–':'≤ '+pc(u)}</td></tr>`}).join('');
+ const cu=sm.cut.filter(c=>+c.a<RR).map(c=>{const L=+c.a,f=+c.p/100,r=k?reach(L)/k:null,r1=p*(RR-L)/(s*(L+1)),r2=p*f*(RR-L)/(s*(f*L+1)),rq=sm.cutBE?r2:r1;return `<tr><td>${c.p}% przy ${L}R</td><td>TP ${f2(f*L+(1-f)*RR)}R · SL ${f2(f*L-(1-f))}R · BE ${f2(f*L)}R</td><td>${k?reach(L)+' z '+k+' ('+pc(r)+')':'brak MFE'}</td><td>${pc(Math.min(rq,9.99))}</td><td>${r==null?'–':ok(r>=rq)}</td></tr>`}).join('');
+ return `<div class="c"><div class="t">Na papierze (średnie RR)</div><div class="ks" style="margin:8px 0"><div class="k"><b>1:${RR.toFixed(2)}</b><span>Śr. RR planowane (${C.length} tradów)</span></div><div class="k"><b>${pc(p)}</b><span>Skuteczność (z ${n})</span></div><div class="k"><b>${pc(be0)}</b><span>Próg opłacalności bez zarządzania</span></div><div class="k"><b class="${cls(E0)}">${f2(E0)}R</b><span>Oczekiwane R na trade</span></div></div>
+ <p class="s mu">Wynik = bez ucięcia. Przy TP/SL pierwotnym każdy trade daje 1:${RR.toFixed(2)} albo −1R.</p>
+ <p style="margin:12px 0 4px"><b>BE</b> <span class="s mu">Zyskuje na stopach, które doszły do poziomu (SL → 0R), traci na zyskownych, które po poziomie cofnęłyby się do entry (TP → 0R).</span></p><table><tr><th>Wariant</th><th>Stopy, które doszły do poziomu</th><th>BE opłaca się, jeśli zyskownych cofających się do entry</th></tr>${be||'<tr><td colspan=3>brak poziomów poniżej TP</td></tr>'}</table>
+ <p style="margin:12px 0 4px"><b>Ucięcie</b> <span class="s mu">Próg to udział stopów, które muszą najpierw dojść do poziomu, żeby ucięcie dało więcej niż trzymanie do TP. Założenie: ${sm.cutBE?'po ucięciu SL idzie na BE':'reszta zostaje z pierwotnym SL'} (zmienisz to przełącznikiem „po ucięciu SL na BE” w sekcji Ucięcie).</span></p><div style="overflow-x:auto"><table><tr><th>Wariant</th><th>Wynik na papierze</th><th>Stopy, które doszły</th><th>Wymagane (${sm.cutBE?'reszta na BE':'reszta na SL'})</th><th>Werdykt</th></tr>${cu||'<tr><td colspan=5>brak poziomów poniżej TP</td></tr>'}</table></div>
+ <p class="s mu" style="margin-top:8px">${k<5?`⚠ Dane MFE masz tylko dla ${k} z ${sl.length} stopów, więc werdykt jest bardzo niepewny. `:''}Dopisz MFE przy stopach, a werdykt się policzy sam.</p></div>`}
+
+const mfeV=t=>t.mfe!==''&&t.mfe!=null&&!isNaN(+t.mfe)?+t.mfe:(t.res==='TP'?Math.abs(t.tp-t.entry):null),mR=t=>{const v=mfeV(t),rk=risk(t);return v==null||!rk?null:v/rk};
+const mfeBeV=t=>t.mfeBe!==''&&t.mfeBe!=null&&!isNaN(+t.mfeBe)?+t.mfeBe:mfeV(t),mBeR=t=>{const v=mfeBeV(t),rk=risk(t);return v==null||!rk?null:v/rk};
+const simBE=(t,X)=>{if(t.res==='SL'){const m=mR(t);return m!=null&&m>=X?0:R0(t)}if(t.res==='TP'){const hasBe=t.mfeBe!==''&&t.mfeBe!=null,mb=mBeR(t),mt=mR(t);if(hasBe&&mb!=null&&mt!=null&&mb+1e-9<mt&&mb>=X)return 0}return R0(t)};
+const simCut=(t,f,L,be)=>{const a=R0(t),m=mR(t);if(t.res==='TP'){const rw=rr(t);if(!(L<rw-.05))return a;const hasBe=t.mfeBe!==''&&t.mfeBe!=null,mb=mBeR(t),mt=mR(t);if(be&&hasBe&&mb!=null&&mt!=null&&mb+1e-9<mt&&mb>=L)return f*L;return f*L+(1-f)*rw}if(t.res==='SL'&&m!=null&&m>=L)return f*L+(1-f)*(be?0:-1);return a};
+
+/* ---- Ghost Line: RR, BE oraz Ucięcie pozycji ---- */
+const simFixedRR=(t,targetRR)=>{
+ const m=mR(t);
+ if(t.res==='TP'){
+  if(m!=null)return m>=targetRR-1e-9?+targetRR:-1;
+  return rr(t)>=targetRR-1e-9?+targetRR:R0(t);
+ }
+ if(t.res==='SL'){
+  if(m!=null&&m>=targetRR-1e-9)return +targetRR;
+  return -1;
+ }
+ return 0;
+};
+
+function ghostChartCard(C,type){
+ const gh=S.meta.ghost||(S.meta.ghost={rr:['2','3'],be:['1','1.5'],cut:[{p:'50',a:'1.5'},{p:'50',a:'2'}]});
+ const sm=S.meta.sim||{cutBE:0};
+ const isRR=type==='rr',isBE=type==='be',isCut=type==='cut';
+ const title=isRR?'Ghost Line · stałe RR (TP na wybranym poziomie)':isBE?'Ghost Line · przeniesienie SL na BE':'Ghost Line · częściowe ucięcie pozycji';
+ const desc=isRR?'Porównuje Twoją rzeczywistą krzywą kapitału z liniami „duchami”, gdyby każdy trade miał sztywne TP na wybranym RR (wykorzystuje MFE; bez MFE zakłada oryginalny wynik dla SL).':isBE?'Porównuje Twoją rzeczywistą krzywą kapitału z liniami „duchami”, gdybyś przenosił SL na BE przy wybranym R (wykorzystuje MFE oraz „MFE przed powrotem do BE”).':`Porównuje Twoją rzeczywistą krzywą kapitału z liniami „duchami” dla częściowego ucięcia pozycji (${sm.cutBE?'po ucięciu SL na BE':'reszta zostaje z pierwotnym SL'}).`;
+
+ const list=isRR?gh.rr:isBE?gh.be:gh.cut;
+ const lines=list.map((item,idx)=>{
+  const col=RCOLS[idx%RCOLS.length];
+  let lbl='',vals=[];let sum=0;
+  if(isRR){
+   const r=+item;lbl=`RR 1:${r}`;
+   C.forEach(t=>{sum+=simFixedRR(t,r);vals.push(+sum.toFixed(2))});
+  }else if(isBE){
+   const r=+item;lbl=`BE @ ${r}R`;
+   C.forEach(t=>{sum+=simBE(t,r);vals.push(+sum.toFixed(2))});
+  }else{
+   const p=+item.p,a=+item.a;lbl=`${p}% @ ${a}R${sm.cutBE?'+BE':''}`;
+   C.forEach(t=>{sum+=simCut(t,p/100,a,sm.cutBE);vals.push(+sum.toFixed(2))});
+  }
+  return {idx,lbl,col,vals,final:vals.length?vals[vals.length-1]:0};
+ });
+
+ let chartHTML='';
+ if(C.length<2){
+  chartHTML='<p class="mu s">Za mało zamkniętych tradów do wyrysowania wykresu (min. 2).</p>';
+ }else{
+  const rs=C.map(R);let c=0;
+  const pts=[];
+  C.forEach((t,i)=>{
+   c+=rs[i];
+   const rv={};
+   lines.forEach((ln,li)=>{rv[li]=ln.vals[i]});
+   pts.push({d:t.date,t:t.time||'',r:rs[i],c:+c.toFixed(2),rv});
+  });
+  const cv=pts.map(p=>p.c);
+  const allY=[0,...cv,...lines.flatMap(ln=>ln.vals)];
+  const mn=Math.min(...allY),mx=Math.max(...allY),W=300,H=105;
+  const y=a=>H-(a-mn)/((mx-mn)||1)*H,X=i=>(i/(cv.length-1)*W).toFixed(1);
+  const y0=y(0),ptsStr=cv.map((a,i)=>X(i)+','+y(a).toFixed(1)).join(' ');
+  const overlays=lines.map(ln=>`<polyline fill="none" stroke="${ln.col}" stroke-width="1.65" stroke-dasharray="4 3" vector-effect="non-scaling-stroke" points="${ln.vals.map((a,i)=>X(i)+','+y(a).toFixed(1)).join(' ')}"/>`).join('');
+  const scrLines=lines.map((ln,li)=>({id:li,name:ln.lbl,col:ln.col,vals:ln.vals}));
+  SCR.push({pts,lines:scrLines});
+  const last=cv[cv.length-1],ty=(y(last)/H*100).toFixed(1);
+  const svg=`<svg class="rv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:100%;height:105px"><line x1="0" x2="${W}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="3"/>${overlays}<polyline fill="none" stroke="${GR}" stroke-width="2" vector-effect="non-scaling-stroke" points="${ptsStr}"/></svg>`;
+  const legend=`<div class="lg" style="margin-top:6px"><i style="background:${GR}"></i>Aktualnie (${f2(last)}R)${lines.map(ln=>`<i style="background:${ln.col}"></i>${esc(ln.lbl)} (${f2(ln.final)}R)`).join('')}</div>`;
+  chartHTML=`<div class="scr" data-i="${SCR.length-1}">${svg}<i class="dot ${last>=0?'g':'r'}" style="top:${ty}%"></i><span class="dl2" style="top:${ty}%">${f2(last)}R</span><div class="sl"></div><div class="stt"></div></div>${legend}`;
+ }
+
+ const chips=lines.map(ln=>`<span class="bd" style="display:inline-flex;align-items:center;gap:4px;border-color:${ln.col};color:${ln.col};padding:3px 9px;font-size:12px"><b>${esc(ln.lbl)}</b> <span class="mu" style="color:var(--tx)">(${f2(ln.final)}R)</span><button type="button" onclick="ghostDel('${type}',${ln.idx})" style="background:none;border:0;color:inherit;cursor:pointer;font-size:14px;line-height:1;padding:0 2px" title="Usuń">×</button></span>`).join('');
+
+ let controls='';
+ if(isRR){
+  controls=`<div class="row" style="margin-top:10px;justify-content:flex-start;gap:6px"><input id="grr_in" type="number" step="0.1" min="0.1" placeholder="RR, np. 2.5" style="width:120px"><button class="b g" onclick="ghostAdd('rr')">+ Dodaj RR</button></div>`;
+ }else if(isBE){
+  controls=`<div class="row" style="margin-top:10px;justify-content:flex-start;gap:6px"><input id="gbe_in" type="number" step="0.1" min="0.1" placeholder="BE przy R, np. 1.2" style="width:140px"><button class="b g" onclick="ghostAdd('be')">+ Dodaj BE</button></div>`;
+ }else{
+  controls=`<div class="row" style="margin-top:10px;justify-content:flex-start;gap:6px"><input id="gcp_in" type="number" step="5" min="1" max="99" placeholder="%" style="width:74px"><input id="gca_in" type="number" step="0.1" min="0.1" placeholder="przy R" style="width:94px"><button class="b g" onclick="ghostAdd('cut')">+ Dodaj ucięcie</button><label style="margin:0;display:flex;gap:6px;align-items:center;text-transform:none;letter-spacing:0;font-size:12.5px"><input type="checkbox" style="width:17px" ${sm.cutBE?'checked':''} onchange="S.meta.sim.cutBE=this.checked?1:0;save();render()">po ucięciu SL na BE</label></div>`;
+ }
+
+ return `<div class="c"><div class="t">${title}</div><p class="s mu" style="margin-bottom:8px">${desc}</p>${chartHTML}<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">${chips||'<span class="s mu">Brak dodanych linii.</span>'}</div>${controls}</div>`;
+}
+
+function ghostAdd(type){
+ const gh=S.meta.ghost||(S.meta.ghost={rr:['2','3'],be:['1','1.5'],cut:[{p:'50',a:'1.5'},{p:'50',a:'2'}]});
+ if(type==='rr'){
+  const v=+$('#grr_in').value;
+  if(!(v>0))return;
+  const s=String(v);
+  if(!gh.rr.includes(s)){gh.rr.push(s);gh.rr.sort((a,b)=>+a-+b);}
+ }else if(type==='be'){
+  const v=+$('#gbe_in').value;
+  if(!(v>0))return;
+  const s=String(v);
+  if(!gh.be.includes(s)){gh.be.push(s);gh.be.sort((a,b)=>+a-+b);}
+ }else{
+  const p=+$('#gcp_in').value,a=+$('#gca_in').value;
+  if(!(p>0&&p<100&&a>0))return;
+  gh.cut.push({p:String(p),a:String(a)});
+  gh.cut.sort((x,y)=>+x.a-+y.a||+x.p-+y.p);
+ }
+ save();render();
+}
+function ghostDel(type,idx){
+ const gh=S.meta.ghost;if(!gh||!gh[type])return;
+ gh[type].splice(idx,1);save();render();
+}
+
+function rM(){const C=sorted(),sm=S.meta.sim,base=st(C.map(R)),sl=C.filter(t=>t.res==='SL');
+ const row=(n,fn,del)=>{const rs=C.map(fn),s=st(rs),aff=C.filter((t,i)=>Math.abs(rs[i]-R(t))>1e-6).length;return `<tr><td>${del?`<button class="b g" onclick="${del}" style="padding:2px 8px;margin-right:6px">×</button>`:''}${esc(n)}</td><td class="${cls(s.sum)}"><b>${f2(s.sum)}</b>${fn===R?'':`<br><small class="${cls(s.sum-base.sum)}">Δ ${f2(s.sum-base.sum)}</small>`}</td><td>${f2(s.avg)}</td><td>${s.wr}% <small class="mu">(z ${s.w+s.l})</small></td><td>${s.rr==null?'–':'1:'+s.rr.toFixed(2)}</td><td>${s.dd.toFixed(2)}</td><td>${fn===R?'–':aff}</td></tr>`};
+ const head='<tr><th>Wariant</th><th>Σ R</th><th>Śr. R</th><th>Winrate</th><th>RR</th><th>DD</th><th>Dot.</th></tr>';
+ const be=sm.be.map((x,i)=>row(`SL na BE przy ${x}R`,t=>simBE(t,+x),`simDel('be',${i})`)).join(''),cu=sm.cut.map((c,i)=>row(`Ucięcie ${c.p}% przy ${c.a}R${sm.cutBE?' + BE':''}`,t=>simCut(t,+c.p/100,+c.a,sm.cutBE),`simDel('cut',${i})`)).join('');
+ $('#m').innerHTML=paper(C)+`<div class="c mu s">Symulacje liczą się z pola MFE. Stopy z danymi MFE: ${sl.filter(t=>t.mfe!=='').length} z ${sl.length}. <a href="#" onclick="tab='j';jf='mfe';render();scrollTo(0,0);return false" style="color:var(--au2)">Uzupełnij brakujące</a>. Jeśli w tradzie TP wpisałeś „MFE przed powrotem do BE” niższe niż pełne MFE (czyli cena po pierwszym impulsie wróciła do 0R i dopiero potem odbiła na TP), symulacja uczciwie zamyka taki trade na 0R (BE) zamiast liczyć pełne TP.<div style="margin-top:8px"><button class="b g" onclick="simStd()">Wstaw najczęstsze warianty</button></div></div>
+ <div class="c"><div class="t">Stop na BE</div><div style="overflow-x:auto;margin-top:8px"><table>${head}${row('Aktualnie',R)}${be}</table></div><div class="t" style="margin:14px 0 0">Najczęstsze możliwości</div>${possRow('Aktualnie',C.map(R))}${sm.be.map(x=>possRow('BE przy '+x+'R',C.map(t=>simBE(t,+x)))).join('')}<div class="row" style="margin-top:10px"><input id="nb" type="number" step="0.1" placeholder="przy R, np. 1.5" style="width:140px"><button class="b g" onclick="simAdd('be')">+ Dodaj</button></div></div>
+ <div class="c"><div class="t">Ucięcie części pozycji</div><div style="overflow-x:auto;margin-top:8px"><table>${head}${row('Aktualnie',R)}${cu}</table></div><div class="t" style="margin:14px 0 0">Najczęstsze możliwości</div>${possRow('Aktualnie',C.map(R))}${sm.cut.map(c=>possRow('Ucięcie '+c.p+'% przy '+c.a+'R',C.map(t=>simCut(t,+c.p/100,+c.a,sm.cutBE)))).join('')}<div class="row" style="margin-top:10px"><input id="np" type="number" placeholder="%" style="width:80px"><input id="na" type="number" step="0.1" placeholder="przy R" style="width:100px"><button class="b g" onclick="simAdd('cut')">+ Dodaj</button><label style="margin:0;display:flex;gap:6px;align-items:center"><input type="checkbox" style="width:18px" ${sm.cutBE?'checked':''} onchange="S.meta.sim.cutBE=this.checked?1:0;save();rM()">po ucięciu SL na BE</label></div><p class="s mu" style="margin-top:8px">Wynik: % × poziom + reszta × wynik reszty. Przy 50% na 1:2 i RR 1:3: TP daje +2,5R, SL +0,5R, BE +1R.</p></div>${ghostChartCard(C,'rr')}${ghostChartCard(C,'be')}${ghostChartCard(C,'cut')}${realVsPaperCard(C)}${beByVolCard(C)}${partialVsMfeCard(C)}${partialCutEffCard(C)}`}
+function possRow(n,rs){if(!rs.length)return '';const m={};rs.forEach(r=>{const k=(+r.toFixed(1));m[k]=(m[k]||0)+1});const top=Object.entries(m).sort((a,b)=>b[1]-a[1]||b[0]-a[0]).slice(0,3),pos=rs.filter(r=>r>.05).length,neg=rs.filter(r=>r<-.05).length;
+ return `<div class="pr">${pie([{v:pos,c:GR,l:'dodatnie'},{v:rs.length-pos-neg,c:GD,l:'0R'},{v:neg,c:RD,l:'ujemne'}],54,'')}<div><b class="s">${esc(n)}</b><br>${top.map(([r,c])=>`<span class="bd" style="border-color:${r>.05?GR:r<-.05?RD:GD};color:${r>.05?GR:r<-.05?RD:GD}">${f2(+r)}R ×${c} (${Math.round(c/rs.length*100)}%)</span>`).join('')}</div></div>`}
+function simStd(){const sm=S.meta.sim;sm.be=['1','1.5','2'];sm.cut=[{p:'50',a:'1'},{p:'50',a:'2'},{p:'50',a:'3'}];save();rM()}
+function simAdd(k){const sm=S.meta.sim;if(k==='be'){const v=+$('#nb').value;if(!(v>0)||sm.be.includes(String(v)))return;sm.be.push(String(v))}else{const p=+$('#np').value,a=+$('#na').value;if(!(p>0&&p<100&&a>0))return;sm.cut.push({p:String(p),a:String(a)})}save();rM()}
+function simDel(k,i){S.meta.sim[k].splice(i,1);save();rM()}
+
+function rC(){const y=cal.getFullYear(),m=cal.getMonth(),by={};closed(S.trades).forEach(t=>(by[t.date]=by[t.date]||[]).push(t));const off=(new Date(y,m,1).getDay()+6)%7,n=new Date(y,m+1,0).getDate();let c=['Pn','Wt','Śr','Cz','Pt','So','Nd'].map(d=>`<div class="h">${d}</div>`).join(''),tot=0,cnt=0;
+ for(let i=0;i<off;i++)c+='<div style="background:none"></div>';
+ for(let d=1;d<=n;d++){const k=`${y}-${p2(m+1)}-${p2(d)}`,a=by[k];if(!a){c+=`<div onclick="openD('${k}')">${d}</div>`;continue}const r=a.reduce((x,t)=>x+R(t),0);tot+=r;cnt+=a.length;c+=`<div class="${r>0.004?'p':r<-0.004?'l':''}" onclick="openD('${k}')">${d}<br><b>${f2(r)}R</b><br>${a.length}x</div>`}
+ $('#m').innerHTML=`<div class="row" style="margin-bottom:10px"><button class="b g" onclick="cal.setMonth(cal.getMonth()-1);rC()">‹</button><b>${cal.toLocaleDateString('pl-PL',{month:'long',year:'numeric'})}</b><button class="b g" onclick="cal.setMonth(cal.getMonth()+1);rC()">›</button></div><div class="ks"><div class="k"><b class="${cls(tot)}">${f2(tot)}R</b><span>Wynik miesiąca</span></div><div class="k"><b>${cnt}</b><span>Tradów</span></div></div><div class="cal">${c}</div>`}
+function rD(){const lb=S.meta.lastBackup;$('#m').innerHTML=chkCard()+`<div class="c"><div class="t">Kopia zapasowa</div><p class="s mu" style="margin:6px 0 10px">Ostatnia kopia: ${lb?new Date(lb).toLocaleString('pl-PL'):'brak'}. Dane są w pamięci tej przeglądarki.</p><button class="b" onclick="exp()">Zapisz kopię (JSON)</button> <label class="b g" style="display:inline-block;margin:0;cursor:pointer">Wczytaj kopię<input type="file" accept=".json" hidden onchange="imp(this)"></label><p class="s mu" style="margin-top:8px">Możesz wczytać też kopię ze starego dziennika, pola zostaną przeniesione automatycznie.</p></div>
+ <div class="c"><div class="t">Motyw</div><div class="seg"><button class="${S.meta.theme==='light'?'':'on'}" onclick="setTh('dark')">Ciemny</button><button class="${S.meta.theme==='light'?'on':''}" onclick="setTh('light')">Jasny (kość słoniowa)</button></div></div>
+ <div class="c"><div class="t">Szkło</div><label>Przezroczystość: ${S.meta.ga}%</label><input type="range" min="0" max="100" value="${S.meta.ga}" oninput="S.meta.ga=+this.value;applyGa();this.previousElementSibling.textContent='Przezroczystość: '+this.value+'%'" onchange="save()"></div>`}
+function exp(){S.meta.lastBackup=Date.now();save();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='dziennik-lite-'+today()+'.json';a.click();render()}
+function imp(i){const r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(!d.trades)throw 0;if(Array.isArray(d.params))d=mig(d);if(!confirm('Wczytanie zastąpi obecne dane ('+S.trades.length+' tradów). Kontynuować?'))return;S=norm(d);save();applyGa();render()}catch(e){alert('Niepoprawny plik.')}};r.readAsText(i.files[0])}
+
+/* ---- formularze + szybki wpis tradu ---- */
+let cur=null;const box=h=>{$('#bx').innerHTML=h};const closeM=()=>$('#md').classList.remove('on');
+const seg=(k,o,tog,w)=>`<div class="seg${w?' w':''}">${o.map(([v,l])=>`<button class="${String(cur[k])===String(v)?'on':''}" onclick="fv('${k}',${typeof v==='number'?v:`'${v}'`},${tog?1:0});reform()">${l}</button>`).join('')}</div>`;
+const inp=(k,l,ty='number',ex='')=>`<div><label>${l}</label><input type="${ty}" step="any" value="${esc(cur[k])}" ${ex} oninput="fv('${k}',this.value)"></div>`;
+function _diff(k,p){const e=k==='bsl'?+cur.sl:+cur.entry;if(p===''||!e||isNaN(+p))return p===''?'':0;const px=+p;if(k==='mae'||k==='bsl')return cur.dir==='Short'?+(px-e).toFixed(2):+(e-px).toFixed(2);return cur.dir==='Short'?+(e-px).toFixed(2):+(px-e).toFixed(2)}
+function _price(k,d){const e=k==='bsl'?+cur.sl:+cur.entry;if(d===''||d==null||!e||isNaN(+d))return '';const dd=+d;if(k==='mae'||k==='bsl')return cur.dir==='Short'?+(e+dd).toFixed(2):+(e-dd).toFixed(2);return cur.dir==='Short'?+(e-dd).toFixed(2):+(e+dd).toFixed(2)}
+function _syncP(){cur.mfeP=_price('mfe',cur.mfe);cur.mfeBeP=_price('mfeBe',cur.mfeBe);cur.maeP=_price('mae',cur.mae);cur.bslP=_price('bsl',cur.bsl)}
+function fv(k,v,tog){if(tog&&String(cur[k])===String(v))v='';
+ if(k==='mfeP'){cur.mfeP=v===''?'':+v;cur.mfe=v===''?'':_diff('mfe',v);calc();return}
+ if(k==='mfeBeP'){cur.mfeBeP=v===''?'':+v;cur.mfeBe=v===''?'':_diff('mfeBe',v);calc();return}
+ if(k==='maeP'){cur.maeP=v===''?'':+v;cur.mae=v===''?'':_diff('mae',v);calc();return}
+ if(k==='bslP'){cur.bslP=v===''?'':+v;cur.bsl=v===''?'':_diff('bsl',v);calc();return}
+ cur[k]=['entry','sl','tp','mfe','mfeBe','bsl','ep','so','gap','mae','dur','ba','cp','ca'].includes(k)?(v===''?'':+v):v;
+ if(k==='entry'||k==='sl'||k==='dir'){if(k==='entry'||k==='dir'){if(cur.mfeP!==''&&cur.mfeP!=null)cur.mfe=_diff('mfe',cur.mfeP);if(cur.mfeBeP!==''&&cur.mfeBeP!=null)cur.mfeBe=_diff('mfeBe',cur.mfeBeP);if(cur.maeP!==''&&cur.maeP!=null)cur.mae=_diff('mae',cur.maeP)}if(cur.bslP!==''&&cur.bslP!=null)cur.bsl=_diff('bsl',cur.bslP)}
+ if(k==='date'){const d=S.days[v]||{};if(!cur.sent&&d.sent)cur.sent=d.sent;if(!cur.macro&&d.macro)cur.macro='tak'}calc()}
+function hint(){const e=$('#hint');if(!e)return;const a=al(cur);if(a==='brak sentymentu'){e.innerHTML='';return}const g=closed(S.trades).filter(t=>t.id!==cur.id&&al(t)===a),s=st(g.map(R)),bad=g.length>=5&&s.sum<0;
+ e.innerHTML=g.length?`<span style="color:${bad?RD:'var(--m)'}">${bad?'⚠ ':''}W Twoich danych „${a}”: <b>${s.w} TP / ${s.l} SL</b> (z ${s.w+s.l}), winrate ${s.wr}%, <b class="${cls(s.sum)}">${f2(s.sum)}R</b> w ${g.length} tradach.${g.length<20?' Mała próba.':''}</span>`:`<span class="mu">Brak wcześniejszych tradów „${a}”.</span>`}
+function calc(){const e=$('#cl');hint();if(!e)return;const t=cur,rk=risk(t);e.innerHTML=rk?`Ryzyko <b>${rk.toFixed(2)} $</b> · RR <b>1:${rr(t).toFixed(2)}</b>${t.mfe!==''&&t.mfe!=null?` · MFE <b>${(+t.mfe).toFixed(2)}$ (${(t.mfe/rk).toFixed(2)}R)</b>`:''}${t.mfeBe!==''&&t.mfeBe!=null?` · przed BE <b>${(+t.mfeBe).toFixed(2)}$ (${(t.mfeBe/rk).toFixed(2)}R)</b>`:''}${t.mae!==''&&t.mae!=null?` · MAE <b>${(+t.mae).toFixed(2)}$ (${(t.mae/rk).toFixed(2)}R)</b>`:''}${t.bsl!==''&&t.bsl!=null?` · za SL <b>${(+t.bsl).toFixed(2)}$ (${(t.bsl/rk).toFixed(2)}R)</b>`:''} · ${ses(t)} · ${al(t)}${t.dur!==''&&t.dur!=null&&t.time&&!isNaN(+t.dur)?` · zamknięcie ok. ${(()=>{const [hh,mm]=t.time.split(':').map(Number),x=((hh*60+mm+ +t.dur)%1440+1440)%1440;return p2(Math.floor(x/60))+':'+p2(x%60)})()}`:''}${t.ep!==''&&t.so!==''&&+t.ep>=0&&+t.ep<=100&&+t.so>=0&&(+t.ep/100+ +t.so)>0?(()=>{const W=rk/(+t.ep/100+ +t.so);return ` · OB ≈ <b>${W.toFixed(2)} $</b>, SL <b>${(W*+t.so).toFixed(2)} $</b> za zewn. krawędzią`})():''}${mg(t)?` · z zarządzaniem <b class="${cls(R(t))}">${f2(R(t))}R</b>`:''}`:'Wpisz entry, SL i TP'}
+const reform=()=>{box(formT());calc()};
+function formT(){const t=cur;return `<div class="row"><b style="font:600 20px Georgia,serif">${t._new?'Nowy trade':'Edytuj trade'}</b><button class="b g" onclick="closeM()">Zamknij</button></div>
+ <div class="g2">${inp('date','Data','date')}${inp('time','Godzina','time')}</div>
+ <label>Interwał</label>${seg('tf',TFS.map(x=>[x,x]),1,1)}
+ <label>Sesja (puste = z godziny: ${esc(ses({...t,sesM:''}))})</label>${seg('sesM',SES4.map(x=>[x,x]),1,1)}
+ ${stratHTML(t)}
+ <label>Kierunek</label>${seg('dir',[['Long','Long'],['Short','Short']])}
+ <div class="g2">${inp('entry','Entry')}${inp('sl','Stop Loss')}${inp('tp','Take Profit')}${t.res!=='NF'?inp('mfeP','MFE (cena): najdalszy poziom w Twoją stronę')+inp('mfeBeP','MFE przed powrotem do BE / 0R (cena)'):''}${t.strat==='Inny'?'':inp('ep','Entry: % od zewnętrznej krawędzi OB')+inp('so','SL × szerokości OB od zewnętrznej krawędzi')}${t.res!=='NF'?inp('dur','Czas trwania pozycji (min)'):''}</div>
+ <div id="cl" style="margin:10px 0;color:#fff"></div>
+ <label>Wynik</label>${seg('res',[['TP','TP'],['SL','SL'],['NF','NF'],...(t.res==='BE'?[['BE','BE']]:[])])}
+ ${t.res==='TP'?inp('maeP','MAE (cena): najgłębszy poziom przeciw Tobie przed TP'):''}${t.res==='SL'?inp('bslP','Poszła dalej za SL (cena), opcjonalnie')+'<label>Czy po zamknięciu cena doszła do TP?</label>'+seg('slTP',[['tak','Tak'],['nie','Nie']],1):''}${mgHTML(t)}${t.res==='NF'?inp('gap','Brakowało do entry ($)')+'<label>Czy po tym cena poszła do TP?</label>'+seg('nfTP',[['tak','Tak'],['nie','Nie']],1):''}
+ <label>Sentyment (zapisany przed wejściem)</label>${seg('sent',[['Bullish','Bullish'],['Bearish','Bearish'],['Neutralny','Neutralny']],1)}<div id="hint" class="s" style="margin-top:6px"></div>
+ <label>Trend / kierunek HTF 1h</label>${seg('htf1h',[['Bullish','Bullish (1h)'],['Bearish','Bearish (1h)'],['Neutralny','Neutralny (1h)']],1)}
+ <label>Stres (1–4)</label>${seg('stress',[[1,'1'],[2,'2'],[3,'3'],[4,'4']],1)}
+ <label>Wydarzenie makro</label>${seg('macro',[['tak','Wydarzenie makro przy wejściu']],1)}
+ ${t.strat==='Inny'?'':'<label>Typ OB</label>'+seg('ob',[['Internal OB','Internal'],['External OB','External']],1)}
+ <label>Reguły</label>${rulesHTML()}
+ <div class="row" style="margin-top:16px"><button class="b" onclick="saveT()">Zapisz</button>${t._new?'':`<button class="b g" onclick="delT()">Usuń</button>`}</div>`}
+
+
+
+function openT(id){const e=id&&S.trades.find(t=>t.id===id),n=new Date();cur=e?{...e}:{id:uid(),date:today(),time:p2(n.getHours())+':'+p2(n.getMinutes()),dir:'Long',res:'TP',entry:'',sl:'',tp:'',mfe:'',mfeBe:'',ep:'',so:'',mae:'',dur:'',rules:[],gap:'',nfTP:'',tf:'',sesM:'',strat:'OB',sname:'',bm:'',ba:'',cm:'',cp:'',ca:'',sent:(S.days[today()]||{}).sent||'',stress:'',macro:(S.days[today()]||{}).macro?'tak':'',ob:'',bsl:''};cur._new=!e;_syncP();reform();$('#md').classList.add('on');calc()}
+function saveT(){const t={...cur};delete t._new;delete t.plan;delete t.mfeP;delete t.mfeBeP;delete t.maeP;delete t.bslP;if(!t.entry||!t.sl||!t.tp||t.entry===t.sl){alert('Uzupełnij entry, SL i TP.');return}if(t.res!=='SL'){t.bsl='';t.slTP=''}if(t.res!=='TP')t.mae='';if(t.res!=='NF'){t.gap='';t.nfTP=''}if(t.res==='NF'){t.mfe='';t.mfeBe='';t.dur=''}if(t.res!=='TP'&&t.res!=='SL'){t.bm='';t.ba='';t.cm='';t.cp='';t.ca=''}if(t.bm!=='tak')t.ba='';if(t.cm!=='tak'){t.cp='';t.ca=''}if(t.strat==='Inny'){t.ep='';t.so='';t.ob=''}else t.sname='';const i=S.trades.findIndex(x=>x.id===t.id);i>=0?S.trades[i]=t:S.trades.push(t);save();closeM();render();flash(t);hlRow(t.id)}
+function delT(){if(confirm('Usunąć ten trade?')){S.trades=S.trades.filter(t=>t.id!==cur.id);save();closeM();render()}}
+let cd=null;const dseg=(k,o)=>`<div class="seg">${o.map(v=>`<button class="${cd[k]===v?'on':''}" onclick="cd.${k}=cd.${k}==='${v}'?'':'${v}';openDRe()">${v}</button>`).join('')}</div>`;
+function openD(date){cd={date,...(S.days[date]||{})};openDRe();$('#md').classList.add('on')}
+function openDRe(){const C=closed(S.trades.filter(t=>t.date===cd.date)),s=st(C.map(R));box(`<div class="row"><b style="font:600 20px Georgia,serif">Dzień ${cd.date}</b><button class="b g" onclick="closeM()">Zamknij</button></div><p class="mu s" style="margin:6px 0">${s.n} tradów · TP ${s.w} · SL ${s.l} · <span class="${cls(s.sum)}">${f2(s.sum)}R</span></p>
+ <label>Sentyment dnia</label>${dseg('sent',['Bullish','Bearish','Neutralny'])}<label>Trend dnia</label>${dseg('trend',['Wzrostowy','Spadkowy','Boczny'])}<label>Zmienność dnia</label>${dseg('vol',['Niska','Średnia','Wysoka'])}<label>Makro</label><div class="seg"><button class="${cd.macro?'on':''}" onclick="cd.macro=cd.macro?0:1;openDRe()">Dzień z wydarzeniem makro</button></div>
+ <div class="row" style="margin-top:16px"><button class="b" onclick="saveD()">Zapisz</button></div>`)}
+function saveD(){const{date,...d}=cd;if(d.sent||d.trend||d.vol||d.macro)S.days[date]=d;else delete S.days[date];save();closeM();render()}
+
+/* ---- paralaksa tła, fale pod palcem i przesuwanie palcem (swipe) ---- */
+let pxTargetX=0,pxTargetY=0,pxCurX=0,pxCurY=0,pxRaf=0;
+function pxTick(){pxCurX+=(pxTargetX-pxCurX)*.12;pxCurY+=(pxTargetY-pxCurY)*.12;
+ const r=document.documentElement.style;r.setProperty('--px-x',pxCurX.toFixed(1)+'px');r.setProperty('--px-y',pxCurY.toFixed(1)+'px');
+ if(Math.abs(pxTargetX-pxCurX)>.1||Math.abs(pxTargetY-pxCurY)>.1)pxRaf=requestAnimationFrame(pxTick);else pxRaf=0}
+function setParallax(nx,ny){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;pxTargetX=Math.max(-36,Math.min(36,nx));pxTargetY=Math.max(-28,Math.min(28,ny));if(!pxRaf)pxRaf=requestAnimationFrame(pxTick)}
+addEventListener('scroll',()=>{const h=document.getElementById('hd');if(h)h.classList.toggle('sm',scrollY>24);setParallax((scrollY%400)/400*18-9,scrollY*.04)},{passive:true});
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){const x=(e.clientX/innerWidth-.5)*28,y=(e.clientY/innerHeight-.5)*22;setParallax(x,y)}},{passive:true});
+
+document.addEventListener('pointerdown',e=>{
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const host=e.target.closest('.c, .k, .b, nav button, .seg button, .chips button, .cal div');
+ if(!host)return;
+ const rect=host.getBoundingClientRect(),sz=Math.max(rect.width,rect.height)*.45,sp=document.createElement('span');
+ sp.className='rpl';sp.style.width=sp.style.height=sz+'px';sp.style.left=(e.clientX-rect.left)+'px';sp.style.top=(e.clientY-rect.top)+'px';
+ host.appendChild(sp);setTimeout(()=>sp.remove(),650);
+},{passive:true});
+
+let swX=0,swY=0,swActive=false;
+document.addEventListener('touchstart',e=>{
+ if(e.touches.length!==1||$('#md').classList.contains('on'))return;
+ if(e.target.closest('.scr, input, select, table'))return;
+ swX=e.touches[0].clientX;swY=e.touches[0].clientY;swActive=true;
+},{passive:true});
+document.addEventListener('touchend',e=>{
+ if(!swActive||!e.changedTouches.length)return;swActive=false;
+ const dx=e.changedTouches[0].clientX-swX,dy=e.changedTouches[0].clientY-swY;
+ if(Math.abs(dx)>68&&Math.abs(dx)>Math.abs(dy)*1.55){
+  const idx=TABS.findIndex(([k])=>k===tab);
+  if(dx<0&&idx<TABS.length-1)go(TABS[idx+1][0]);
+  else if(dx>0&&idx>0)go(TABS[idx-1][0]);
+ }
+},{passive:true});
+
+(()=>{try{const c=document.createElement('canvas');c.width=c.height=180;const g=c.getContext('2d');g.fillStyle='#09090a';g.fillRect(0,0,180,180);const q=g.createLinearGradient(0,0,180,180);q.addColorStop(0,'#d8c28f');q.addColorStop(1,'#bfa670');g.strokeStyle=q;g.lineWidth=5;g.strokeRect(14,14,152,152);g.fillStyle=q;g.textAlign='center';g.font='600 54px Georgia,serif';g.fillText('XAU',90,100);g.font='500 24px Georgia,serif';g.fillText('USD',90,134);const l=document.createElement('link');l.rel='apple-touch-icon';l.href=c.toDataURL('image/png');document.head.appendChild(l)}catch(e){}})();
+applyTh();applyGa();render();
+</script></body></html>
